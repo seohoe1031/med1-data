@@ -83,6 +83,30 @@ def note_years(d):
     """올라와 있는 필기본 연도 (필기본/필기본_<연도>.*)"""
     return sorted({m.group(1) for x in ls(f'{d}/필기본') for m in [re.match(r'필기본_(\d{4})', x)] if m}, reverse=True)
 
+def quiz_terms():
+    """시험 범위(1차·2차) — 기출 풀이 앱과 같은 정의(_자동관리/quiz/index.json 의 terms:[{t,to,d}]).
+    to = 그 범위 마지막 수업 번호(마지막 범위는 to 없음), d = 시험 날짜. 앱이 이걸로 「1차·2차」 칩을 그린다."""
+    p = '_자동관리/quiz/index.json'
+    if not os.path.exists(p):
+        return {}
+    return {s['key']: s['terms'] for s in json.load(open(p, encoding='utf8')) if s.get('terms')}
+
+
+def term_list(terms, info):
+    """[{t, to, d, a, b}] — a·b = 그 범위의 첫·끝 수업 번호(합친 수업 merged_into 는 빼고). term_nav.py 의 폴더 이름과 앱 칩이 쓴다."""
+    ids = [L['id'] for L in info['lectures'] if not L.get('merged_into')]
+    out = []
+    for i, t in enumerate(terms):
+        lo = terms[i - 1]['to'] if i else ''
+        ls = [x for x in ids if x > lo and (not t.get('to') or x <= t['to'])]
+        x = {k: t[k] for k in ('t', 'to', 'd') if t.get(k)}
+        if ls:
+            x.update(a=ls[0], b=ls[-1])
+        out.append(x)
+    return out
+
+
+TERMS = quiz_terms()
 out = []
 for f in sorted(glob.glob('_자동관리/과목정보/*.json')):
     info = json.load(open(f, encoding='utf8'))
@@ -161,6 +185,7 @@ for f in sorted(glob.glob('_자동관리/과목정보/*.json')):
         'sem': SJ.semester(subj) or 2,
         'whole_q': f'문제지/{SF}/{whole_q}' if whole_q else None,
         'whole_a': f'해설지/{SF}/{whole_a}' if whole_a else None,
+        **({'terms': term_list(TERMS[subj], info)} if subj in TERMS else {}),
     })
 # 자료 버전: 앱에 나오는 파일마다 마지막으로 바뀐 시각 (v[경로] = 'YYMMDDHH', 한국 시간)
 allv = file_versions(['문제지', '해설지', '학습자료', '자료실'])
