@@ -17,6 +17,8 @@ on:
       - '_자동관리/과목정보/**'
       - '자료실/**'
       - '_자동관리/tools/make_app_index.py'
+      - '_자동관리/tools/term_nav.py'
+      - '_자동관리/quiz/index.json'
       - '_자동관리/tools/study_names.py'
       - '_자동관리/tools/quiz_practice.py'
       - '_자동관리/tools/quiz_sync_lectures.py'
@@ -61,6 +63,7 @@ jobs:
           # 학습자료 PDF 이름에 단계 붙이기(…_학습자료(수업 전|수업 후).pdf), 수업 후판이 있으면 수업 전판 지우기
           python3 _자동관리/tools/study_names.py
           python3 _자동관리/tools/make_app_index.py
+          python3 _자동관리/tools/term_nav.py        # 1차·2차 범위로 골라 보는 목차 폴더 (README 만)
           # 기출 분류에서 수업을 바꾸면 기출 풀이 앱 문제 은행의 수업 번호도 맞춘다(index.json 의 sync_lectures 과목만)
           python3 _자동관리/tools/quiz_sync_lectures.py
           # 수업 후 정리본의 3부 연습문제 → 기출 풀이 앱 변형 탭(「연습문제」 표시)
@@ -78,6 +81,7 @@ jobs:
           sys.exit(0 if a==b else 1)"; then git checkout -- _자동관리/app/gichul_index.json; fi
           git add _자동관리/app/gichul_index.json
           git add -A 학습자료
+          git add -A 문제지 해설지          # term_nav.py 의 범위 목차 README (이 단계에서 문제지·해설지에 쓰는 건 그것뿐)
           git add -A _자동관리/quiz
           if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
           git commit -q -m "앱 현황 갱신"

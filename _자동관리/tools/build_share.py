@@ -45,6 +45,14 @@ for sh in SHARES:
         s['lectures'] = [l for l in s.get('lectures', []) if l in L]
         s['alias'] = {k: v for k, v in s.get('alias', {}).items() if v in L and a <= k <= b}
         s.pop('notes', None)
+        # 공유 범위에 수업이 없는 시험 범위는 뺀다 — 풀이 앱이 처음에 다가오는 시험 범위를 고르므로(psy1 에 2차가 남으면 빈 목록)
+        keep, lo = [], ''
+        for t in s.get('terms') or []:
+            if any(l > lo and (not t.get('to') or l <= t['to']) for l in s['lectures']):
+                keep.append(t)
+            lo = t.get('to') or lo
+        if len(keep) < 2:
+            s.pop('terms', None)
         if sh.get('plain'):
             for k in ('terms', 'noexam', 'noexam_memo', 'dropped'):
                 s.pop(k, None)

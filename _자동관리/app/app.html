@@ -597,6 +597,13 @@ dialog.pd[open]{display:flex; flex-direction:column}
 .rvw .g-prog{font-size:13px; color:var(--ink-2); margin:4px 0 0}
 .rvw .g-prog .g-stage:first-child{margin-left:6px}
 .rvw .g-prog b{font-weight:700}
+.kterm{display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 2px}
+.kterm button{font:inherit; font-size:14px; font-weight:600; line-height:1.3; display:inline-flex; align-items:baseline; gap:6px; min-height:38px; padding:7px 14px; border:1px solid var(--rule); border-radius:999px; background:var(--sheet); color:var(--ink); cursor:pointer}
+.kterm button:hover{border-color:var(--faint)}
+.kterm button small{font-size:12px; font-weight:500; color:var(--muted); white-space:nowrap}
+.kterm button[aria-pressed="true"]{background:var(--sc,var(--ink)); border-color:var(--sc,var(--ink)); color:var(--sheet)}
+.kterm button[aria-pressed="true"] small{color:inherit; opacity:.85}
+.rvw .g-termnote{font-size:13px; color:var(--muted); margin:6px 0 0}
 .rvw .s2-jump .rl-chip .g-lnm{max-width:12em}
 .rvw .g-nav{display:flex; flex-wrap:wrap; align-items:center; gap:4px 14px; margin:6px 0 0; font-size:13.5px}
 .rvw .g-nav .clink{font-size:13.5px}
@@ -843,7 +850,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26120721';
+  const APP_VER='26121221';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -3812,6 +3819,55 @@ const GICHUL = window.GICHUL_LIVE || {"repo":"seohoe1031/med1-data","sha":"","da
 </script>
 
 <script>
+/* ================= 시험 범위(1차·2차) 고르기 =================
+   gichul_index.json 의 subjects[].terms = [{t, to, d, a, b}] (기출 풀이 앱과 같은 정의 _자동관리/quiz/index.json,
+   to = 그 범위 마지막 수업, d = 시험 날, a·b = 첫·끝 수업). 기출·학습자료, 전사본, 정리본 받기가 같은 선택을 쓴다.
+   처음에는 다가오는 시험 범위를 보여 주고(시험이 다 끝났으면 전체), 고르면 과목마다 기억한다(localStorage knu1-term).
+   GitHub 의 범위 목차 폴더 이름(term_nav.py)도 같은 규칙 → nav(). */
+window.KTERM=(function(){
+  const KEY='knu1-term', WD='일월화수목금토';
+  const CID={'진단의기본':'jindan','치료의기본':'chiryo','인체감염학':'infect','정신건강의학':'psych','신경학':'neuro','호흡기·알레르기병학':'resp','사례바탕의료인문1':'hum'};   // 과목 색(--sc)
+  const h=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  let pick={}; try{ pick=JSON.parse(localStorage.getItem(KEY))||{}; }catch(e){}
+  const terms=s=>(s&&s.terms)||[];
+  const has=s=>terms(s).length>1;
+  const today=()=>new Date(Date.now()+9*3600e3).toISOString().slice(0,10);      // 한국 날짜
+  function of(s,id){ const T=terms(s); id=String(id); for(let i=0;i<T.length;i++) if(!T[i].to||id<=T[i].to) return i; return T.length-1; }
+  function auto(s){ const t=today(); return terms(s).findIndex(x=>x.d&&x.d>=t); }   // 다가오는 시험, 없으면 -1(전체)
+  function get(s){ if(!has(s)) return -1; const v=pick[s.subject]; if(v==='all') return -1; if(v!=null&&terms(s)[+v]) return +v; return auto(s); }
+  function set(s,v){
+    pick[s.subject]=v<0?'all':String(v); try{ localStorage.setItem(KEY,JSON.stringify(pick)); }catch(e){}
+    document.dispatchEvent(new CustomEvent('knu1:term',{detail:{subject:s.subject}}));
+  }
+  const inTerm=(s,id)=>{ const c=get(s); return c<0||of(s,id)===c; };
+  const short=t=>String(t.t||'').replace(/\s*시험$/,'');
+  const nav=t=>`0. ${short(t)} 범위 (${t.a||''}~${t.b||''}강)`;
+  function when(t){
+    if(!t.d) return '';
+    const td=today(); if(t.d<td) return '끝남';
+    const [y,m,d]=t.d.split('-').map(Number), n=Math.round((Date.UTC(y,m-1,d)-Date.parse(td+'T00:00:00Z'))/864e5);
+    return `${m}/${d}(${WD[new Date(Date.UTC(y,m-1,d)).getUTCDay()]}) ${n?'D-'+n:'오늘'}`;
+  }
+  /* 칩 줄: [전체] [1차 01–31강 · 끝남] [2차 32–52강 · 12/17(목) D-5] — 누르면 knu1:term 이벤트로 각 화면이 다시 그린다 */
+  function chips(s){
+    if(!has(s)) return '';
+    const c=get(s);
+    return `<div class="kterm" role="group" aria-label="시험 범위" data-kterm="${h(s.subject)}"${CID[s.subject]?` data-cid="${CID[s.subject]}"`:''}>`+
+      `<button type="button" data-tv="-1" aria-pressed="${c<0}">전체</button>`+
+      terms(s).map((t,i)=>{ const w=when(t);
+        return `<button type="button" data-tv="${i}" aria-pressed="${c===i}">${h(short(t))}<small>${h(t.a||'')}–${h(t.b||'')}강${w?' · '+h(w):''}</small></button>`; }).join('')+
+      `</div>`;
+  }
+  const subjOf=name=>(GICHUL.subjects||[]).find(x=>x.subject===name);
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('.kterm [data-tv]'); if(!b) return;
+    const s=subjOf(b.closest('.kterm').dataset.kterm); if(s) set(s,+b.dataset.tv);
+  });
+  return {has,get,set,of,inTerm,chips,nav,terms,short};
+})();
+</script>
+
+<script>
 /* ================= 기출·학습자료 (GitHub 저장소 med1-data 현황) ================= */
 window.S3=(function(){
   const $ = s => document.querySelector(s);
@@ -3965,14 +4021,23 @@ window.S3=(function(){
     if(!post&&!pre) return '';
     return `<p class="g-prog">학습자료<span class="g-stage post">✓ 수업 후 <b>${post}</b></span><span class="g-stage pre">수업 전판 <b>${pre}</b></span>${L.length-post-pre?`<span class="g-stage none">없음 <b>${L.length-post-pre}</b></span>`:''}</p>`;
   }
+  /* 시험 범위(1차·2차)를 고른 과목은 그 범위 수업만 (검색할 때는 범위와 상관없이 전부) */
+  const inT=(s,l)=>!!query||KTERM.inTerm(s,l.id);
+  function termHead(s){
+    if(!KTERM.has(s)||query) return '';
+    const c=KTERM.get(s), T=KTERM.terms(s), t=T[c];
+    const n=s.lectures.filter(l=>KTERM.inTerm(s,l.id)).length;
+    return KTERM.chips(s)+(t?`<p class="g-termnote">${h(KTERM.short(t))} 범위 수업 ${n}개만 보고 있어요 · ${a(tree(sDir(s,'문제지')+'/'+KTERM.nav(t)),'GitHub '+h(KTERM.short(t))+' 범위 목차')}</p>`:'');
+  }
   function subject(s){
-    const lec=s.lectures.filter(l=>lecHit(s,l));
+    const lec=s.lectures.filter(l=>lecHit(s,l)&&inT(s,l));
     const single=subj===s.cid;                       // 왼쪽에서 과목을 고르면 그 과목 수업 전부
     const shown=single?lec:lec.filter(main), rest=single?[]:lec.filter(l=>!main(l));
     const head=`<div class="subject-head">
         <h2>${hl(s.name)}</h2>
         <p class="sdesc">${h(s.code||'')}${s.exams.length?` · 기출 시험 ${s.exams.length}개 (${s.years[s.years.length-1]}–${s.years[0]}) · ${s.total}문항`:''}</p>
         ${progLine(s)}
+        ${termHead(s)}
         <p class="g-links">${[
           s.whole_q&&a(blob(s.whole_q),'전체 문제지'+KVER.tag(s.whole_q,'전체 문제지'),0,s.whole_q),
           s.whole_a&&a(blob(s.whole_a),'전체 정답·해설'+KVER.tag(s.whole_a,'전체 정답·해설'),0,s.whole_a),
@@ -4014,7 +4079,7 @@ window.S3=(function(){
   }
   const hasDoc=l=>!!(l.s||l.one||(l.mine&&l.mine.length));
   function lecLinks(s, cls){
-    return s.lectures.filter(l=>lecHit(s,l)).map(l=>`<a class="${cls}" href="#g-${s.cid}-${h(l.id)}"><span class="g-lid">${h(l.id)}</span><span class="g-lnm">${hl(l.name)}</span>${l.total?`<span class="g-lct">${l.total}</span>`:''}${l.s?(l.stage==='pre'?'<span class="rl-dot pre" title="수업 전판" aria-label="수업 전판"></span>':'<span class="rl-dot" title="수업 후 완료" aria-label="수업 후 완료"></span>'):hasDoc(l)?'<span class="rl-dot other" title="자료 있음" aria-label="자료 있음"></span>':''}</a>`);
+    return s.lectures.filter(l=>lecHit(s,l)&&inT(s,l)).map(l=>`<a class="${cls}" href="#g-${s.cid}-${h(l.id)}"><span class="g-lid">${h(l.id)}</span><span class="g-lnm">${hl(l.name)}</span>${l.total?`<span class="g-lct">${l.total}</span>`:''}${l.s?(l.stage==='pre'?'<span class="rl-dot pre" title="수업 전판" aria-label="수업 전판"></span>':'<span class="rl-dot" title="수업 후 완료" aria-label="수업 후 완료"></span>'):hasDoc(l)?'<span class="rl-dot other" title="자료 있음" aria-label="자료 있음"></span>':''}</a>`);
   }
   function renderRail(){
     $('#g-rail').innerHTML=`<li><button type="button" class="rl-subj${subj==='all'?' on':''}" data-rs="all">전체 과목</button></li>`+
@@ -4051,6 +4116,7 @@ window.S3=(function(){
     const cur=SUBJ.find(q=>q.cid===subj); if(cur&&!inSem(cur)) setSubj('all'); else render();
   }
   document.addEventListener('knu1:sem',syncSem);
+  document.addEventListener('knu1:term',()=>render());
   panel.addEventListener('click',e=>{ if(e.target.closest('[data-goto-sem1d]')) select('sem1d',true); });
   syncSem();
   $('#g-chips').addEventListener('click',e=>{ const b=e.target.closest('.s1-chip'); if(b) setSubj(b.dataset.s); });
@@ -4093,7 +4159,9 @@ window.S3=(function(){
   function goto(cid,name){
     const l=findLec(cid,name); if(!l) return; cid=l.cid;
     select('gichul',true);
-    query=''; $('#g-q').value=''; setSubj(cid);
+    query=''; $('#g-q').value='';
+    const sx=SUBJ.find(x=>x.cid===cid); if(sx&&!KTERM.inTerm(sx,l.id)) KTERM.set(sx,KTERM.of(sx,l.id));   // 다른 시험 범위 수업이면 그 범위로
+    setSubj(cid);
     requestAnimationFrame(()=>{ measure(); scrollToEl(document.getElementById(`g-${cid}-${l.id}`)); });
   }
   function badge(cid,name){
@@ -4270,6 +4338,8 @@ window.S4=(function(){
   .nd-subj button{font:inherit; font-size:14px; font-weight:600; border:1px solid var(--rule); background:var(--sheet); color:var(--ink); border-radius:999px; padding:6px 14px; min-height:38px; cursor:pointer}
   .nd-subj button[aria-pressed=true]{background:var(--ink); border-color:var(--ink); color:var(--paper)}
   .nd-subj small{font-weight:500; opacity:.7; margin-left:4px}
+  .nd-term{padding:0 16px}
+  .nd-term .kterm{margin:4px 0 4px}
   .nd-bar{display:flex; gap:8px; align-items:center; flex-wrap:wrap; padding:8px 16px; border-bottom:1px solid var(--soft,var(--rule))}
   .nd-bar button{font:inherit; font-size:13px; font-weight:600; border:1px solid var(--rule); background:none; color:var(--ink); border-radius:8px; padding:4px 10px; min-height:34px; cursor:pointer}
   .nd-bar label{display:inline-flex; gap:6px; align-items:center; font-size:13px; color:var(--muted); margin-left:auto; cursor:pointer}
@@ -4333,6 +4403,7 @@ window.S4=(function(){
     dlg=document.createElement('dialog'); dlg.className='nd-dlg'; dlg.setAttribute('aria-label','수업 후 정리본 받기');
     dlg.innerHTML=`<div class="nd-head"><h2>수업 후 정리본 받기</h2><button type="button" class="nd-x" aria-label="닫기">✕</button></div>
       <div class="nd-subj" role="group" aria-label="과목"></div>
+      <div class="nd-term"></div>
       <div class="nd-bar"><button type="button" data-all="1">전체 선택</button><button type="button" data-all="0">선택 해제</button>
         <label class="nd-one" hidden><input type="checkbox" id="nd-one">한장정리도 함께</label></div>
       <div class="nd-list" role="group" aria-label="수업"></div>
@@ -4364,14 +4435,16 @@ window.S4=(function(){
   function render(fresh){
     const withOne=dlg.querySelector('#nd-one').checked;
     const prev=fresh?null:new Set([...dlg.querySelectorAll('.nd-list input:checked')].map(i=>i.value));
-    const L=cur.lectures.filter(l=>isPost(l)||(withOne&&l.one));
-    const none=cur.lectures.filter(l=>!isPost(l)).length;
+    dlg.querySelector('.nd-term').innerHTML=KTERM.chips(cur);          // 시험 범위(1차·2차)가 있는 과목만
+    const LT=cur.lectures.filter(l=>KTERM.inTerm(cur,l.id));
+    const L=LT.filter(l=>isPost(l)||(withOne&&l.one));
+    const none=LT.filter(l=>!isPost(l)).length;
     dlg.querySelector('.nd-list').innerHTML=(L.length?L.map(l=>{
       const fs=files(l,withOne), nm=l.show||l.name;
       return `<label class="nd-row"><input type="checkbox" value="${h(l.id)}"${prev&&prev.has(l.id)?' checked':''}>
         <span class="id">${h(l.id)}</span><span class="nm">${h(nm)}</span>${withOne&&l.one?'<span class="tg">한장</span>':''}${KVER.tag(fs,'정리본')}
         ${isPost(l)?`<button type="button" class="op" data-path="${h(l.s)}" data-label="${h(l.id+' '+nm)}">보기</button>`:''}</label>`;
-    }).join(''):'<p class="nd-empty">이 과목은 아직 수업 후 정리본이 없어요.</p>')+
+    }).join(''):`<p class="nd-empty">이 ${KTERM.get(cur)>=0?'범위':'과목'}는 아직 수업 후 정리본이 없어요.</p>`)+
       (none&&L.length?`<p class="nd-empty">아직 정리본이 없는 수업 ${none}개는 목록에서 뺐어요.</p>`:'');
     sync();
   }
@@ -4435,6 +4508,7 @@ window.S4=(function(){
     dlg.showModal(); document.body.style.overflow='hidden';
   }
   btn.addEventListener('click',()=>open());
+  document.addEventListener('knu1:term',()=>{ if(dlg&&dlg.open&&!busy) render(true); });
   return {open};
 })();
 
@@ -5246,6 +5320,7 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
   };
 
   let view=null;   /* {s, l, i} */
+  document.addEventListener('knu1:term',()=>{ if(!view&&state.sub&&!panel.hidden) list(); });
   const state={q:'',only:false,hideNone:false,cache:{},aucache:{},follow:true};
 
   /* ---- 녹음: GitHub 릴리스 녹음(조각들) 또는 기기에서 연 파일 ---- */
@@ -5391,10 +5466,10 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
           +`<span class="kn-card-ct">전사본 <b>${got.length}</b> / ${(s.lectures||[]).length}강${d?` · 최근 ${md(d)}`:''}</span><span class="kn-card-go" aria-hidden="true">›</span></button>`;
       }).join('')+`</div>`;
     } else {
-      const {s,got}=cur, all=s.lectures||[], ls=state.hideNone?got:all;
+      const {s}=cur, inT=l=>KTERM.inTerm(s,l.id), all=(s.lectures||[]).filter(inT), got=cur.got.filter(inT), ls=state.hideNone?got:all;   /* 시험 범위(1차·2차)를 고르면 그 범위만 */
       html+=`<div class="kn-bar kn-nav"><button type="button" class="kn-btn" id="kn-home">‹ 과목</button>`
         +(subs.length>1?`<div class="kn-chips">${subs.map(x=>`<button type="button" class="kn-chip${x===cur?' on':''}" data-sub="${esc(subKey(x.s))}" aria-pressed="${x===cur}">${esc(subName(x.s))}</button>`).join('')}</div>`:'')+`</div>`;
-      html+=`<section class="kn-sub"><h2>${esc(subName(s))}<span class="kn-ct">전사본 ${got.length} / ${all.length}</span><a class="kn-btn pri" style="font-size:13px;min-height:32px" href="${codeURL(subName(s)+' 전사본 정리해줘. 전사본은 각 수업 폴더의 전사본/ 에 있어. 그 수업 필기본과 학습자료를 근거로 의학 용어를 교정하고 정리해줘.')}" target="_blank" rel="noopener">내 Claude로 정리</a><button class="kn-btn" style="font-size:13px;min-height:32px" data-hide>${state.hideNone?'없는 수업도 보기':'있는 것만 보기'}</button></h2>`;
+      html+=`<section class="kn-sub"><h2>${esc(subName(s))}<span class="kn-ct">전사본 ${got.length} / ${all.length}</span><a class="kn-btn pri" style="font-size:13px;min-height:32px" href="${codeURL(subName(s)+' 전사본 정리해줘. 전사본은 각 수업 폴더의 전사본/ 에 있어. 그 수업 필기본과 학습자료를 근거로 의학 용어를 교정하고 정리해줘.')}" target="_blank" rel="noopener">내 Claude로 정리</a><button class="kn-btn" style="font-size:13px;min-height:32px" data-hide>${state.hideNone?'없는 수업도 보기':'있는 것만 보기'}</button></h2>`+KTERM.chips(s);
       ls.forEach(l=>{
         const n=(l.tx||[]).length;
         html+=n
