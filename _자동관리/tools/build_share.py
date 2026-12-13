@@ -22,6 +22,8 @@ for sh in SHARES:
     subj, (a, b) = sh['subj'], sh['lecs']
     os.makedirs(os.path.join(out, subj, 'img'))
     shutil.copy(os.path.join(Q, 'app.html'), os.path.join(out, 'app.html'))
+    if os.path.isdir(os.path.join(Q, 'fonts')):          # 웹 글꼴(산돌고딕 Neo, 애플 기기가 아닐 때 받음)
+        shutil.copytree(os.path.join(Q, 'fonts'), os.path.join(out, 'fonts'))
     bank = json.load(open(os.path.join(Q, subj, 'bank.json'), encoding='utf-8'))
     items = [i for i in bank['items'] if a <= i['l'] <= b]          # 기출(k=p)과 변형문제 모두
     L = {i['l'] for i in items}
