@@ -8,12 +8,12 @@
 /* VOICE: 조용하고 정확한 문제집 — 시험 직전 손에 쥐는 한 권
    IDEA: 산뜻한 밝은 파랑(브랜드)과 빨강(오답) 두 색이 전부, 바탕은 옅은 회색
    PICTURE: 도구 자체 — 수업별 진도 막대가 첫 화면, 문제 카드가 본문
-   COLOUR and TYPE: 흰 카드·옅은 회색 바탕, 차분한 파랑 #4f74a8, 빨강 #c9545a, 정답 청록 #2e7d76 (변수 이름 --vi·--sa 는 예전 그대로) / 산돌고딕 Neo Medium·SemiBold 두 단계(애플 기기는 내장 글꼴, 그 외는 fonts/sdneo-500·600.woff2)
+   COLOUR and TYPE: 흰 카드·옅은 회색 바탕, 에메랄드 #0a9e72, 빨강 #e03131, 정답 파랑 #1c64c8 (변수 이름 --vi·--sa 는 예전 그대로) / 산돌고딕 Neo Medium·SemiBold 두 단계(애플 기기는 내장 글꼴, 그 외는 fonts/sdneo-500·600.woff2)
    LAYOUT: 한 열 760px, 휴대폰은 하단 고정 이전·다음, 데스크톱은 숫자키 */
 :root{color-scheme:light dark;
 --bg:light-dark(#f2f4f6,#16181d);--card:light-dark(#fff,#1f2229);--ink:light-dark(#191f28,#eceef2);--mut:light-dark(#6b7684,#9ea4ae);
---line:light-dark(#e5e8eb,#2d313a);--vi:light-dark(#4f74a8,#8aa8d4);--vis:light-dark(#edf2f8,#222c3b);--sa:light-dark(#c9545a,#e08a8f);
---sas:light-dark(#fbeeee,#3a2427);--ok:light-dark(#2e7d76,#7cc3bb);--oks:light-dark(#e7f2f0,#1e302d)}
+--line:light-dark(#e5e8eb,#2d313a);--vi:light-dark(#0a9e72,#38d9a9);--vis:light-dark(#e6f8f1,#12332a);--sa:light-dark(#e03131,#ff8787);
+--sas:light-dark(#ffeceb,#3d1d1f);--ok:light-dark(#1c64c8,#74b4ff);--oks:light-dark(#e7f1fd,#182a44)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 [hidden]{display:none!important}
 *{box-sizing:border-box;min-width:0}
@@ -196,7 +196,7 @@ details.key summary{font-weight:600;cursor:pointer;color:var(--vi)}
 const $=s=>document.getElementById(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='121317';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='121318';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 const CUT={};     /* 오답 소거: 문제 id → 지운 보기 번호(이번에 연 동안만) */
 const cutSet=id=>CUT[id]||(CUT[id]=new Set());
