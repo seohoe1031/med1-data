@@ -4,12 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>기출 풀이</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 /* VOICE: 조용하고 정확한 문제집 — 시험 직전 손에 쥐는 한 권
    IDEA: 그람염색 슬라이드. 크리스탈 바이올렛(브랜드)과 사프라닌(오답) 두 색이 전부
    PICTURE: 도구 자체 — 수업별 진도 막대가 첫 화면, 문제 카드가 본문
-   COLOUR and TYPE: 흰 바탕·잉크, 바이올렛 #4b2a8a, 사프라닌 #c2255c, 정답 청록 #0b7a75 / 산돌고딕 Neo Medium·SemiBold 두 단계(애플 기기 내장, 그 외 Pretendard)
+   COLOUR and TYPE: 흰 바탕·잉크, 바이올렛 #4b2a8a, 사프라닌 #c2255c, 정답 청록 #0b7a75 / 산돌고딕 Neo Medium·SemiBold 두 단계(애플 기기는 내장 글꼴, 그 외는 fonts/sdneo-500·600.woff2)
    LAYOUT: 한 열 760px, 휴대폰은 하단 고정 이전·다음, 데스크톱은 숫자키 */
 :root{color-scheme:light dark;
 --bg:light-dark(#fbfaf8,#131017);--card:light-dark(#fff,#1c1822);--ink:light-dark(#1b1622,#ece8f3);--mut:light-dark(#6b6475,#a59eb0);
@@ -19,7 +18,7 @@
 [hidden]{display:none!important}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 "Apple SD Gothic Neo","AppleSDGothicNeo","Pretendard Variable",Pretendard,system-ui,-apple-system,"Malgun Gothic",sans-serif;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;overflow-x:clip;
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 "Apple SD Gothic Neo","AppleSDGothicNeo","SDNeo",Pretendard,system-ui,-apple-system,"Malgun Gothic",sans-serif;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;overflow-x:clip;
 padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
 button,select,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
 b,strong,h1,h2,h3,summary{font-weight:600}
@@ -197,7 +196,7 @@ details.key summary{font-weight:600;cursor:pointer;color:var(--vi)}
 const $=s=>document.getElementById(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='121313';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='121314';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 const CUT={};     /* 오답 소거: 문제 id → 지운 보기 번호(이번에 연 동안만) */
 const cutSet=id=>CUT[id]||(CUT[id]=new Set());
@@ -656,6 +655,17 @@ $('subj').onclick=e=>{const b=e.target.closest('[data-s]');if(b){const s=SUBJS.f
 window.addEventListener('hashchange',route);
 if(QF)$('homeLink').style.display='none';
 if(window.APP&&APP.acct&&APP.acctOut){$('acOut').hidden=false;$('acOut').textContent=APP.acct.name+' 로그아웃';$('acOut').onclick=()=>{if(confirm('이 기기에서 로그아웃할까요? 기록은 계정에 남아요.'))APP.acctOut()}}
+/* 글씨체: 애플 기기는 내장 산돌고딕 Neo. 그 외 기기는 fonts/sdneo-500·600.woff2(자주 쓰는 한글 2350자 + 문제에 나온 글자만 담은 웹 글꼴)를
+   한 번 받아 기기에 저장해 두고 쓴다. 다 받기 전에는 기기 기본 글꼴로 보이다가 바뀐다. 글꼴을 다시 만들면 FONT_V 를 올린다 */
+const FONT_V='1';
+async function cGetBin(p){try{if(!window.caches)return null;const r=await (await caches.open(CK)).match(cKey(p));return r?await r.arrayBuffer():null}catch(e){return null}}
+async function cPutBin(p,b){try{if(window.caches)await (await caches.open(CK)).put(cKey(p),new Response(b,{headers:{'content-type':'font/woff2'}}))}catch(e){}}
+async function loadFont(){
+  if(/Mac|iPhone|iPad|iPod/.test(navigator.userAgent||'')||!window.FontFace||!document.fonts)return;
+  for(const w of['500','600'])try{const p='fonts/sdneo-'+w+'.woff2',k=p+'?v='+FONT_V;
+    let b=await cGetBin(k);if(!b){b=await (await G(p,'blob')).arrayBuffer();cPutBin(k,b)}
+    const f=new FontFace('SDNeo',b,{weight:w,style:'normal'});await f.load();document.fonts.add(f)}catch(e){}}
+setTimeout(loadFont,0);
 G('index.json').then(t=>{SUBJS=JSON.parse(t);if(QF)SUBJS=SUBJS.filter(s=>s.key===QF.subj).map(s=>Object.assign({},s,QF.desc?{desc:QF.desc}:{}));route()})
   .catch(()=>{$('lecs').innerHTML='<p class="empty">과목 목록을 불러오지 못했습니다. 새로고침해 주세요.</p>'});
 
