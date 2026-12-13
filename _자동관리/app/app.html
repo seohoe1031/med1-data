@@ -850,7 +850,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26121318';
+  const APP_VER='26121319';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -3896,7 +3896,7 @@ window.S3=(function(){
     [/^신경영상진단 입문/, 'jindan','25'],
     [/^OSCE 심장전기충격요법/, 'chiryo','36'],
     [/^파괴적, 충동조절/, 'psych','38'],
-    [/^성격장애$/, 'psych','51','52'],   // 2026-12-15 시간표: 성격장애1·2 를 한 칸(1교시)으로
+    [/^성격장애$/, 'psych','51'],   // 2026-12-15 시간표 한 칸 — 성격장애1·2 는 51 로 합침(2026-12-13)
     [/^폐암, 종격동, 흉벽질환의 영상소견/, 'resp','33'],
   ];
   const lecById=(cid,id)=>{ const s=SUBJ.find(x=>x.cid===cid); return s&&s.lectures.find(l=>l.id===id)||null; };
