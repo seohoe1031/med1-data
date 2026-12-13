@@ -6,14 +6,14 @@
 <title>기출 풀이</title>
 <style>
 /* VOICE: 조용하고 정확한 문제집 — 시험 직전 손에 쥐는 한 권
-   IDEA: 차분한 남색(브랜드, 본과 1학년 앱과 같은 색)과 진홍(오답) 두 색이 전부
+   IDEA: 산뜻한 밝은 파랑(브랜드)과 빨강(오답) 두 색이 전부, 바탕은 옅은 회색
    PICTURE: 도구 자체 — 수업별 진도 막대가 첫 화면, 문제 카드가 본문
-   COLOUR and TYPE: 흰 바탕·잉크, 남색 #2f4f7f, 진홍 #b42335, 정답 청록 #0b7a75 (변수 이름 --vi·--sa 는 예전 그대로) / 산돌고딕 Neo Medium·SemiBold 두 단계(애플 기기는 내장 글꼴, 그 외는 fonts/sdneo-500·600.woff2)
+   COLOUR and TYPE: 흰 카드·옅은 회색 바탕, 파랑 #3182f6, 빨강 #e5384a, 정답 청록 #0b7a75 (변수 이름 --vi·--sa 는 예전 그대로) / 산돌고딕 Neo Medium·SemiBold 두 단계(애플 기기는 내장 글꼴, 그 외는 fonts/sdneo-500·600.woff2)
    LAYOUT: 한 열 760px, 휴대폰은 하단 고정 이전·다음, 데스크톱은 숫자키 */
 :root{color-scheme:light dark;
---bg:light-dark(#f6f7f5,#13171d);--card:light-dark(#fff,#1b2028);--ink:light-dark(#1c2433,#e6e9ee);--mut:light-dark(#5b6473,#a1a9b6);
---line:light-dark(#dfe3e8,#2c333d);--vi:light-dark(#2f4f7f,#8fb0dc);--vis:light-dark(#e9eff7,#1e2a3a);--sa:light-dark(#b42335,#f07a86);
---sas:light-dark(#fbeaec,#3a1c21);--ok:light-dark(#0b7a75,#56d3c8);--oks:light-dark(#e2f4f2,#14302e)}
+--bg:light-dark(#f2f4f6,#16181d);--card:light-dark(#fff,#1f2229);--ink:light-dark(#191f28,#eceef2);--mut:light-dark(#6b7684,#9ea4ae);
+--line:light-dark(#e5e8eb,#2d313a);--vi:light-dark(#3182f6,#5b9dff);--vis:light-dark(#e8f3ff,#1a2a44);--sa:light-dark(#e5384a,#ff6b78);
+--sas:light-dark(#ffeef0,#3d1d22);--ok:light-dark(#0b7a75,#56d3c8);--oks:light-dark(#e2f4f2,#14302e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 [hidden]{display:none!important}
 *{box-sizing:border-box;min-width:0}
@@ -37,16 +37,16 @@ h1{font-size:clamp(24px,5.4vw,32px);line-height:1.15;margin:0;font-weight:600;le
 .seg{display:flex;gap:4px;margin:16px 0 10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px}
 .seg button{flex:1;border:0;background:none;padding:9px 6px;border-radius:10px;font-weight:600;min-height:42px;font-size:15px;color:var(--mut)}
 .seg button[aria-pressed=true]{background:var(--vi);color:#fff}
-:root[data-theme=dark] .seg button[aria-pressed=true]{color:#0f1726}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .seg button[aria-pressed=true]{color:#0f1726}}
+:root[data-theme=dark] .seg button[aria-pressed=true]{color:#0b1220}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .seg button[aria-pressed=true]{color:#0b1220}}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:14px;min-height:38px}
 .chip.off{color:var(--mut)}.chip small{font-size:11px}
 .home{display:inline-block;color:var(--mut);font-size:14px;text-decoration:none;margin-bottom:10px}.home:hover{color:var(--vi)}
 .chip[aria-pressed=true]{border-color:var(--vi);background:var(--vis);color:var(--vi);font-weight:600}
 .qb{border:0;border-radius:12px;padding:12px 18px;font-weight:600;min-height:48px;background:var(--vi);color:#fff}
-:root[data-theme=dark] .qb{color:#0f1726}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .qb{color:#0f1726}}
+:root[data-theme=dark] .qb{color:#0b1220}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .qb{color:#0b1220}}
 .qb.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .qb:disabled{opacity:.5}
 .exam{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:6px 0 4px}
@@ -196,7 +196,7 @@ details.key summary{font-weight:600;cursor:pointer;color:var(--vi)}
 const $=s=>document.getElementById(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='121315';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='121316';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 const CUT={};     /* 오답 소거: 문제 id → 지운 보기 번호(이번에 연 동안만) */
 const cutSet=id=>CUT[id]||(CUT[id]=new Set());
