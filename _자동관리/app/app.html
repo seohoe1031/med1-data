@@ -851,7 +851,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26121417';
+  const APP_VER='26121418';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -3696,7 +3696,7 @@ window.APPX=(function(){
           try{
             const issue=await APP.gh(`repos/${APP.repo}/issues`,{method:'POST', body:{
               title:`@claude 학습자료(수업 후): ${s.subject} ${l.id} ${l.show||l.name}`, labels:['학습자료'],
-              body:`### 과목\n${s.subject}\n\n### 수업\n${l.id} ${l.show||l.name}\n\n### 단계\n수업 후 — 올해 필기로 ${l.stage==='pre'?'수업 전판을 ':''}보충 + 3부 연습문제\n\n### 필기본\n저장소에 올렸음: ${mine}\n\n### 따로 바라는 점\n${req||'없음'}${l.s?'\n\n(이미 있는 학습자료를 다시 만들기)':''}`}});
+              body:`### 과목\n${s.subject}\n\n### 수업\n${l.id} ${l.show||l.name}\n\n### 단계\n수업 후 — 올해 필기로 ${l.stage==='pre'?'수업 전판을 ':''}보충 + 연습문제(변형문제)\n\n### 필기본\n저장소에 올렸음: ${mine}\n\n### 따로 바라는 점\n${req||'없음'}${l.s?'\n\n(이미 있는 학습자료를 다시 만들기)':''}`}});
             done.push(`<a href="${h(issue.html_url)}" target="_blank" rel="noopener">${h(l.id)} #${issue.number}</a>`);
           }catch(e){ fail.push(l); }
         }
@@ -3978,7 +3978,7 @@ window.S3=(function(){
 
   const issueURL=(tpl,title,fields)=>GH+'/issues/new?template='+tpl+'&title='+encodeURIComponent(title)+
     Object.entries(fields).map(([k,v])=>'&'+k+'='+encodeURIComponent(v)).join('');
-  const STAGE_OPT={pre:'수업 전 — 작년 필기 + 기출 (1부 설명 · 2부 기출)', post:'수업 후 — 올해 필기로 보충 + 3부 연습문제'};
+  const STAGE_OPT={pre:'수업 전 — 작년 필기 + 기출 (1부 설명 · 2부 기출)', post:'수업 후 — 올해 필기로 보충 + 연습문제(변형문제)'};
   function defStage(){ return 'post'; }               // 수업 전판은 더 만들지 않음 (2026-12-01)
   const studyURL=(s,l)=>issueURL('study.yml',`@claude 학습자료(${defStage(l)==='pre'?'수업 전':'수업 후'}): ${s.subject} ${l.id} ${l.name}`,{subject:s.subject, lecture:`${l.id} ${l.name}`, stage:STAGE_OPT[defStage(l)]});
   const gichulURL=s=>issueURL('gichul.yml',`@claude 기출 정리: ${s.subject}`,{subject:s.subject});
@@ -4226,7 +4226,7 @@ window.S3=(function(){
     const sub=panel.querySelector('.s1-head .subtitle'); if(sub) sub.textContent='수업별로 정리한 기출 문제지, 정답·해설, 필기본으로 만든 학습자료를 모았습니다. 누르면 앱 안에서 바로 열리고, 저장·공유로 내려받을 수 있습니다.'+(GUEST?' 학습자료 만들기는 회원이 로그인하면 쓸 수 있습니다.':' 「내 Claude로 만들기」는 필기본을 올린 뒤 내 Claude Code를 열고, 「바로 만들기」(관리자)는 GitHub에서 자동으로 만듭니다.');
     const rq=document.getElementById('g-reqs'); if(rq&&window.APPX&&!GUEST){ rq.hidden=false; APPX.renderRequests(rq); }
   }
-  /* 「문제지」「정답·해설」 → 기출 / 변형문제(학습자료 3부 연습문제) 고르기 */
+  /* 「문제지」「정답·해설」 → 기출 / 변형문제(학습자료와 함께 만든 연습문제) 고르기 */
   function pickBtn(kind,l,cls){
     const g=kind==='q'?l.q:l.a, v=kind==='q'?l.pq:l.pa;
     if(!g&&!v) return '';
@@ -4245,7 +4245,7 @@ window.S3=(function(){
       : `<span class="pk-off" role="menuitem" aria-disabled="true"><b>${title}</b><span>아직 없음</span></span>`;
     PK.innerHTML=`<p class="pk-h">${ans?'정답·해설':'문제지'} 고르기</p>`+
       row(b.dataset.g,'기출',ans?'기출 문제 + 정답·해설':'실제 시험에 나온 문제',+b.dataset.gn)+
-      row(b.dataset.v,'변형문제',ans?'연습문제 + 정답·해설':'학습자료 3부 연습문제',+b.dataset.vn);
+      row(b.dataset.v,'변형문제',ans?'연습문제 + 정답·해설':'학습자료와 함께 만든 연습문제',+b.dataset.vn);
     PK.hidden=false;
     const r=b.getBoundingClientRect(), w=PK.offsetWidth, vw=document.documentElement.clientWidth;
     PK.style.left=Math.max(8,Math.min(r.left+window.scrollX, window.scrollX+vw-w-8))+'px';
