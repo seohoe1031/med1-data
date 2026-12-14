@@ -1,0 +1,1215 @@
+[This note is not part of the document. Pages 35, 63, 84, 107, 111 of 111 could not be read in full, so most or all of what they show is missing below. They may be scanned pages or pictures.]
+
+㟓ⶒ䂮⬢⹥ ⶒⰂ㩗䂮⬢⻫
+㩫㔶㟓ⶒ䞯½䟃㩫㔶⼧㟓ⶒ½䟃㤆㤎㩲
+䂶ἷἓ⿗╖䞯ᾦ⼧㤦㧊㌗㤦
+약제 특징 중심으로 공부를 하고,
+약동학, 약력학 개념들을 공부를 하면 된다.
+중요한 게 중요한 것이다.
+(그런데 족보가 없잖아요 교수님 ;)
+약물치료 및 물리적 치료법 1~4
+• 25년 : 원승희 (1~3), 이태영 (4)
+• 24년 : 원승희 (1~3), 이승재 (4)
+• 23년 ~ : 원승희 (1~4)
+• 올해 : 이상원 (1~2), 이태영 (3~4)
+
+25 원승희 이태영
+
+24 22t OH2H
+
+23 2)
+
+22 El Zet
+
+222 Zet
+
+21 22t(2)
+
+20 22t (12)
+
+⳿䚲
+1 ќḰ̨ ᰙ⮌
+ṁᤌ̨ ᮩᅨ⺆ᅨ࿘ ⒄໸Ȭ ᯠୀ᯼, ᯠ௧ʸ ᶽ᳕⮄ࣀῬ ᝐႱ⮈ऐ.
+2 ⒄໸ ᝌ✉
+῰औ᯼ ညࣀ዁໸(17) ᵰ ̌ྠ̌ Ⳕ̨ᱬ ᭴Ḱ᝝ᵰ ⮔Ԅ ⧵Ȭ⮈ऐ.
+3 ⮙ṁᤌዽᮩᅨ
+ब⪈ ᮩᅨ, ᡄ᳕⋠⺆˩ຈደ ᶽ᳕, Ꭼᶽ̨᳕ ⋄⒄ྨ ᶡⶸऐ.
+4 ⮙᳤᳜Ṉ
+ḭᵽΈ, Ꭼᶽ᳕, ằ྄ᱬ ब⪈ ᮩᅨ, Ⳕ̨ྨ ᶠ⮠⮈ऐ.
+
+Part 1.
+㟓ⶒ䂮⬢㽳⪶ ⹥ ₆㽞㟓Ⰲ䞯
+약물치료를 하기 위한 총론, 
+기초적으로 약이 들어가서 어떻게 작용하고 대사되는지에 대한 약리학 리마인드.
+
+㩫㔶ὒ㟓㠦 ╖䞲 䦪䞲 㡺䟊✺
+⻌ৱ⮄ऐ, ⮠ນऐ, ᷌࿸ ᶼʸ ⮈ऐ⻍
+⒄໸ Ⳕ̨ᱬ ῰ṁ⺆ќ⛬ Ꭼᶽ᳕ᵰ ΘᎰ⮈ऐ.
+⻌⮈ኴ ၥᵨႠ وٴῬ ყ⮈ऐ, Ἵৱੈऐ⻍
+ᷘቈ ᰴቕ, Ἵऔ Έ᛭, ᶄẠ Ȭ࣑᝝ᵬ ᝈຈ ऐྠऐ.
+⻌᛭ठᵬ ᭴Ḱ⮄̌ ᮩᅨᵬ Ꭼᶽ᳕ᶠ ᶴऐ⻍
+ეଌ ⒄໸᯼ᝈ ᶠଉ⺆ᴰⰄ̨ ḭᵽΈᵰ ⧵Ȭ⮈ऐ.
+⻌ᮩᵰ ၥࣀ ᛘමᵬ ᤘ⮈ ᛘමᶠऐ⻍
+ጡᮩ ᰘᎬ࿸ᵨຈ ἽΈৰྨ ⤼औ⮄Ῥ ᭶ࣀऐ.
+모든 약들은 부작용을 병행한다.
+얻을 수 있는 이득이 크면 약을 쓰는 장점이 생긴다.
+실제로 어떤 기전들이 이런 오해를 불러일으키게 하고, 
+어떻게 설명하고 대처해야 할지에 대해서 수업 후에 이해가 높아지면 좋겠다.
+약을 먹으면 도움될 것 같은데, 
+“그 정도로 심하진 않지 않나요? 라고 물어보는 분들이 종종 있다.
+
+㩫㔶㦮䞯䂮⬢㦮㎎ 㿫
+ṁᤌᶄ⮅ ⒄໸
+ᜉᅨ⮅ḭ ⒄໸ (Biologic)
+ᮩᅨ⺆ᑰᮩᅨ ⒄໸ຈ ᜉ࿘ḭ ќ̨࣑ ᤌ˩Ⲹຈྨ ⪈ḭ
+ᤘ࿘⒄໸ (Psychological)
+⒄໸ḭ ̬˰ ᭴᯼ᝈ ȼṁ⺆ᛘ̌⺆⮵ਅ̨ ̬˰ᶄ ዬⲀ
+ᛘⲸḭ Ɉᶱ (Social)
+Ȭẝ⺆ᜉⲈ⺆ᛘⲸ ќ࣑, ᶨ᛭ Ⲹጡ̨ ᷘቈ ᰴቕ
+Biopsychosocial model
+약물 치료라는 것은 
+생물학적 치료의 대표적인 치료 방법.
+부적응적 문제, 행동의 변화에 초점
+기능이 저하되면서, 질환을 단계적으로 경험하면서
+사회적인 기능이 떨어지는 것은 회복하고, 재발을 예방한다.
+오늘 주로 다룰 것은 생물학적 치료, 
+그 중에서도 약물 치료
+
+㌳ⶒ䞯㩗䂮⬢: 㟓ⶒὒ ゚㟓ⶒ䂮⬢
+ᮩᅨ⒄໸
+⮙ṁᤌዽᮩᅨ⺆ќᎰ᭴ṁṈ, ⮙᳤᳜Ṉ, ⮙Ꮄ᭴Ṉ⺆ᡄႠṈ, 
+ṁᤌⶑᎰṈ, ᶤῬќ࣑ɈᝌṈ
+ᑰᮩᅨ⒄໸
+Ḱќ˩๔⒄໸, ˩੼ɈᶼќᶼХ⒄໸, ሤἨᤌ˩ᶼХ⒄໸, 
+ᡄႠ ቁ⛴⺆̽⒄໸, ṁᤌᲤ̨ᡄᡌ
+᠆Psychopharmacology (뗫낶덓ꤒ쌯): 덓ꤒ땊 꺂骶,鰆ꭚ, 駦駗 ꋇ딮 뗫낶 鰆ꁻ ꧥ 썟ꆯ뎦 ꧎밮ꁪ 쑾髒Ꝓ
+髒쌯뗗딒꘲ 뺦魂쌮ꁪ 쌯ꤎ
+᠆Psychotropic drug (썻뗫낶꼇덓ꤒ): 龢뎦 땧둿쌾딒꘲넾 뗫낶鰆ꁻ ꏦꁪ 썟ꆯ뎦 돗썻딚 ꧎밮ꁪ 덓ꤒ
+직접적으로 개입하는 것이 된다. 약이라는 수단을 사용할 수도 있고, 비약물치료인 신경자극술들이 있다. 
+난치성 조현병, catatonia 일 때 ECT, 외부에서 자기장을 걸어준다던지, 아주 심한 경우 정신외과적 수술, DBS (Deep brain stimulus) .. 도 가능하다.
+임상에서 더 쉽게 접근하는 것이 약물치료
+이번 수업에서는 제일 큰 축인 
+항정신병 약물 / 항우울제를 다룬다.
+
+㩫㔶㟓ⶒ䞯㦮㡃㌂
+1949
+࿘⣘
+1952
+⚠ຈྠ⬰ຈ࿴῰
+1958
+⮌ຈ⧄࿘৸⺆I선기
+1960
+⚠ຈྠୀ᭰Ṉ⨙ᛘᶠଈ
+1980⎚╖
+TT튬롭⺆⚠ຈᶼ⭬
+1990⎚╖
+ᑰṁⱁ ⮙ṁᤌዽᮩᅨ⺆
+ᛴຈ᳠ ⮙᳤᳜Ṉ
+ᶰ᛭ ৰᶱ⺆ΙȬደ ᣥᶤ ᤈḼᵬ ᝈຈ ऐྨ ᡄ ᶴᵸ
+៷갚뗫쏫썃뗫낶ꪧ덓ꤒ딮 뭲쏚
+៷썃骓ꗾ뗲딮 鰆ꭚ댞뗫뗲꘲ 꺂둿
+៷SSRI 딮 駲꧲
+៷뗫낶髒 덓ꤒ딮 꺂둿 ꩪ듚 쐫땻
+CPZ ; 항정신병 약물
+조금 더 많이 쓰는 약제들이 나온 것은 1980년대 되어서이다.
+정형 항정신병약물은 급성주사로서 haloperidol 을 쓰고,
+요새는 거의 다 비정형 항정신병 약물을 쓴다.
+1980년대 되어서 정신약물학이 다양해졌다.
+
+₆㽞㟓Ⰲ䞯: 㟓☯䞯(Pharmacokinetics) ὒ 㟓⩻䞯(Pharmacodynamics)
+약동학 : 우리 몸이 약에 어떻게 반응하는가.
+(흡수, 대사, 배설)
+약력학 : 약이 어떻게 우리 몸에 작용하는가.
+(신경생물학할 때 receptor 내용)
+
+₆㽞㟓Ⰲ䞯: 㟓☯䞯(Pharmacokinetics) ὒ 㟓⩻䞯(Pharmacodynamics)
+ 덓ꆯ쌯(PK): 뒆Ꞃ ꢎ땊 덓ꤒ뎦 ꤊ뎝딚 쌮ꁪ駖?
+ 덓ꗻ쌯(PD): 덓ꤒ땊 뒆Ꞃ ꢎ뎦 ꤊ뎝딚 쌮ꁪ駖?
+
+㟓☯䞯(Pharmacokinetics)
+
+╖⿖⿚㦮㩫㔶ὒ㟓ⶒ㦖Ṛ CYP450㦚 䐋䟊 ╖㌂
+Zhao M et al., (2021), Int J Mol Sci. 
+대부분은 CYP450 을 통해서 대사된다.
+amisulpride, lithium 등은 신장 대사로 바로 가게 되지만,
+대부분은 간 대사를 통한다.
+대부분은 phase I , II 를 그대로 거친다.
+CYP 에 의해서 산화된 것이, detoxification 을 거쳐 배설된다.
+phase I 을 거치지 않는 것으로 Lorazepam 이 대표적.
+주로 알코올 환자분들 금단일 때 쓴다.
+간이 안 좋은 알코올 환자들은 대사가 많아지면 간에 부담되는데,
+Lorazepam 은 CYP 대사를 거치지 않아 간에 부담이 적다.
+
+╖⿖⿚㦮㩫㔶ὒ㟓ⶒ㦖Ṛ CYP450㦚 䐋䟊 ╖㌂
+Henrique et al., (2020), Frontiers in Genetics
+CYP 에 다양한 class 가 있고,
+다양한 효소를 통해 대사가 된다.
+정신과 약들은 대사에 크게 문제가 되는 경우가 없다.
+효소 억제나 유도 작용이 그렇게 크지는 않다.
+즉, genetic 검사를 해서 효소 분해 능력을 측정할 필요가 있는가?
+-> 대부분은 그냥 해도 된다 수준.
+임상적으로는 소량만 써도 부작용이 심하게 나타나는 경우가 있는데,
+그러면 이 사람은 효소 체계에 문제가 있겠구나, 민감하구나 생각해 볼 수 있다.
+그래도 SSRI 는 부작용이 크지 않아서 충분히 임상적으로 해보면 된다.
+
+CYP450 䣾㏢ 㠋㩲 ⹥ 㥶☚㦮㡗䟻
+᠆ Metabolism interactions (DDI)
+ᴫ CYP 450
+ Enzymatic inhibition (쑾꽢뎋뗲)
+ Enzymatic induction (쑾꽢듶ꆚ)
+DDI : Drug-Drug Interaction
+효소가 약물을 
+잘 분해하지 못한다.
+CYP2D6 를 억제하는 효과가 강한 약과,
+CYP2D6 에 의해 대사되는 약을 같이 쓰면
+두 번째 약의 청소율이 감소하여 
+약을 조금만 썼는데도 부작용/독성이 생길 수 있다.
+반대로 효소가 
+더 많이 일어나게 된다.
+더 빨리 청소되어 생각했던 농도에 다다르지 못하고, 
+치료 반응이 잘 나타나지 않을 수 있다.
+
+이거를 저도 거의 기억 못하고,
+그때그때 찾아볼 수 밖에 없다.
+
+㭒㣪CYP 㠋㩲㩲㢖㥶☚㩲
+(ʅѣ (ܒ୧ ࡅ࢓ ࠾࣬ ऐז / זߜ ٔˮ
+ࢼࢼ߫
+(ϥѣ ȡ소
+Fluvoxamine 1#A약ś약A%1유약(ʅԬ)
+Fluoxetine 2D6 ś약A%1유약 (ʅԬ)
+Paroxetine, Bupropion 2D6 (ʅԬ)
+Duloxetine 2D6 (ࣸҟѦ)
+ࢼѣࡧ
+(ϥѣ ȣ소
+Carbamazepine 2# 약ś약A$C약(ʅԬ)
+St. John's wort 3A4 (ʅԬ)
+Tobacco (஘ࠉ (1A2 (ࣸҟѦ)
+https://www.fda.gov/drugs/drug-interactionslabeling/healthcare-professionals-fdas-examplesdrugs-interact-cyp-enzymes-and-transportersystems?
+이 약은 그래도 이 대사에 영향을 많이 준다. 는 개념을 가지고 있어야 하는 약들이 있다.
+Fluvoxamine 은 많이 쓰진 않는다. (심한 강박에는 써볼 수 있으나..)
+Fluoxetine 은 CYP2D6, 2C19 에 의해 대사되는 약과 같이 쓰면
+그 약물의 농도가 더 올라갈 수 있겠다.
+허브 종류 ; 우울, 불면에 좋다.
+: CYP3A4 를 유도하여 약물의 농도를 떨어뜨릴 수 있다.
+ex) Clozapine 을 입원해서 먹던 분이 어느정도 좋아져서 퇴원했는데,
+퇴원 후 흡연을 과하게 했다. 흡연이 CYP1A2 의 유도제가 되어 
+Clozapine 의 농도가 떨어져서 퇴원 후 증상이 악화되었다.
+“이름들은 봐두시면 좋을 것 같다.”
+표에 있는 약들은 대략 이름은 알아두고,
+애매한 약들은 찾아볼 수 있다.
+
+㟓⩻䞯(Pharmacodynamics)
+⮙᳤᳜Ṉ⺆ᤌ˩ᶼХṈᶄ ᴰⰄᵬ ẜ⮕᯼ ଡ଼ඨ ऐྠႜ MAOI ዽ᳕ᵬ ⣥ⶴ Ἠᶄ⮈ऐ.
+᠆ 낶몊鰆ꁻ땊 덓ꤒ뎦 뎊ꎑ驢 ꧮ딧쌮ꁪ랖, 띟 씻ꭚ, 뎋뗲 ꧥ 땦鯏, ꏦꁪ 밮ꚢ땧둿, ꭖ땧둿 ꧥ ꆛ땧둿, 
+땧둿鰆뗚뎦 ꃖ쌲 쌯ꤎ
+᠆ 덓ꤒ꺗쐎땧둿
+ᴫ 썃뒆뒎뗲 + 낶骓땦鯏뗲
+ 낲麛끺뎦껲 NE 띳駖駖 髒ꆚ쌶 駖ꁻ꼇
+SNRI 계열 항우울제 + NE 를 자극하는 신경자극제를 같이 쓴다.
+=> 시냅스에서 NE 증가가 과도.
+• SSRI 는 과하게 쓰면 Serotonin syndrome 이 생길 수도 있다.
+작용이 유사한 약들을 같이 썼을 때 
+효과가 더해질 수 있다.
+
+䟻㩫㔶㎇㟓ⶒ㦮㟓⩻䞯㩗㧧㣿
+Ꮀ྄ ब⪈ ᶽ᳕
+⮙ṁᤌዽᮩᅨ D2, 5-HT2 ≔औ ଝ
+ќᎰ᭴ṁṈ cAMP ଝ ᝤ⨘ ۠ ᤌⱤ ẜḴ ଝ
+⮙᳤᳜Ṉ 모성⺆ⷠ-HT ᷘⶍᡄ ≔औ ଝ
+⮙Ꮄ᭴Ṉ⺆ᡄႠṈ GABA ɁⲀ ଝ
+ᶤῬќ࣑ɈᝌṈ AChE ᯡṈ ⺆⻟모있을기⻟ᯡṈ
+항정신병 약물은 D2 blocker 역할을 많이 한다.
+도파민이 과도하게 올라가있는 것 만으로는 설명할 수 없지만,
+end-pathway 중 하나이기 때문에, 도파민이 너무 과도하게 항진된 것을 
+항정신병 약물이 차단하게 된다.
+비정형 항정신병 약물은 대부분 5-HT2A 를 차단한다.
+그를 통해 S/E (Side Effect) 도 줄이고, 다른 부가적인 효과를 얻을 수 있다.
+항우울제는 대표적으로는 NE, 5-HT 재흡수 차단 효과가 크다.
+물론, Bupropion 의 경우 DA (Dopamine), NE 를 건드린다. (-> NDRI)
+GABA tone 을 올린다.
+술이랑 항불안제/수면제를 같이 먹지마라 라고 한다.
+너무 과도하게 진정 효과, GABA 억제 효과가 올라갈 수 있다.
+세포 내 신경조절, 주로 안쪽에 있는 기전들을 건드리는 경우가 많다.
+
+신경생물학 강의에서 봤던 슬라이드.
+약력학적인 부분이 된다.
+
+㟓ⶒ䂮⬢Ṗ㔺䕾䟞㦚➢ ἶ⩺䞶 ⿖⿚✺
+1 ᱐῰ ᰘᎬ
+῰औ̨ ⪈ḭ Έ᛭ ᷘⲁᶤ
+2 Ꭼᶽ᳕
+⒄໸ Ῥឹᵰ ቕ⮠⮄ࣀ Έ᛭
+3 ḭṁ෵⺆ḭṁќȰ
+⏕Ꮀⶴ ⡘ᰘ⮴ࣀῬ ⲁᶤ
+4 ⰴἽ޹ৰ
+⑍ṁ Ȭ࣑ ⮈ᮩᅨ᯼ᝈ ޤ ⏈ⲁᶤ
+5 ᮩᅨ ᛭Ɽᶽ᳕
+⋄ቕᮩ⺆ᶨቄᮩ⺆ᤉ⪴ѸῬ ⲁᶤ
+6 ᑰᡈᵽ
+ᤐṈ ጡ᳕ ቕᤉ̨ ࠰ඩ ⲁᶤ
+ᷘቈᶄ Ȭ᷑ ⶀ⮈ ᳼ᶤἽ ⮄ۄ
+진단이 적절한가? 부작용이 커서 약물을 잘 못 먹나?
+부작용이 영향 자체를 가리는지?
+Lithium, Valproate 등의 기분조절제는 특히 혈중 농도가 필요하다.
+최근에는 Clozapine 역시도 혈중 농도를 많이 체크한다.
+농도가 적절하지 않으면 효과가 부족할 수 있다.
+약동학적인 측면을 고려한다면
+약물 간의 상호작용을 생각
+가장 큰 것은, 정신질환 문제에서 비순응 문제.
+삽화가 좋아졌을 때는 약물을 먹어야 하는 이유를 모른다.
+재발을 막는다. 라는 것 외에는 본인이 체감하는 것이 적어서 비순응이 많다.
+비순응이 재발의 흔한 원인이므로 잘 먹고 있는지를 살펴야 한다.
+
+䔏㑮 㰧┾㠦㍲ἶ⩺䞶⿖⿚
+ី᭰ᱬ ޤᶤ
+ቈघ⺆ޤⲀ, ᷑ќ ќ̨࣑ Ꭼᶽ᳕ ረȼৰ
+ᰘ᝝
+ᶰᤌ Ȭ࣑᝝, ᶰᤌ⺆ᡄᵌᱬ ⒄໸ Ἵऔ ᴰⰄᵰ ⮔Ԅ ⧵Ȭ
+ᤌ⋠ῴዽ ਅቄ
+Ȱ⺆ᤌќ࣑, ዽ᳕ᮩ̨ ᤌ⋠ ეࣴ࿭❜
+ᵽе᛭ⲕ̨ ЈṈᛘ⮙
+᾵ȭḭ ᭴Ḱ ⲁጠ, ਅᶄ⺆዁ḭ ᳀ʠ, ⡘ᰘ ⳰ ̬≜
+대부분은 안전하다. (위험성이 뚜렷하게 증명되지 않았다)
+기분조절제나 안정제 (Benzodiazepine 계열) 은 기형 유발 risk 가 있다.
+그런 약을 고려하면 여성은 임신 가능성을 생각해야 한다.
+신장내과에서 의뢰가 되었다. 라고 한다면
+신장으로 배설되는 약들은 뒤로 미루어야 한다.
+lab 을 했는데 간 기능이 올라가있다면, 
+간 대사가 많이 되거나 간 독성이 있는 약들을 생각해야 한다.
+
+Part 2.
+䟃㩫㔶⼧㟓ⶒ
+
+䟃㩫㔶⼧㟓ⶒ㦖㫆䡚⼧㦚⍮㠊 䢲㣿
+ṁᤌዽ ᣐ⧅⣤ศ
+ẜⰰዽ, ẜⰰṁਅ᷑ᮌ, ဉ᛭᷑ᮌ, 
+औќṁᤌዽ
+Ф ቂᶄ ṁᤌῴⲄ
+ќᎰ᷑ᮌ, ⒄တ ⮵ਅΈ᛭, ᝝˕᷑ᮌ
+ќ⛬ Έ᛭
+᳠ਅ᷑ᮌ, ᱐ᤘ⺆୤ץῴ, ីᮽΈ
+항정신병 약물 중에서 multiple 기전을 가진 약들이 많이 있다.
+ex) Aripiprazole : 소량에서는 anti-depressant 기능을 가진다. 
+(+ Quetiapine 역시 항우울/항불안 효과를 노리고 쓰는 경우가 많다.)
+그래서 항정신병 약물로 분류가 되었다고 해서 무조건 조현병에 쓴다기보다, 
+가지고 있는 주 기전때문에 항정신병약물로 분류된 약물들이 많다.
+얘네들은 주가 될 것이고
+기분장애, 치매 행동증상에서도 Quetiapine 을 많이 쓴다.
+성격장애의 경우, 기분 조절이나 우울이 잘 동반되어있고, 
+충동성이 많이 있기 때문에 항정신병 약물을 많이 사용한다.
+Clopromazine 은 딸꾹질에서 쓸 수 있다.
++ 틱
+
+비정형 항정신병 약물이 적극적으로 개발된 것은 1990년대
+2000년대에 와서 장기지속형 주사제 (LAI) 가 개발되었다.
+
+Multiple 
+hits
+Howes and Kapur (2009) Schizophrenia Bulletin
+Brown et al., (2014) Trends in neuroscience
+도파민 가설로 모든 것을 설명할 수 없지만, 
+end-pathway 중 하나인 도파민 차단 효과를 가지고 있는 약제들을
+크게 항정신병 약물로 보면 될 것 같다.
+
+-> 덓ꤒ 밮ꚢ딮 鰆꫎ ꇮꁪ 땊꘶뗗 뽶ꃖ駖 ꇾ
+mesolimbic pathway 의 DA 과활성이 양성증상에 기여,
+mesocortical pathway 의 DA 부족이 음성증상에 관여할 수 있다.
+(양성 증상 회로가 항정신병 약물의 가장 기본이 되는 토대가 된다.)
+
+D2 를 차단하면 양성증상은 호전될 수 있으나, 
+음성증상, EPS, 고프로락틴혈증은 생길 수 있다.
+
+ͻ]ǇƉŽƚŚĞƐĞƐyĨŽƌyĂƚǇƉŝĐĂůŝƚǇ
+ʹNeurotransmitter receptor 
+interactions
+ͻ]ŝŐŚyϱ]dϮyͬy“ϮyƌĂƚŝŽ specificity
+ʹLoose binding for D2 receptor
+ͻ͞0ĂƐƚyĚŝƐƐŽĐŝĂƚŝŽŶ͟y
+ʹDopamine system stabilizer
+ͻWĂƌƚŝĂůy“ϮyĂŐŽŶŝƐŵy
+Typical 
+(D2 Antagonist)
+High potency
+Haloperidol 
+Fluphenazine
+Pimozide
+Low potency Chlopromazine
+Thioridazine
+Atypical
+SDA (D2/5HT2A
+antagonist)
+Clozapine 
+Olanzapine 
+Risperidone 
+Quetiapine
+D2 partial agonist Aripiprazole
+㩫䡫vs. ゚㩫䡫 䟃㩫㔶⼧㟓ⶒ
+요새는 대부분 비정형이라서 
+정형은 많이 설명 하지 않을 것이다.
+보통 haloperidol, CPZ 만 남아있다.
+정형은 D2 antagonist 가 메인
+potency -> affinity 
+: 수용체에 얼마나 잘 달라붙는지.
+CPZ 는 상대적으로 
+수용체 affinity 가 낮다.
+그래도 딱 들어맞지는 않는다.
+대표적인 것은 5-HT2A antagonist 효과를 같아 가지는 경우.
+Risperidone 은 D2 antagonist 효과가 매우 크나, 5-HT2A 를 같이 antagonist 하여 S/E 가 줄어든다.
+Aripiprazole 은 affinity 가 매우 큰데, DA transmission 을 완전히 막진 않는다. (D2 partial agonist)
+꽉 잡아주는데, 어느 정도의 자연적인 transmission 이 일어날 수 있도록 한다.
+atypical 이라고 해서 동일한 기전을 가지는 것이 아니고, 
+여러 기전을 통합해서 얘기하는구나. 정도로 이해하면 된다.
+비정형 항정신병약물이라고 하는 것은
+D2 antagonist 외에 다른 기전을 가지고 있는 것을 묶어서.
+: 빨리 작용했다가 빨리 사라진다.
+: ex) Amisulpride
+: 도파민 시스템을 안정화시켜준다.
+
+
+
+다 외울 수는 없다. 특징만 보면 된다.
+(뒷장 설명)
+
+Haloperidol 은 D2 차단 효과가 매우 높다.
+D3, D4 를 포함해서 도파민 차단 효과가 매우 크다.
+그러나, 5-HT2A 차단 효과는 적다.
+Amisulpride 는 왜 비정형인가.
+fast dissociation 을 하기 때문에 비정형으로 분류
+Aripiprazole 도 D2 affinity 가 높지만, 
+partial agonist 라는 기전이 있고, 
+5-HT2A 에도 어느정도 작용한다.
+Risperidone 역시 D2 차단 효과가 높지만, 
+동시에 5-HT2A 차단 효과도 높다.
+S
+
+대표적으로 부작용을 만들어낼 수 있는 수용체
+(멍하고 졸리는 부작용과 관련)
+
+(항히스타민제 - 감기약)
+항히스타민 먹으면 졸린다.
+식욕이 올라가는 효과도 있다.
+Muscarinic receptor.
+-> 차단 시 anti-cholinergic 효과.
+: 멍하고, 변비, 시야 흐림, 입마름.
+=> 건조하게 만드는 효과.
+차단하면 마찬가지로 졸리고, 
+adrenergic R 이므로 차단 시 혈압을 낮출 수 있다.
+=> 멍한 부작용과 관련되어 있다.
+너무 못 자거나 못 먹으면
+이러한 차단 효과가 오히려 작용으로 나타날 수 있다.
+
+D2 차단효과라고 했을 때, 
+D2 receptor occupancy 가 60-80% 일 때 therapeutic range 이다.
+80% 넘으면 S/E 를 만들고, 
+60% 보다 낮으면 치료 효과가 부족하다고 한다.
+Haloperidol 은 비교적 소량만 써도 80% 를 초과한다.
+: 양성 증상은 줄이더라도, 음성 증상과 EPS 가 심하게 나타날 수 있다.
+
+atypical antipsychotics 가 많이 활성화되면서 S/E 가 많이 줄긴했으나, 
+D2 차단만 하면 nigrostriatal pathway 에서도 도파민 차단되면서
+cholingergic 분비를 줄여 파킨슨양 증상의 운동 증상이 생길 수 있다.
+항정신병 약물이 많이 올라갔을 때, (= D2 receptor 가 많이 차단되었을 때)
+대표적인 부작용들이 다음 페이지에 언급된 것들.
+
+“4가지 정도는 기억을 해두시면 좋겠다.”
+
+ 뗚쏫 썃뗫낶ꪧ덓ꤒ 쀂돂쐮땦딮 30%
+ 밮ꚢ 낲땧 쒚 10뛒 麊
+ 띳꺗
+± Tremor, rigidity, bradykinesia
+± Blunted, drooling, festinating gait
+ 딢꼇띳꺗, 뒆뒎띳딒꘲ 돺땎
+ 밮ꚢ
+± 駦ꖟ
+± 썃샢빾끾 덓ꤒ ꫋둿 (2~3 駲뒪)
+ Trihexyphenidyl 5~15mg, benztropine 1~6mg
+± 썃뗫낶ꪧ 덓ꤒ 鬦몊
+㟓ⶒ㥶⹲㎇䕢䋾㓾 㯳䤚ῆ
+Haloperidol 은 6mg 만 먹어도 
+D2 차단 효과가 80% 넘게 나타났으니, S/E 가 잘 생긴다.
+무표정, 뻣뻣하고, restring tremor (가만히 두어도 떨린다.) 
+움직임도 서동이 있다, 걷다가 보면 종종걸음이 되면서 빨라지고 서는 것을 힘들어한다.
+=> 항정신병 약물도 도파민이 너무 차단되면 약물 유발성 파킨슨양 증후군이 생길 수 있다.
+retardation 되어 있어서 오인될 수 있다.
+• 과도하게 차단된 것이므로 약물을 감량 고려
+• 먹고있는 데에도 양성증상이 있다면 감량보다는 항파킨슨 약물을 복용하면서 관찰해볼 수 있다.
+• 그래도 안 되면 약물 교체
+
+ 덓ꤒ 쀂돂 쒚 꿮 낲駚뎦껲 꿮 땒 땊麊
+ 뗚쏫 썃뗫낶ꪧ 덓ꤒ딮 20~25%
+ 띳꺗
+± 鰊땻, ꞟ돆쌲 ꭞ댞, 숲쏚쌮鰆 뎊ꗺ뒊 ꭞ솎駦, 骚꽣 뒖랗돂덒Ꞣ ꇶ 驙 駯댚 駖Ꞣ앞 댟댚 땞랖 ꢑ쌮骶
+랖꽣뗗딒꘲ 됪ꂺ 駪ꂺ쌲ꂺ.
+± 딮땦Ꝓ 씪ꊺ驆鹮 댞뗞ꭖ뗞
+± 髋驿뗗 썟ꆯ딒꘲ ꫊땊驆鹮 뛓ꁪ 驙땊 麁ꂺ骶 숲쏚쌶 뗫ꆚ
+± 땻鰆뗗땎 쀂돂뎦ꆚ 麊꼇땊 꺳鰆랖 댠骶 랖꽣ꇮꁪ 骓썻땊 땞뎊 덓딮 꿲딧ꆚꝒ ꍾ뎊꓾Ꞃꁪ 뒦땎 뛧 쌮鹮.
+ 밮ꚢ
+± 駦ꖟ
+± ͦ-adrenergic blocker (propranolol)
+± Benzodiazepine
+± benztropine
+㩫㫢⿞⓻㯳(Akathisia)
+임상에서 가장 흔하게 보는 EPS 증상
+막연한 불안을 호소하고, 내적 초조함. 계속 움직어야 할 것 같다. 
+병동에서 보면 가만히 못 있고, 앉아있다가 또 움직이고를 반복한다.
+가만히 두고 EPS 가 아니라 불안하네 라고 해서 약을 올리면 
+굉장히 고통스럽게 표현하기도 한다.
+정좌불능 나타나면 일단 감량을 고려
+propanolol 을 쓰면 저하될 수 있다.
+
+ 쀂돂 쒚 꿮 낲駚뎦껲 꿮 땒 땊麊
+ 뗚쏫 썃뗫낶ꪧ 덓ꤒ딮 10%, 骶돃駖 덓ꤒ뎦껲 40%
+ 띳꺗
+± ꠎꞂ, ꡿, 땛꿶, 쏖, ꢎ뾋, 샪ꂺꞂ ꋇ딮 낶몊 땒ꭖ 鯒듷딮 鰊땻ꆚ駖 띳駖
+± Oculogyric crisis, 돆쌮骺ꕖ
+ 밮ꚢ
+± Benzodiazepine (lorazepam, diazepam)
+± Benztropine
+± Diphenhydramine
+ 꿮 땒뎦껲 꿮 뛒 땊麊 麊꼇땊 꺳鰊ꂺ.
+ 돞꧿뗗딒꘲ 꺂둿쌮鰆ꆚ.
+ ㎇⁒₊㧻㧊㌗㯳(Acute dystonia)
+정형 항정신병 약물을 main 으로 쓰는 경우는 많이 없다.
+충동성/위험성이 높아서 haloperidol 주사를 연속으로 넣을 때 경험할 수 있다.
+많지는 않다.
+막 돌아가는 경우가 있다.
+(목이 확 꺾였다던지 ..)
+빠르게 주사해주면 풀린다.
+
+ 갚駖돃뗗, ꭞ꿮딮뗗, 꺗ꆯ꼇 뒊ꆯ땻댶, 띳꺗 랖꽣 駖ꁻ꼇땊 땞뎊껲 骓骚썊덒 쌶 ꭖ땧둿
+ 뗚쏫 썃뗫낶ꪧ 덓ꤒ 땻鰆 쀂덓낲 ꧲ꪧ 듚쎮꼇땊 됂ꕒ駦
+ 뗫쐫쌲 鰆뗚딖 ꭞꡛ쐫쌮鹮 ꆚ샢꧒ 꿮둿몊 髒꧒駦꼇 ꋇ딒꘲ꆚ 껺ꡛ
+ 齎땎, 돂땦, 龢꽦꺗 돂ꭖ, 땻鰆駚 骶둿ꖟ 덓ꤒ 꺂둿 ꋇ땊 듚쎮땎땦꘲ 땧둿 駖ꁻ
+ 띳꺗
+± 땛, 쏖, 뼇 뛒듚딮 ꭞ꿮딮뗗 뒊ꆯ
+± ꧮ꫋뗗땎 鿞 ꏦꁪ 뎒魊 맷鯎Ꞓ, 
+± ꢎ땊鹮 ꧲딚 ꧮ꫋뗗딒꘲ 씪ꊺ驆鹮 ꈦꊲꞂꁪ 띳꺗
+ 밮ꚢ
+± 덓ꤒ 駦ꖟ 쌚둪낲뎦ꁪ 뛧ꂾ
+± Clozapine 딒꘲ 鬦몊 骶ꗺ
+± VMAT2 뎋뗲뗲: Valbenazine
+㰖㡆㎇㤊☯㧻㞶(Tardive dyskinesia)
+대학병원 정신과에서는 급성 환자가 많아서 잘 보기 힘들고,
+교수님이 봤던 입을 계속 오물오물하는 환자가 지연성 운동장애 케이스였다더라..
+계속 도파민을 만성적으로 차단하면, 
+신체가 도파민 수용체를 엄청 늘려서 도파민을 받으려하고,
+매우 늘어난 수용체가 도파민에 민감하게 반응을 해서 
+운동 장애를 만드는 것이 아닐까. 하는 생각.
+오물오물
+감량하면 좋아지는 경우가 꽤 있다.
+아예 중단하는 건 위험성이 커서, 
+Clozapine 과 같은 도파민 차단 효과가 적은
+저역가 항정신병약물 로 교체를 고려한다.
+새로운 기전의 약물이 생겼다.
+(최근에 들어와서 경험이 없다.)
+단기적으로 치료하는 경우 제일 경계해야 하는 부작용이기도 하다.
+다른 증상들은 약을 조절하거나, 부작용 방지 약들을 쓰면 좋아지는데, 
+지연성 운동장애는 그대로 남아있고 비가역적인 경우가 많다.
+
+䂮⬢㠦㩗㩞䞲㣿⨟㦚㺔⓪ ộ㧊 㭧㣪
+듶랖밮ꚢ낲 뗗뗫둿ꖟ딚 듶랖 (DDD) 
+쌮ꁪ 驙뎦 땊뗦딚 ꫊骶 Hojlund J, et al. (2021) LANCET Psychiaty
+이러한 부작용들이 생기면 굉장히 힘들어질 수 있어서
+약물 치료함에 있어서 적절한 용량을 찾는 것이 매우 중요하다.
+60-80% 정도, 
+치료적인 범위로 작용하는 경우가 많다.
+너무 줄여야겠다. 라기보다 S/E 가 최소화되는 범위에서 적정용량 유지가 필요할 수 있겠다.
+
+゚㩚䡫䟃㩫㔶⼧㟓ⶒ 비정형 항정신병약물 에서도 빈도는 낮지만, 
+위의 부작용이 생길 수 있다.
+비정형 항정신병 약물을 썼으니 
+EPS 안 생길거라는 접근은 맞지 않다.
+
+゚㩚䡫䟃㩫㔶⼧㟓ⶒ
+Mauri, et al. (2014) EXCLI journal
+
+゚㩚䡫䟃㩫㔶⼧㟓ⶒ
+Mauri, et al. (2014) EXCLI journal
+D2 차단 효과가 노란 줄.
+Clozapine 은 M1, H1, a1 차단 효과와 5-HT2A 차단 효과가 크다.
+변비가 오고 졸리겠구나 라고 생각해볼 수 있다.
+Olanzapine 은 D2 차단 효과가 높긴한데,
+5-HT2C 를 차단하면 GABA interneuron 을 통해서 DA, NE 를 올려줄 수 있다.
+즉, 소량 썼을 때 항우울 효과를 가질 수 있다. H1 차단 효과가 있으나 졸릴 수 있겠다.
+Lurasidone 은 D2 차단 효과도 있지만, 5-HT7 을 많이 건드린다.
+-> anti-depressant 한 효과가 있다.
+Olanzapine 은 anti-depressant 목적으로 소량 augmentation 으로 많이 사용
+Lurasidone 은 양극성 우울증에서 거의 유일하게 승인된 약제이다.
+Risperidone 은 D2 차단 효과가 굉장히 높다. 정형 항정신병약물과 가장 닮아있는 약제.
+마찬가지로 5-HT2 receptor 에도 affinity 가 높다.
+이러한 형태로 이해해 볼 수 있다.
+(진짜 이 페이지부터 레전드 급발진 밟으시긴 합니다..)
+
+゚㩚䡫䟃㩫㔶⼧㟓ⶒ& ㌞⪲㤊䡫䌲㦮㟓ⶒ(?)
+Kaar, et al. (2020) 
+Neuropharmacology
+새로운 기전들을 통해서 약들을 개발하고 있다.
+modify 를 해서 이러한 receptor 에 작용하면
+어떠한 부가적인 이점이 있지 않을까를 생각해볼 수 있다.
+
+5-HT2A
+atypical antipsychotics 에 제일 대표적인 것이 
+5-HT2A antagonistic effect.
+
+Mesocortical pathway 에서는 5-HT2A 를 차단하게 되면
+도파민 분비를 올릴 수 있다. 
+너무 과도하게 차단된 부분들을 활성화해줄 수 있는 효과.
+(이것도 기억을 .... 하다가 좀 뜸들이시고 다시 말하셨어요 ㅋ
+아까 조현병에서 mesocortical pathway 에서 도파민 분비
+를 늘려주면서 음성증상을 완화할 수 있다는 얘기를 하고 
+싶으셨을텐데 생각이 안 나지 않으셨을까 라는 저의 추측..)
+
+EPS 적인 측면에서 봤을 때
+Nigrostriatal pathway 에서도
+너무 과도하게 차단된 도파민 분비를 
+건들여줌으로써 작용들이 더 일어날 수 있도록 한다.
+(EPS 완화_)
+
+5-HT, DA antagonist 를 썼을 때
+D2 수용체 점유율이 적절하게 되더라.
+cortical 5-HT2A receptor 가
+비정형을 썼을 때 점유가 많이 된다.
+
+mesolimbic pathway 에서는 도파민 차단을 줄여두고
+mesocortical, nigrostriatal , Tuberoinfundibular pathway 에서는
+정상화시킬 수 있겠다.
+=> 5-HT, DA antagonist 가 부작용은 줄이면서 효과는 줄 수 있겠다.
+(완전히 이렇게 가는 것은 아니고 유추해서 모델로 만들어본 것.)
+
+약들 종류가 굉장히 많이있고, 범위들은 넓게 분포한다. 다 외울 수는 없다. Furukawaet al. (2026) eClinicalMedicine
+몇 가지 특징되는 약들은 뒤에서 설명할 것. 그러한 약제의 특징은 알아두면 도움될 것이다.
+
+Furukawaet al. (2026) eClinicalMedicine
+
+Furukawaet al. (2026) eClinicalMedicine
+어느정도 용량에 달했을 때 효과가 가장 좋을까.
+적절한 용량을 찾는 것이 중요하다.
+Aripirprazole 은 10-15mg 이 되면 plateau 에 진입한다.
+이정도 선에서 효과를 많이 지켜볼 필요가 있다.
+Clozapine 은 치료 난치성에 사용을 많이 하는데, 
+용량이 올라갈수록 효과가 많이 올라간다.
+환자가 버틸 수 잇는 선에서는 용량을 더 올려보면 도움이 될 것이다.
+
+D2, 5-HT2A 만 설명드렸는데, 
+atypical AP 가 가지고 있는 receptor profile 은 다양하다.
+다 이해할 필요는 없다.
+신경생물학과 관련해서 몇 가지 기전들은 설명을 드리겠다.
+
+꡾ꊶ 덓ꤒ땊 듚덓꫊ꂺ
+듶딮쌮驢 쑾髒뗗땚
+- 쑾髒, ꭖ땧둿, 麊덓꼇 ꋇ딚
+뙛쌿뗗딒꘲ 骶ꗺ썊 덓뗲 껶뺳
+쌚둪
+승인되었는 약은 당연하게도,
+위약보다 유의미하게 효과적이다.
+이 약이 무조건 좋다라기보다는
+효과, 부작용, 내약성 등을 종합적으로 고려해야 한다.
+
+(주황색 = 효과가 다른 약제보다 좋다. 근거가 강하다.
+색깔이 옅을수록 가능성이 있다. 진해질 수록 근거가 강한 것.)
+Clozapine 만 주황색으로 되어 있고, 나머지들은 비슷하다.
+빨간 네모 박스가 임상에서 많이 쓰는 약제이고,
+이 안에서는 Clozapine 제외하고 효과가 비슷하다.
+S/E 등을 종합적으로 고려하여약제를 선택하면 된다.
+
+
+
+receptor 를 잘 생각해보면 부작용을 잘 유추해볼 수 있다.
+Clozapine 은 M1, a1, H1 차단 효과가 컸다.
+-> 항콜린, 졸림, 저혈압, 체중 증가, 
+또한, dose-dependent 하게 경련을 유발할 수도 있다. 무과립구증도 있고.
+조금은 치명적일 수 있는 부작용이 있어서 Clozapine 이 효과가 좋음에도
+난치성에서 고려되는 이유가 있다.
+Risperidone 은 D2 high potency. 
+-> EPS 가 잘 생길 것이다. (nigrostriatal pathway 에서 도파민 차단 효과가 크면)
+& Tuberoinfundibular 경로에서는 유즙분비 호르몬이 올라갈 수 있어서 상대적으로 이런 부작용이 크다.
+Olanzapine, Quetiapine 은 도파민 차단에 비해서는
+히스타민 차단 효과가 있어서 진정작용, 저혈압, 체중증가에 영향이 있겠다.
+S/E 의 측면에서는 Aripiprazole 이 안전하다. 1차 선택제로 많이 선택된다.
+D2 partial agonist 로 작용하여 EPS 도 안전한 편, 진정 및 저혈압에 대해서도 안전한 편이다.
+(체중증가는 최근 리포트들이 있다.) 그래도 상대적으로 부작용이 적다.
+
+교수님께서 언급하신 부분.
+같은 색깔끼리 연결해서 보시면 
+도움되실 것 같습니다.
+뒤에서 언급되는 약물은
+* Clozapine
+•Olanzapine & Quetiapine
+•Risperidone & Paliperidone
+•Ziprasidone & Amisulpride
+•Aripiprazole & Lurasidone
+(엄...)
+
+ ⒄໸Ḭ⮙᝝ᶠ ᶴʜۄ 성광T⺆I을ຈ ऐྤ ᮩᵰ ᬜќ ᯠ๐᳤ ୸ ̌๐
+ ⤸⛔ᣔዽ᯼ᝈᶄ ṁᤌዽḭ Έ᛭᯼ ᛘ᳕Ȭ࣑
+ ⒄໸Ḭ⮙᝝ ⤼ṁ Ḱ ᡈᵽৰᱬ ᳕෵⺆ќȰᵰ ⲁᶤ⮈ऐ.
+* Ꭼᶽ᳕
+⺇ ⰴᮍ: ᅠ̨࿩ΘΈ 1% Ḱ⳰ (ᛘဉྌᵬ ⴔ᭘ ۚᵸ 0.05% Ȭ෵)
+: 18Ἠ Ȱᵬ တἨ, Ф ᶠ⳰ຈࣀ တघ CBC (ANC) ʬᛘ ⭰᳀
+⺇ ˩๔: ᳕෵ ᶄẠ
+⺇ ᤘ᷑: ᑴထ, ќ࿩᝝ Ḭⰴᮁ, ᤘḰৰ ᶠ᛭, ᤘШᰨ
+⺇ बᛘ⺆ќ⛬: ⋠ἽΈȬ, ̌ⰴथ, ̌ῬῴⰴΈ, ⒔ ⶄ࿨, ῰ṁ, ᤘ⮈
+ዬᑰ⺆᷑⧼ᛵ
+䋊⪲㧦䞖 수용체를 매우 많이 건드린다.
+무스카리닉, 히스타민, alpha, 5-HT7, 5-HT2C (anti-depressant 유사 효과), 5-HT3 (차단 시 오심에 효과적) ... 
+S/E 가 굉장히 적다.
+파킨슨병에서 psychosis 동반할 때 사용 가능하다.
+파킨슨병에서 Clozapine, Quetiapine 을 써볼 수 있다.
+왜 치료저항성에서만 쓰는가.
+> 부작용으로서 무과립구증. 치명적이진 않아서 모니터링을 잘하면 된다.
+절대 호중구 수치를 포함한 CBC 검사를 한다.
+초반에 많이 올렸을 때 
+심근염이 있을 수 있다.
+체중 증가, 진정, 
+심한 변비 (M1 affinity 가 높아서)
+
+῰ṁ, ⮙█࿜ᶽ᳕
+⋠ἽΈȬ, ᶠ᛭ῬῴⰴΈ, ̌ⰴथ
+㢂⧖㧦䞖 䉮䕆㞚䞖
+῰ṁ, ⮙█࿜ᶽ᳕
+⋠ἽΈȬ, ᶠ᛭ῬῴⰴΈ
+ۚᵬ EPSຈ ⤸⛔ᣔዽ Ⲅᶼᶄ ṁᤌዽḭ Έ᛭᯼ ᛘ᳕
+Olanzapine 도 a1, H1, M1 차단 효과가 있어서
+진정, 항콜린 작용 크겠고, 어지러움, 변비도 잘 생기겠다.
+5-HT3 도 건드려서 입맛은 좋아질 수 있겠다. 
+오심에는 효과적.
+Quetiapine 은 5-HT1A partial agonist, 5-HT2C antagonist, NRI ...
+-> anti-depressant 효과도 약간 있다.
+용량이 낮을 때는 항정신병보다는 항우울제 부가요법으로 많이 쓴다.
+(* NRI : NE receptor inhibitor)
+상대적으로 D2 차단에 비해서
+세로토닌 톤이 크기 때문에 EPS 발생이 낮을 수 있다.
+파킨슨병 환자의 정신병 증상에 사용 가능
+
+빨갈수록 대사부작용이 많이 생긴다.
+> Clozapine, olanzapine, Quetiapine
+체중 증가, 혈당, 지질에도 영향을 줄 수 있다.
+상대적으로 안전하다는 약제도 부작용이 아예 없는 것은 아니다.
+Aripiprazole 은 LDL 콜레스테롤에 대해서는 주황색이다.
+마냥 안전하다고는 할 수 없지만, 부작용이 높은 약제들이 있다.
+
+῰ṁ, EPS Έ᛭
+̌⬰ຈඩ⤠ⰴΈ
+Ⰲ㓺䗮Ⰲ☞ 䕪Ⰲ䗮Ⰲ☞
+࿘ᣐ⧄࿘৴ᶄ बᛘ⋠
+EPS Έ᛭, ̌⬰ຈඩ⤠ⰴΈ
+ऐᮽ⮈ ᷑ќῬឹⱁἨᛘṈȬ Ɉቈ੄ᯠ ᶴᵸ
+5-HT2A, D2 차단 효과가 크고,
+adrenergic receptor 도 건드리고.
+simple 하게 D2 차단 효과가 더 커서
+EPS 증상, 고프로락틴혈증이 있고, 
+알파를 건드리니 진정 증상이 있겠다.
+risperidone 의 대사체
+간 대사가 덜해서 간 기능이 저하되어도 비교적 안전하게 쓸 수 있다.
+건드리는 수용체가 비슷해서 부작용도 비슷할 수 있다.
+LAI 가 다양하게 많이 개발되어 있다.
+1개월, 3개월, 6개월에 한 번 맞으면 되어서
+팔리페리돈으로 안정되면 주사제도 생각해볼 수 있다.
+
+ᵸᤉ̨ Ʌᶠ ጡ᳕ (Ꮀጡ)
+QTc ᰜ᷑ Ȭ࣑᝝ᶠ ޾ᵸ
+⋠ἽΈȬȬ ḭᵸ
+㰖䝚⧒㔲☞ 㞚⹎㍺䝚⧒㧊✲
+EPS Έ᛭, ̌⬰ຈඩ⤠ⰴΈ
+ᤌ᷑ ቜᝐ, Ḭ᳕෵᯼ᝈࣀ ᵸ᝝Έ᛭ Ⳕ̨
+반감기가 짧아서 분복해야 한다.
+(쓰기 어려운 이유.)
+기억해야 할 것은 QTc 연장의 부작용
+: QTc 간격이 늘어나 있는 사람들은 사용하기 어렵다.
+체중 증가가 Ziprasidone 이 제일 작다.
+체중 문제가 있다면 Ziprasidone 을 고려할 수 있다.
+D2, D3 만 차단해서 simple 하다.
+fast dissociation 해서 빠르게 빠지면서 부작용이 적다.
+수용체로 보았을 때는 고프로락틴혈증, EPS 가 잘 생긴다,
+신장대사를 해서 간기능 문제가 있으면 고려.
+용량이 적을 때는 음성증상에 효과적이라고 알려져 있다.
+
+῰ṁⳔ̨Ȭ ḭᵸ
+EPS, ᤘ᷑ ̬๔ Ꭼᶽ᳕, Prolactin ΈȬ Ꭼᶽ᳕ ḭᵸ
+⋠ἽΈȬȬ ḭᵬ⧤, ᷑ќῬឹⱁἨᛘṈⱁᶠ ᶴᵸ
+㞚Ⰲ䞒䝚⧒㫎 ⬾⧒㔲☞
+῰ṁ, ⋠Ἵ ΈȬ, बᛘ Ꭼᶽ᳕ᶠ ḭᵸ
+ᤉᛘᱬ ਅቄ ጡ᳕⮠ᮨ ⶍᡄᵔᶠ ᱘ඨȼ
+ᮽХ᝝᷑ᮌᶄ ᳤᳜ᛩⲀ᯼ ᣥᶤ
+비교적 최근 약물.
+Aripiprazole 이 D2 partial agonist 역할을 한다.
+강하게 차단하는데 DA transmission 을 살린다.
+우울증 환자에서 에너지가 떨어지고 동기/보상이 약하면
+Aripipirazole 을 소량으로 쓰면 도파민 전도를 올려줄 수 있다.
+가장 최근에 국내에 도입된
+항정신병 약물
+H1, a1, M1 차단 효과가 없어서 진정효과가 적겠다.
+D2 partial agonist 이므로 EPS 적고, 프로락틴 증가도 적다.
+simple 해서 체중효과가 적은 편. (장기적으로 보면 있다는 보고도 있다.)
+LAI 가 있어서 한두달 주기로 맞을 수 있다.
+-> 순응도가 떨어지면 고려해볼 수 있다.
+진정, 체중증가, 대사부작용 적다.
+(H1, M1 은 차단이 없기 때문.)
+특징적인 부분은 양극성장애의 우울삽화에 쓰는 
+약으로 거의 유일하게 승인되어 있다.
+5-HT1A agonist , 5-HT7 차단이 있어서
+항우울 효과를 대변할 수 있다.
+
+╖㌂ ⳾┞䎆Ⱇ
+⮙ვ ⏀ḭ ᶨṁ
+⋠Ἵ⺆다있롭 ⋗ 6Ἠ တἨ, 3Ɉᴀ, ᶠ⳰ တݰ
+ⰴथ ఼ࣀ 해파기ⷜ킨⺆Ῥῴ 3Ɉᴀ, ᶠ⳰ တݰ⺧ 선됨갈ƨ보Ů년및필⺆복됨보및ƨ보Ů년및필ᵬ 1Ɉᴀ․ ⰴथ ᷘʬ)
+ⰴᮁ⺆ထቁ ᳕෵ ẜḴ Ἵ̨ ᳕෵ ዬ˩ ᤈ
+ᤘḰৰ ᳕෵ ዬ˩ ⳰ ⺧해보됨갈Ů필ű년률갈됨⺆광년레갈ƨ년률필⺆T필űž년및률갈됨필ᵬ ⭰ᡄ)
+⬰ຈඩ⤠ 6Ɉᴀ․, ᶠ⳰ တݰ
+NHS Scotland ეࣴ ࿭❜ᶨṁ
+자주 하기는 힘들고,
+1년에 한 번 정도라도 체크를 해보면서 확인해봐야 한다.
+
+㧻₆㰖㏣䡫㭒㌂㩲
+ᡈᵽৰྨ ޾ᰘ ᷘቈྌᵰ ۚ⏀̌ ᑰᡈᵽ Ⲅᶼ᯼ʸ ৰᳬᶠ ੔
++ ⎈Ш᯼ࣀ⏀ Ȭḭᵨຈ Ɽᶄḭᶤ ᰜΘ˜̨ଐᶠ ጠ̌੄̌ ᶴᵸ
+aHR=3.56, 95%CI=2.68-4.72
+Relapse-free: OAP=11.1%, LAI= 36.4%
+Schoretsanintis G et al. Schizophr Bull. 2022 Mar 1;48(2):296-306.
+매일 약 챙겨먹는 것보다
+한-두달에 한 번 약을 맞는 것은 차이가 크다.
+(비순응 환자에게 도움된다.)
+LAI 를 맞다가 끊은 경우가 
+훨씬 유지가 오래 되었다.
+LAI 가 추가적으로
+효과를 가지고 있지 않을까 하는 생각..)
+
+Relapse (reference treatment : placebo) Tolerability (reference treatment : placebo)
+Ostuzzi G et al. World Psychiatry. 2022 Jun;21(2):295-307.
+재발비율, 순응도를 봤을 때
+LAI 가 위쪽에 많이 차지하고 있다.
+효과와 순응도가 뛰어나다. 라고 연구결과들이 쌓여간다.
+
+삶의 질적인 측면에서도 LAI 사용군이 약을 먹는 경우보다도 더 높고, 좋아지더라.
+라는 연구들이 이루어지고 있는 단계
+
+Part 3.
+䟃㤆㤎㩲
+
+DSM-5㠦㍲ 䟃㤆㤎㩲Ṗ㝆㧊⓪⻪㥚
+᳤᳜᷑ᮌ, Ꮄ᭴᷑ᮌྨ ⨘⮔⮄ࣀ ऐᡄ ᰭᰙ
+Ἠ᳀᳤᳜᷑ᮌ, Ῥឹ᝝᳤᳜᷑ᮌ ଝᶄ ᳤᳜᷑ᮌ
+̡ⲕ᷑ᮌ, ዀᎴ᭴᷑ᮌ ଝᶄ Ꮄ᭴᷑ᮌ
+Ɂቁ᷑ᮌ
+Ფ᛭⳰ᣐ⣤ิᣐ᷑ᮌ, ḭᵽ᷑ᮌ
+ᤌ⋠Έ᛭ ሻ ̬๔ ᷑ᮌ
+ଝଝ Ȭ᷑ ܼ࿘ ᛘ᳕੄ࣀ ᮩᅨ
+ᮽХ᝝ ሻ ̬๔ ᷑ᮌ
+ќᎰ᭴ṁṈȬ Ἵᤘ
+⮙᳤᳜Ṉ ᛘ᳕ ᤈ ẜΈ⺆˩ẜΈ ḰⲄ̨ ⱨᷘ᝝ Έ᛭ ⲁᶤᶠ
+⭰᳀
+정신과에서 제일 많이 쓰는 약제이다.
+항우울제를 양극성에서 쓸 수 있는가?
+MDE 삽화가 있더라도 전문가 간의 합의가 이루어지지 않았다.
+어떤 군에서는 기분을 더 불안정하게 만든다 라는 그룹과
+필요할 때는 쓰면 좋다 라는 그룹이 있다.
+양극성에서는 기분안정제가 중심이라는 것은 합의가 되어있다.
+항우울제 사용하더라도 쓰고나서 다른 증상으로 전환되거나 더 예민한 증상이 있는지 확인이 필요하다.
+
+⳾⏎㞚⹒Ṗ㍺ὒ㑮㣿㼊Ṗ㍺
+ეޤ᭰ረ Ȭᝐ
+NE, 5-HT, DA ᤌⱤ Ꭼẝᶠ ᳤᳜ Έ᛭᯼ ќᰘ
+⮙᳤᳜ Ⳕ̨ᶄ Ῥᰜᵰ ᝐႱ⮌ ᡄ ᯲ᵸ
+ᡄ᳕⋠ Ȭᝐ
+ṁ᛭ ᤌⱤ ⽄⻟Ḱघᅨῴ ȼី ⽄⻟ጠ᛭ḭ ᡄ᳕⋠ upregulation
+ᡄ᳕⋠ደ ቄᵽᵬ ऐྨ ᡄ ᶴᵸ
+신경생물학에서 얘기했던 부분들.
+신호를 올리면 우울이 좋아질 것이다 라는 가설.
+항우울제를 쓰면 분비는 수시간내로 올라가는데
+치료 반응은 2주 정도 이상 기다리라고 한다.
+(-> 수용체 가설을 통해서 설명.)
+이런 것들이 다시 정상화되어야 치료 효과를 가진다.
+수용체 가설을 기반으로 해서 약들이 개발되었다.
+
+Nutt., (2008) J Clin Psychiatry
+임상적으로는 이러한 형태의 특징들을 관찰해서
+맞는 증상들에 대한 약을 사용해 본다.
+1차 시험에서도 냈었는데, 보상이 떨어지거나 alertness 가 떨어지면
+DA, NE 를 차단하는 Bupropion 등을 써볼 수 있다.
+
+㧧㣿₆㩚㠦➆⯎ 䟃㤆㤎㩲⿚⮮
+˰ᰠ ब⪈ ᮩᅨ
+SSRI Fluoxetine, Sertraline, Paroxetine, Citalopram, Escitalopram, Fluvoxamine
+SNRI Venlafaxine, Desvenlafaxine, Duloxetine, Milnacipran
+NDRI Bupropion
+SARI Trazodone
+NaSSA Mirtazapine
+TCA Amitriptyline, Imipramine, Clomipramine, Nortriptyline
+MAOI Tranylcypromine, Phenelzine, Moclobemide
+작용 기전에 따라서 매우 다양하다.
+a2 차단하는 것이 대표적으로 Mirtazapine
+TCA, MAOI 는 요새 잘 안 쓴다.
+약들을 보고 어떤 계열인지 정도는 알아둘 필요가 있다.
+
+TCA⓪ 㡂⩂ 㑮㣿㼊⯒☯㔲㠦㹾┾
+⪈ḭ Ⳕ̨⺆Ꭼᶽ᳕
+T성튬I⺆모성I⻟ᯡṈ ⮙᳤᳜ Ⳕ̨
+H1 ⋠ἽΈȬ⺆Ấ࿨
+M1 ዬᑰ⺆ᤈᮨ ⵼࿨⺆Θȴ
+Ƚ1 ќ࿩᝝ Ḭⰴᮁ⺆ᯠῬศ
+̨෵ጡ᳕ ᤈ Na+ ⟡ຈ ≔औ᯼ ଡ଼ྤ ᤘ᷑ৱ᝝ᶠ Ἵ᳀⮄ऐ.
+제일 고전적인 항우울제. 
+다 건드린다.
+효과는 꽤 TCA 가 좋다고 알려져있는데,
+요새는 S/E 에 대한 부분들이 커서 
+TCA 를 고용량으로 쓰지 않는다.
+심장독성이 리포트되어서
+약물 음독이 나타나는 자살시도에서
+TCA 과량 처방해서 먹으면 정말 위험하다.
+효과적인 측면은 여러 개를 건드리니까 좋다지만, 
+S/E, 심장독성 부작용이 있어서 많이 쓰진 않는다.
+
+SSRI
+Ȭ᷑ ⶀⶴ ⋄ቕ੄ࣀ⮙ ᳤᳜Ṉ
+᛭बḭᵨຈ Ꭼᶽ᳕ ḭ̌ ᭴Ḱ⮔
+가장 많이 쓰는 계열이 SSRI 계열.
+가장 clear 한 것이 escitalopram. 
+Sertraline 은 DA 차단 효과가 약간 있고, 
+fluoxetine, paroxetine 은 NRI 도 있다.
+Paroxetine 이 M1 건드리므로 멍하고, 변비 부작용
+
+Kasper (2010) Neuropsychiatric Disease and Treatment
+Desvenlafaxine
+Bupropion
+SNRI
+NDRI
+⟡Έ, ᯼ܴῬ Ḭ⮄ ଝᶠ ਅቄ੄ࣀ˩ ᳜ ᢩʸ ̌๐
+ᅠᶄ᳁, ጠ᛭ Ḭ⮄ ଝ
+дᰜ⒄໸ຈৰ ᛘ᳕
+SNRI 는 5-HT, NE reuptake 를 같이 차단
+약에 따라서 차단 비율이 다르다.
+Milnacipran 이 NE 차단 비율이 상대적으로 크고,
+Venlafaxine 은 dose 를 많이 올려야 NE 차단 효과가 있다.
+Venlafaxine 의 대사체가 Desvenlafaxine 이고, 얘를 더 많이 처방한다.
+통증이 동반되는 우울증, 에너지가 떨어져있으면 Desvenlafaxine 을 고려한다.
+Velna ~ 에서 Des ~ 로 대사된 이후 NE 차단이 높아진다.
+T
+L
+
+
+
+SNRI 라고 해도 세로토닌이 크다.
+상대적으로 SSRI 에 비해 적을 뿐.
+NE transporter 도 많이 건드리고.
+Mirtazapine 은 a2 차단 효과가 있고,
+Agomelatine 은 Melatonin receptor agonist + 5-HT2C antagonist.
+(-> 5-HT, NE 직접 차단 효과가 거의 없는데 항우울 효과가 있다.)
+Multiple 기전으로 개발된 Vortioxetine 
+여러 수용체를 같이 건드린다.
+SSRI 는 
+세로토닌 수용체 차단
+효과가 크다.
+
+Brainstem Vomiting Center- Nausea and vomiting
+Spinal cord- Sexual dysfunction
+Gut- GI cramps/Diarrhea
+Sleep Centers- Insomnia
+제일 흔하게 나타나는 부작용이
+약 먹고 수일 간 매쓱하다. 울렁거린다. 장에 세로토닌 수용체에 작용해서 설사
+spinal cord 에 작용하여 성기능 장애.
+(쾌감이 떨어지고, 사정지연)
+불면증
+대표적인 것이 Nausea, Vomiting, 
+Headache, Sexual dysfunction ,..
+SSRI S/E
+
+ 5-HT1A receptor
+Rausch et al., 2006, Neuropsychopharmacology
+- 낶骓꼎쇂딮 ꧲쐪 꽣ꆚꝒ 뙆뗞쌮ꁪ ꯢꗞ땊빂 돃쌶
+㎎⿖Receptors 㡃䞶 신경생물학에서 다시 가져왔다. (;;)
+수용체 기반으로 이해해보려면 remind 해보는 것이 좋다.
+수용체가 너무 많이 발현되어 있으면
+전달체계에도 영향을 주기 때문에
+수용체를 정상화하는 것이
+항우울제의 작용 기전.
+5-HT1A agonist 를 하면
+수용체 기반으로 항우울 효과가 있겠다.
+
+ 5-HT1B/D receptor
+Nautiyal et al., 2017, F1000 Research
+Stahl's Essential 
+edition਺) ࢇԦٱ ֆЯ (ࢿ߮ ࢻऐ ࡶষԛ ؏HT5- ࢂ۰߾ֆЯ ۍ঵ - th4 ,Psychopharmacology
+말단에서의 브레이크를 하지 않고 풀어주면
+세로토닌 방출이 쉬워진다.
+-> antagonist 를 쓰면 항우울 효과.
+
+ 5-HT2A receptor
+GABA interneuron 딮 5-HT2A(சٗ۽ ܹࡈ(঑Ꝓ 맾ꂾ딚 뾋썊 ꆚ샢꧒, 齎Ꝋ뎦싚黺싚Ꞇ, 
+꼎꘲뽶ꂢ ꧿뭲딚 듶ꆚ
+Poian et al. Cuneus. 2023
+S/E 측면에서 얘기했다.
+antagonist 를 쓰면 GABA interneuron 을 억제하여 
+5-HT, NE, DA 방출을 유도한다.
+
+ 5-HT2C receptor
+Stahl's Essential 
+Psychopharmacology, 
+4
+th edition
+龢駚딮 GABA interneuron 뎦 듚밮쌲 씻ꭚ꼇 꿮둿몊꘲, 5-HT駖 骆쌿쌮ꡊ GABA ꭚ갚駖 ꁮ뎊
+뗚뗚ꈦ돓(PFC)딮 출노|민통시ꭚ갚Ꝓ 뎋뗲 antagonist 를 쓰면 NE, DA 분비를 올릴 수 있다.
+이 기전을 쓰는 것이
+agomelatine
+
+ 5-HT7 receptor
+Pehrson et al., 2013, CNS Spectrums
+Stiedl et al., 2015, Frontiers in pharmacology
+Raphe됖 쌒랞딮 GABA interneuron뎦 뙊떂쌮ꡆ, 땦鯏 낲 GABAꝒ 뾋썊
+뗚뗚ꈦ돓딒꘲딮 5-HT ꭚ갚Ꝓ 뎋뗲
+Raphe, GABA interneuron 에 존재하여,
+antagonist 를 쓰면 5-HT 분비를 올려 항우울 효과를 가진다.
+(vortioxetine)
+
+Cottingham et al., 2012, Neuroscience and behavioral review
+ Alpha 2 receptor
+계속 우울증이 나는 경우
+a2 autoreceptor expression 이 올라가 있으므로,
+a2 차단제를 주면 신경전달물질 분비를 다시 정상화할 수 있다.
+
+ⶀ⮈ ᱐ᤘᎬᶽ᳕
+ऐќḰᵰ Ȭ῰ ⮙᳤᳜Ṉ
+᳤᳜ Έ᛭ Ἵ ᶤῬќ࣑ ᯼Ⳕ̨Ȭ ᶴऐࣀ ጠ̌
+⽊䕆㡻㎎䕊
+᯼ᣐ┬⛬ረᶠ ⮙᳤᳜Ṉຈ ᛘ᳕
+⒄໸Ḭ⮙᝝᳤᳜Έ, е᝝ ᶼᛠ ᴰⰄ᝝ᶠ ޾ᵬ ˩᳜ ᛘ᳕
+ⰴᮁዬⲀ, ⮠࿘ Έ᛭ ଝ᯼ ब⮈ ეࣴ᳀⭰ ࿭❜
+䅖䌖⹒
+Vortioxetine
+; 5-HT 차단 효과도 있겠지만, multi-function 을 가진다.
+5-HT1A agonist, 
+5-HT1B partial agonist,
+5-HT1D antagonist,
+5-HT7 antagonist .. 
+-> 항우울 효과를 가질 수 있다.
+5-HT3 는 차단하면 오심이 줄어야 하는데,
+가장 오심 부작용이 많은 것이 Vortioxetine 이다. (모순적)
+처음에 일시적으로 5-HT3 에 agonistic effect 를 가졌다가
+antagonistic effect 를 가지는 것으로 알려져있어, 오심이 초반에 나타난다.
+초반에 오심 부작용을 잘 봐줘야 하는 약물이다.
+다기전을 가진 항우울제로서 역할할 수 있다.
+MDD 진단기준 중에서 attention 이 떨어지는 것이 있다.
+우울증이 좋아지면 인지기능이 좋아질 것이라서,
+인지기능 개선 효과가 다른 약들보다 낫다. 는 보고가 있다.
+분명히 약만의 효과인가? 에 대해서는 완전하지 않다.
+5-HT7 을 건드리는 약들이 그러한 보고가 되는 것 같다.
+
+ⶀ⮈ ᱐ᤘᎬᶽ᳕
+ऐќḰᵰ Ȭ῰ ⮙᳤᳜Ṉ
+᳤᳜ Έ᛭ Ἵ ᶤῬќ࣑ ᯼Ⳕ̨Ȭ ᶴऐࣀ ጠ̌
+⽊䕆㡻㎎䕊
+᯼ᣐ┬⛬ረᶠ ⮙᳤᳜Ṉຈ ᛘ᳕
+⒄໸Ḭ⮙᝝᳤᳜Έ, е᝝ ᶼᛠ ᴰⰄ᝝ᶠ ޾ᵬ ˩᳜ ᛘ᳕
+ⰴᮁዬⲀ, ⮠࿘ Έ᛭ ଝ᯼ ब⮈ ეࣴ᳀⭰ ࿭❜
+䅖䌖⹒
+Esketamine 이 항우울제로 사용된다.
+NMDA antagonist 효과.
+해리 증상이 있을 수 있어서 모니터링하면서 치료해야 한다.
+
+ᡄႠ, ῰ṁⳔ̨
+᱐ᤘ, ᶱဇḬ⮄᯼ Ⳕ̨ḭᵨຈ ᛘ᳕Ȭ࣑
+alpha2 ሻ 5-HT2A,2C ≔औᶄ ⮙᳤᳜Ⳕ̨
+⹎⯊䌖㧦䞖(NaSSA) 㞚ἶⲲ⧒䕊
+MT1,2 Ⳕⰰ (ᶨἨќ࿘ଘ Ɉᝌ)
+5-HT2C ᶄ ⮙᳤᳜Ⳕ̨
+Ȱќ࣑ ʬᛘ ⭰᳀ (AST/ALT)
+세로토닌 직접 안 건드려도
+항우울제로 승인되는 약제.
+H1 antagonistic, a2 antagonistic.
+-> 어지러울 수 있고, 졸릴 수는 있고,
+ 혈압에 영향을 줄 수는 있구나.
+근데 Mirtazapine 은 
+그러한 효과는 크게 없는 것 같다.
+5-HT3 차단 효과가 있어서
+오심에 효과적으로 쓸 수 있다.
+그래도 제일 메인은 a2 antagonistic effect 이고,
+5-HT2A/2C antagonistic 이라서 항우울 효과가 있다.
+가장 늦게 국내 도입된 약제.
+기전이 독특하다.
+Melatonin 을 직접적으로 건드린다.
+수면 양이 직접적으로 좋아지는 것은 아니지만,
+일주기 리듬 개선에 효과적.
+주의해야 하는 것이 간기능 검사가 필요하다.
+다른 항우울제에 비해서 간독성이 보고된 부분이 있다.
+처음에 약을 사용할 때 간기능 정상인지를 봐야 한다.
+용량을 올릴 때에 확인을 해야 할 수 있다.
+
+ͥ의시꿮둿몊 맾ꂾ ᤝ시출노|속-HT ꧿뭲 ꆯ낲 띳駖
+직접적으로 세로토닌을 건드리진 않지만, 
+a2 차단해서 5-HT, NE 방출을 증가시킨다.
+
+CANMAT 이라고 캐나다에서 발간하는 치료 가이드라인.
+용량을 적어둔 것이 있는데 다 외울 필요는 없고, 
+first-line 에 들어가는 약들이 설명이 다 된 것이다.
+SSRI
+SNRI
+NPRI
+NaSSA
+
+second line 은 비슷비슷하다. : 주로 TCA
+효과가 부족하면 써볼 수는 있는데,
+S/E 때문에 이차적으로 밀려났다.
+Quetiapine 이 눈에 들어오는데,
+얘는 항정신병 약물인데 second-line 에 들어와있다.
+다른 항우울제와 비슷 수준.
+항정신병 효과로는 600-800mg 정도로 쓰는데,
+150-300mg 정도 쓰면 항우울 효과가 있다.
+분류만으로는 다 설명할 수 없는 약제들이 있을 수 있다.
+
+꡾ꊶ 썃뒆뒎뗲ꁪ
+듚덓뎦 갚썊 쑾髒駖
+꓆뎊鹮骶 덓ꤒ 駚
+맾땊ꁪ 빂랖 댠딢
+- 쑾髒, ꭖ땧둿, 
+麊덓꼇 ꋇ딚
+뙛쌿뗗딒꘲ 骶ꗺ썊
+덓뗲 껶뺳 쌚둪
+모든 항우울제들이 위약에 비해서 효과가 좋다.
+차이를 보고했는 부분들이 있는데, 연구마다 좀 다르다. 
+아직까지는 차이가 크지 않다 정도.
+
+꡾ꊶ 썃뒆뒎뗲ꁪ
+듚덓뎦 갚썊 쑾髒駖
+꓆뎊鹮骶 덓ꤒ 駚
+맾땊ꁪ 빂랖 댠딢
+- 쑾髒, ꭖ땧둿, 
+麊덓꼇 ꋇ딚
+뙛쌿뗗딒꘲ 骶ꗺ썊
+덓뗲 껶뺳 쌚둪
+비슷한 결과.
+
+0ƌŽŵyϱϰയϮϯϭyƌĞĐŽƌĚƐ͕yϭϭϱyƐƚƵĚŝĞƐy;ϯϬയϰϮϴyƉĂƌƚŝĐŝƉĂŶƚƐ͖yŵĞĂŶyĂŐĞyϰϱͼϯyǇĞĂƌƐy΀^“yϴͼϱ΁͕yϮϬയϬϲϲy΀ϲϲй΁yĨĞŵĂůĞͿyǁĞƌĞy
+included. In head-to-head continuation and continuationʹextension design studies (35 studies; n=9888), 
+sustained response differed across antidepressants. Escitalopram (OR 1·62, 95% CI 1·21ʹ2·18), duloxetine (OR 
+1·57, 1·08ʹ2·26), and agomelatine (OR 1·40, 1·06ʹ1·85) showed higher sustained response rates than 
+fluoxetine. Bupropion and reboxetine showed lower sustained response rates against five other antidepressants 
+in the league table of pairwise comparisons. Escitalopram (OR 0·60, 0·43ʹ0·83) and duloxetine (OR 0·64, 0·44ʹ
+0·95) demonstrated lower all-cause discontinuation compared with fluoxetine, while reboxetine and 
+milnacipran showed higher all-cause discontinuation against seven and three other antidepressants, respectively, 
+in the league table of pairwise comparisons. Sensitivity analyses incorporating enrichment-design studies 
+corroborated these results. However, the certainty of evidence of the network meta-analysis results and the risk 
+of bias in the included studies (19 [54%] of 35 had high risk of bias) might limit the reliability of the current 
+findings.
+연구결과가 다르다고 하는데,
+어떤 약물은 Escitalopram, duloxetine, agomelatine 이 fluoxetine 보다 효과가 좋더라는 보고가 있다.
+그러면 모든 환자들에게 fluoxetine 보다 escitalopram 을 쓸 것인가? 는 다른 문제이다.
+상황보고 판단해야 한다.
+
+위약보다는 다 좋다.
+Trazodone 은 CANMAT 에 second-line 으로 들어와있다.
+효과가 약간 약한데, 수면효과로 많이 쓴다. 치료용량까지 쓰는 경우는 거의 없고.
+다른 약들은 거의 비슷하다. 효과가 비슷비슷하구나 ~
+
+Pillinger et al., 2025, Lancet
+
+Pillinger et al., 2025, Lancet
+부작용의 경우, 대표적인 것은 기억해두면 좋다
+Amitriptyline 은 체중증가, 혈압, HR, 심장부작용이 크다.
+TCA 는 이러한 부작용이 크다. (특히 심장 관련해서)
+SNRI 는 처음 보고보다는 위험성이 크지 않지만, 혈압을 조금 올릴 수 있다.
+고혈압이 심하면 일차적으로는 SSRI 등이 더 안전할 수 있다.
+Desvelafaxine, velnafaxine 이 수축기, 이완기 혈압을 올릴 수 있다.
+Mirtazapine 은 다른 부작용보다도 체중을 올릴 수 있다.
+5-HT3 antagonistic effect 도 있고.
+우울증은 입맛 없고 잘 못자는 증상이 있어서 치료목적으로 쓸 수도 있다.
+근데 좋아지면 체중증가 때문에 고민되는 부분이 있다.
+SSRI 계열은 전반적으로 안전하다.
+
+Compared with that for sertraline, estimated 6-month weight gain was higher for escitalopram (difference, 0.41 kg [95% 
+CI, 0.31 to 0.52 kg]), paroxetine (difference, 0.37 kg [CI, 0.20 to 0.54 kg]), duloxetine (difference, 0.34 kg [CI, 0.22 to 0.44
+kg]), venlafaxine (difference, 0.17 kg [CI, 0.03 to 0.31 kg]), and citalopram (difference, 0.12 kg [CI, 0.02 to 0.23 kg])
+
+Compared with that for sertraline, estimated 6-month weight gain was higher for escitalopram (difference, 0.41 kg [95% 
+CI, 0.31 to 0.52 kg]), paroxetine (difference, 0.37 kg [CI, 0.20 to 0.54 kg]), duloxetine (difference, 0.34 kg [CI, 0.22 to 0.44
+kg]), venlafaxine (difference, 0.17 kg [CI, 0.03 to 0.31 kg]), and citalopram (difference, 0.12 kg [CI, 0.02 to 0.23 kg])
+어느정도의 용량에서 weight gain 이 되는가?
+처음에는 SSRI 는 체중이 안 는다고 했었고 중립적이다로 보고했는데
+장기적으로 몇년씩 먹는 경우는 체중 증가가 조금 있긴하네.. 하지만 아주 크진 않다. 
+상대적으로는 Sertraline 이 조금 적더라.
+그에 비교했을 때 escitalopram, paroxetine 등이 조금 더 체중이 증가하더라 라는 보고
+기억해야 할 것은, 전반적으로는 안전하다.
+장기적으로 먹었을 때는 체중 증가가 있을 수 있다.
+우울증이 오래되면 활동이 줄고 에너지가 떨어지는데, 
+이게 약 때문인지 우울증 때문인지를 다 컨트롤할 수 없어서 그정도로만 그냥 이해하면 된다.
+
+
+
+심장이 안 좋으면 TCA 계열은 안 쓰는 것이 좋겠다.
+소량으로 augmentation 은 문제가 없을 수 있지만, 
+고용량으로 쓰는 것들은 위험할 수 있다.
+QT interval 에 영향을 주는 약 중 대표적으로 Escitalopram. 
+S/E 와 DDI 가 별로 없어서 처방이 제일 많이 되는 약인데, 
+QT interval 부분은 알고 있어야 한다.
+SSRI 중에서 QT interval 을 늘릴 수 있는 약이 Escitalopram.
+Amitriptyline 은 TCA 니까 당연히 그렇다.
+QT interval 이 높다면 항우울제 중에서 Escitalopram 보다는 Sertraline .
+Sertraline 이 심장부작용이 있을 때 안전하다.
+
+㧚㌗㠦㍲㻮⹿ 㡞㔲
+몊뛧 띳駖, ꃖ꺂띳쒚魆 뒆ꗺ Bupropion, Fluoxetine, Agomelatine, Vortioxetine
+낳둫ꭖ랚, 돺냂 Mirtazapine
+QTc 돆땻 려물냂땻 랞쐮 뒆ꗺ Sertraline 
+꼇鰆ꁻ 땻댶 Bupropion, Mirtazapine, Agomelatine, Vortioxetine
+骶쏞댫 SSRI 
+Ꞣ꼇 뾋띳, 낶骓ꪧ띳 ꆯꧮ Duloxetine, SNRI
+딱 이렇게 쓰라는 원칙은 아니지만 고민은 해볼 수 있다.
+요즘은 국시보면 사례주고 어떤 약제 선택을 하는지가 많아서
+대략적으로 이런 개념들을 가지고 있으면 문제 풀 때 도움된다.
+대표적으로 살 찌는 약은 Mirtazapine.
+체중 증가일 때 피해야 할 것이다.
+Fluoxetine 은 폭식에서도 쓴다. 상대적으로 체중 증가가 적다.
+Agomeltaine, Vortioxetine 도 비교적 안전하다.
+그래도 장기적으로 봐야 한다.
+(필야) Escitalopram 보다는
+Sertraline 쓰라고 했었죠.
+SSRI 가 sexual dysfunction 을 유발할 수 있었는데,
+성기능 장애에서 안전한 것으로 대표적으로 Bupropion, Mirtazapine ..
+Agomeltaine, Vortioxetine 은 SSRI 에 비하면 낮다 라고 되어 있다.
+세로토닌을 건드려주는 것이 치료에 도움되겠다 라고 생각했는데,
+성기능 장애가 있다면 vortioxetine 을 고려해 볼 수 있다.
+escitalopram 과의 직접적인 비교에서 성기능 장애가 덜하다고 한다.
+SNRI 계열보다는 SSRI 가 혈압에 안전하다.
+고혈압이 심하면 NE 를 건드리는 것보다는 
+5-HT 를 건드리는 것이 낫다.
+Duloxetine 은 Fibromyalgia 에 승인받아서 쓴다.
+통증 심하면 Duloxetine, SNRI 를 고려해볼 수 있다.
+정답지는 아닌데, 
+이러한 단서가 있으면 
+우선적으로 조금 더 고려해볼 수 있는 
+약제들을 선택할 때 도움되겠다.
+
+⽊ṫ 㣪⻫
+ၨḬ ῰औ, ᡈᵽৰ, ⏕Ꮀ⮈ ⒄໸ ᤈৰ, ᮽХ᝝ Ȭ࣑᝝̨ ਅቄῴⲄᵰ ᷘ⧵Ȭ⮈ऐ.
+Lithium
+ᶼᛠ ⮵ਅ᯼ Ⳕ̨, औХ᝝, ᮽХ᝝ ᳤᳜Έ᯼ ე੼ Ⳕ̨
+᳀⭰ ࿭❜ࣴე ̨࣑Ƚ᛭ᝌќ⺆࣑ᤌќ
+ᑰṁⱁ ⮙ṁᤌዽᮩᅨ
+aripiprazole, olanzapine, quetapine ଝ
+ṁẸᎴ̨࣑ बᛘ Ꭼᶽ᳕ ⧵Ȭ
+Lamotrigine
+ᮽХ᝝ ᳤᳜Έ᯼ Ἠຈ ᛘ᳕
+Methylphenidate
+ADHD ਅቄᤈ ̌๐
+ᎴႠ ଝ Έ᛭ ̬≜ ⭰᳀
+우울증 치료에 있어서 항우울제만으로 치료가 부족하다면
+이러한 약들을 고려해볼 수 있다.
+자살 행동에 직접적으로 효과 있는 것이 Lithium, Clozapine.
+양극성에서도 Lithium 이 많이 선택된다.
+다만, 신독성, 갑상샘 독성이 있어서
+신기능이 너무 떨어지거나 갑상선 기능이 저하되면 조심해서 써야 한다.
+기전들을 생각해보면, 
+비정형 항정신병약물이 항우울 효과가 있을 수 있겠구나.
+simple 한 escitalopram 으로 치료를 하는데, 
+수면 장애, 잘 못 먹고 의욕 없으면
+5-HT2C antagonist 한 olanzapine 도 같이 써보면 
+효과가 있겠다고 생각해볼 수 있다.
+Aripiprazole, Olanzapine, Quetiapine 은 
+우울증상에서도 같이 사용되는 약들이다.
+약물 쓸 때 다른 S/E 생기는지 관찰해야 한다.
+양극성 우울증에서 주로 사용한다.
+첫 삽화가 우울로 오는 경우가 있다.
+항우울제 반응이 미미하거나 안 좋을 수 있다.
+그때 Lamotrigine 쓸 수 있다.
+수면에 영향을 줄 수 있다.
+
