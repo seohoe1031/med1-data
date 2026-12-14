@@ -76,7 +76,11 @@ h2.sec{font-size:15px;margin:18px 0 4px}
 .qbar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .qbar .wrap{display:flex;gap:10px;align-items:center;padding-top:8px;padding-bottom:8px}
 .qbar .ttl{flex:1;font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.qbar .ix{font-variant-numeric:tabular-nums;color:var(--mut);font-size:14px;white-space:nowrap}
+.qbar .ix{font:inherit;font-variant-numeric:tabular-nums;color:var(--mut);font-size:14px;white-space:nowrap;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:5px 9px;cursor:pointer;min-height:34px}
+.qbar .ix:empty{display:none}.qbar .ix::after{content:" ▾";font-size:10px;opacity:.7}
+.jpop{display:flex;gap:8px;align-items:center;padding:8px 0 10px;font-size:14px}.jpop[hidden]{display:none}.jpop label{white-space:nowrap;color:var(--mut)}
+.jpop input{flex:1;min-width:0;max-width:7em;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.jpop .qb{min-height:40px;padding:8px 14px}
 .swap{border:1px solid var(--vi);background:var(--card);color:var(--vi);border-radius:10px;min-height:44px;padding:0 12px;font:inherit;font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer}
 .icon{border:1px solid var(--line);background:var(--card);border-radius:10px;min-width:44px;min-height:44px;font-size:18px}
 .prog{height:3px;background:var(--line)}.prog i{display:block;height:100%;background:var(--vi);transition:width .2s}
@@ -192,10 +196,11 @@ details.key summary{font-weight:600;cursor:pointer;color:var(--vi)}
 <div id="quiz" hidden>
   <div class="qbar"><div class="wrap">
     <button class="icon" id="back" aria-label="목록으로">←</button>
-    <div class="ttl" id="qttl"></div><div class="ix" id="qix"></div>
+    <div class="ttl" id="qttl"></div><button class="ix" id="qix" aria-haspopup="dialog" aria-controls="jpop" title="눌러서 번호로 이동 (G)"></button>
     <button class="swap" id="qswap" hidden></button>
     <button class="icon" id="qreset" aria-label="이 목록 기록 초기화" title="기록 초기화">↺</button>
-  </div><div class="prog"><i id="qprog"></i></div></div>
+  </div><div class="prog"><i id="qprog"></i></div>
+  <div class="wrap"><form class="jpop" id="jpop" hidden autocomplete="off"><label for="jpN" id="jpL">몇 번으로 갈까요?</label><input id="jpN" type="text" inputmode="numeric" pattern="[0-9]*" enterkeyhint="go" maxlength="4"><button class="qb" id="jpGo" type="submit">이동</button><button class="qb ghost" id="jpX" type="button" aria-label="닫기">✕</button></form></div></div>
   <div class="wrap"><div class="dlg" id="qresetDlg"><span id="qresetTxt"></span><div class="row"><button class="qb" id="qresetYes" style="background:var(--sa)">초기화</button><button class="qb ghost" id="qresetNo">취소</button></div></div></div>
   <main class="wrap qwrap" id="qmain"></main>
   <div class="nav"><div class="wrap">
@@ -220,7 +225,7 @@ QCOL.apply(QCOL.get());
 const $=s=>document.getElementById(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='121420';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='121421';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 /* 색상 고르기: 헤더 「색상」 → 강조 색 5가지·화면(기기 설정/밝게/어둡게). 이 기기에만 저장, 모든 과목·화면에 같이 */
 function colUI(){const v=QCOL.get();
@@ -414,7 +419,7 @@ function renderQ(){
   if(it.sa){body=`<div class="opts"><button class="qb" id="reveal">정답 보기</button></div>`}
   else{const cs=cutSet(it.id);
     body=`<div class="elrow"><label><input type="checkbox" id="elimChk"${opt.elim?' checked':''}> 오답 소거</label><span>${opt.elim?'보기 오른쪽 ✕ 를 누르면 지워져요':'켜면 아닌 보기를 ✕ 로 지울 수 있어요'}</span></div>${multi?`<p class="note" style="margin:10px 0 0">정답 ${it.a.length}개를 고른 뒤 채점하세요.</p>`:''}<div class="opts${opt.elim?' elim':''}">${it.o.map((o,i)=>`<button class="opt${opt.elim&&cs.has(i+1)?' cut':''}" data-i="${i+1}" aria-pressed="false"><span class="n">${NUM[i]||i+1}</span><span class="t">${esc(o)}</span>${opt.elim?`<span class="x" data-x="${i+1}" role="button" aria-label="${i+1}번 보기 지우기" title="지우기 (Shift+${i+1})">✕</span>`:''}</button>`).join('')}</div>${multi?'<div class="row"><button class="qb" id="grade">채점</button></div>':''}`}
-  body+=`<p class="kbd"><kbd>1</kbd>~<kbd>${it.o?Math.min(it.o.length,9):5}</kbd> 답 고르기 · <kbd>Shift</kbd>+숫자 오답 소거 · <kbd>X</kbd> 소거 켜기/끄기 · <kbd>Enter</kbd>/<kbd>→</kbd> 다음 · <kbd>←</kbd> 이전 · <kbd>R</kbd> 다시 풀기 · <kbd>S</kbd> 스크랩 · <kbd>M</kbd> 메모 · <kbd>Esc</kbd> 목록</p>`;
+  body+=`<p class="kbd"><kbd>1</kbd>~<kbd>${it.o?Math.min(it.o.length,9):5}</kbd> 답 고르기 · <kbd>Shift</kbd>+숫자 오답 소거 · <kbd>X</kbd> 소거 켜기/끄기 · <kbd>Enter</kbd>/<kbd>→</kbd> 다음 · <kbd>←</kbd> 이전 · <kbd>G</kbd> 번호로 이동 · <kbd>R</kbd> 다시 풀기 · <kbd>S</kbd> 스크랩 · <kbd>M</kbd> 메모 · <kbd>Esc</kbd> 목록</p>`;
   m.innerHTML=keyBox+skip+`<article class="qcard"><div class="tag">${tag}</div><div class="stem">${esc(it.q)}</div>${imgs?`<div class="imgs${(it.img||[]).length>1?' two':''}">${imgs}</div>`:''}${body}<div id="fb"></div>${markBox(it)}</article>`+genBox;
   m.querySelectorAll('.opt').forEach(b=>b.onclick=e=>{const x=e.target.closest('[data-x]');if(x){toggleCut(it,+x.dataset.x);return}choose(it,+b.dataset.i)});
   if($('elimChk'))$('elimChk').onchange=e=>setElim(e.target.checked);
@@ -482,7 +487,19 @@ function genPanel(){
   <button class="qb" id="genGo"${genBusy?' disabled':''}>만들기</button></div>
   <div class="row"><button class="qb ghost" id="genRev"${genBusy?' disabled':''}>이 수업 AI 문제 정답 일괄 검토</button></div><div class="st" id="genSt"></div></div>`}
 function bindJump(){const sl=$('jumpS');if(sl){sl.oninput=()=>{$('jumpL').textContent=sl.value+' / '+queue.length};sl.onchange=()=>{flushMemo();qi=+sl.value-1;renderQ()}}
-  const g=$('jumpGo');if(!g)return;const f=()=>{const v=+$('jumpN').value;const k=examY?queue.findIndex(id=>byId(id).n===v):(v>=1&&v<=queue.length?v-1:-1);if(k<0)return toast('없는 번호입니다');flushMemo();qi=k;renderQ();window.scrollTo({top:0})};g.onclick=f;$('jumpN').onkeydown=e=>{if(e.key==='Enter'){e.stopPropagation();f()}}}
+  const g=$('jumpGo');if(!g)return;const f=()=>jumpTo($('jumpN').value);g.onclick=f;$('jumpN').onkeydown=e=>{if(e.key==='Enter'){e.stopPropagation();f()}}}
+/* 번호로 이동: 시험지 순서면 시험 문항 번호, 아니면 목록 안 순서(n / 전체 의 n). 맞으면 true */
+function jumpTo(raw){const v=parseInt(String(raw).replace(/[^0-9]/g,''),10);if(!v){toast('번호를 입력하세요');return false}
+  const k=examY?queue.findIndex(id=>byId(id).n===v):(v>=1&&v<=queue.length?v-1:-1);
+  if(k<0){toast(examY?'이 시험지에 없는 번호입니다':`1~${queue.length} 사이 번호를 입력하세요`);return false}
+  flushMemo();qi=k;renderQ();window.scrollTo({top:0});return true}
+function openJump(){const n=queue.length;if(n<2)return;const p=$('jpop');p.hidden=false;$('qix').setAttribute('aria-expanded','true');
+  const i=$('jpN');i.value='';i.placeholder=examY?`문항 번호`:`1–${n}`;$('jpL').textContent=examY?'몇 번 문제로?':`몇 번째로? (전체 ${n})`;i.focus()}
+function closeJump(){$('jpop').hidden=true;$('qix').setAttribute('aria-expanded','false')}
+$('qix').onclick=()=>$('jpop').hidden?openJump():closeJump();
+$('jpX').onclick=closeJump;
+$('jpop').onsubmit=e=>{e.preventDefault();if(jumpTo($('jpN').value)){closeJump();$('jpN').blur()}else $('jpN').select()};
+$('jpN').onkeydown=e=>{if(e.key==='Escape'){e.preventDefault();closeJump()}};
 function bindGen(){if($('genGo'))$('genGo').onclick=()=>generate($('genLec').value,$('genSrc').value);if($('genRev'))$('genRev').onclick=()=>reviewLec($('genLec').value)}
 async function verify(list,excerpt){
   const qs=list.map((x,i)=>`${i+1}. ${x.q}\n${x.o.map((o,j)=>`  ${j+1}) ${o}`).join('\n')}\n  [출제자 정답: ${x.a.join(',')} / 해설: ${x.e}]`).join('\n\n');
@@ -596,7 +613,7 @@ const selfH=new Set();let pushed=false;
 const dh=h=>{try{return decodeURIComponent(String(h).replace(/^#/,''))}catch(e){return String(h)}};
 function setURL(u,push){const h=u.slice(u.indexOf('#'));if(dh(location.hash)===dh(h))return;selfH.add(dh(h));
   if(push){pushed=true;location.hash=h}else location.replace(u)}
-function enterQ(lec){savePos(lec);const cur=dh(location.hash),inQ=!$('quiz').hidden;
+function enterQ(lec){closeJump();savePos(lec);const cur=dh(location.hash),inQ=!$('quiz').hidden;
   if(!inQ&&!pushed&&cur.includes('/'))return setURL(qURL(lec));   /* 링크로 들어옴 */
   setURL(qURL(lec),!(inQ||pushed))}
 function back(){if(pushed&&!$('quiz').hidden){history.back();return}
@@ -632,7 +649,8 @@ document.addEventListener('keydown',e=>{if($('quiz').hidden||e.target.tagName===
   else if(e.key==='Enter'){if(!click('grade')&&!click('reveal'))go(1)}
   else if(e.key==='ArrowRight')go(1);
   else if(e.key==='ArrowLeft')go(-1);
-  else if(e.key==='Escape')back();
+  else if(e.key==='Escape'){if(!$('jpop').hidden)closeJump();else back()}
+  else if(c==='KeyG'){e.preventDefault();openJump()}
   else if(c==='KeyX'){if(it&&it.o)setElim(!opt.elim)}
   else if(c==='KeyR')click('retry');
   else if(c==='KeyS')click('star');
