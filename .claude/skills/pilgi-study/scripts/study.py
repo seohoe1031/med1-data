@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""필기본 → 수업별 학습자료 PDF (1부 설명 · 2부 기출 · 3부 연습문제).
+"""필기본 → 수업별 학습자료 PDF (정리본 = 1부 설명만. 기출은 문제지/·해설지/, 3부 연습문제는 변형문제 PDF·퀴즈 앱으로).
 
 usage (저장소 맨 위 폴더에서):
   python3 .claude/skills/pilgi-study/scripts/study.py find   <과목> [검색어]   수업 id 찾기 + 기출 문항 수
@@ -474,7 +474,6 @@ def cmd_build(a):
            if not p.get('stem') or not p.get('explanation') or (p.get('choices') and not p.get('answer'))]
     if bad:
         sys.exit(f'!! 연습문제 {bad}번에 stem/answer/explanation 이 빠졌습니다.')
-    items = collect(a.subject, inf, L['id'])
     B.IMG_ABS = True
     name = BL.lname(L)
 
@@ -482,76 +481,30 @@ def cmd_build(a):
     m = re.search(r'<!--\s*필기본\s*:\s*([^>]*?)\s*-->', notes_md)
     src_years = m.group(1) if m else ''
 
-    # 1부
+    # 정리본 = 1부(개념 설명)만 (사용자 요청, 2026-12-14 — 기출·변형문제는 퀴즈 앱에서 풀고,
+    # 기출은 문제지/·해설지/ 의 수업별 PDF, 연습문제는 문제지/·해설지/ 의 변형문제/ PDF로 따로 둔다)
     body_md = markdown.markdown(notes_md, extensions=['tables', 'admonition', 'sane_lists', 'attr_list'])
     body_md = keep_headings(nobreak(figures(body_md, fd)))
     p1 = part_head(1, '개념 설명', f'필기본 {src_years} 정리' if src_years else '필기본 정리') + f'<div class="notes">{body_md}</div>'
 
-    # 2부 기출 (문제지와 같은 모양) + 정답·해설 모음
-    years = []
-    for ex, *_ in items:
-        if ex['year'] not in years:
-            years.append(ex['year'])
-    if items:
-        sec, nums = BL.section_html(L, [(ex, q, e) for ex, q, e, _ in items], inf['name'], title_tag='h2')
-        sec = sec[sec.index('<h2 class="yr">'):]          # 수업 제목 줄은 빼고 연도별부터
-        p2 = part_head(2, '기출문제', f"{', '.join(map(str, years))}년 · {len(items)}문항 · 정답·해설은 2부 끝에") + sec
-        aks, missing, pending = [], [], []
-        for k, (ex, q, e, an) in enumerate(items, 1):
-            exp = an.get('explanation') or ''
-            if not exp and not an.get('answer') and not an.get('answer_text'):
-                pending.append(k)            # 정답·해설을 나중에 채울 문항 (수업 전판에서 사용량 아끼기)
-                continue
-            if not exp:
-                missing.append(f"{ex['id']} {q['n']}번")
-            ps = ''.join(f'<p class="{"chk" if l.startswith("※") else ""}">{B.text(l)}</p>'
-                         for l in (exp or '(해설 없음)').split('\n') if l.strip())
-            aks.append(f'<div class="ak"><div class="h"><span class="an">{k}번</span><span class="lab">정답 '
-                       f'{html.escape(ans_label(an))}</span><span class="src">{html.escape(byline(ex, q, e))}</span></div>{ps}</div>')
-        if pending:
-            note = (f'<p class="empty">{len(pending)}문항({", ".join(map(str, pending))}번)의 정답·해설은 아직 넣지 않았습니다. '
-                    '기출 분류가 끝나면 다시 만들어 채웁니다.</p>')
-            p2 += part_head(2, '기출문제 정답·해설', f'{len(aks)}문항 · {len(pending)}문항은 나중에') + ''.join(aks) + note
-        else:
-            p2 += part_head(2, '기출문제 정답·해설', f'{len(items)}문항') + ''.join(aks)
-    else:
-        nums, missing, pending = [], [], []
-        p2 = (part_head(2, '기출문제', '분류된 기출 없음') +
-              f'<p class="empty">저장소 _자동관리/분류/{html.escape(a.subject)}/ 에 이 수업으로 분류된 기출이 없습니다.</p>')
-
-    # 3부 연습문제 + 해설 모음 (수업 전 자료에는 없음)
-    p3 = part_head(3, '연습문제', f'{len(practice)}문항 · 해설은 3부 끝에')
-    p3 += ''.join(practice_q(k, p) for k, p in enumerate(practice, 1))
-    aks, labs = [], []
-    for k, p in enumerate(practice, 1):
-        lab = (', '.join(CIRCLE[x - 1] for x in p['answer']) if p.get('choices') else str(p.get('answer', '')))
-        labs.append(lab if p.get('choices') else '단답')
-        extra = f'<p class="pt2">관련 개념 · {ptext(p["point"])}</p>' if p.get('point') else ''
-        aks.append(f'<div class="ak"><div class="h"><span class="an">{k}번</span><span class="lab">정답 {ptext(lab)}</span></div>'
-                   + ''.join(f'<p>{ptext(l)}</p>' for l in p['explanation'].split('\n') if l.strip()) + extra + '</div>')
-    p3 += part_head(3, '연습문제 정답·해설', f'{len(practice)}문항 · 정답표 먼저') + answer_table(labs) + ''.join(aks)
-    if pre:
-        p3 = ''
-
     cover = (f'<div class="cover"><div class="subj">{html.escape(inf["name"])} · {L["id"]}강</div>'
              f'<div class="title">{html.escape(name)}</div><div class="rule"></div>'
              f'<div class="meta">학습자료{(" · 필기본 " + html.escape(src_years)) if src_years else ""}</div>'
-             + ('<div class="stage">수업 전 자료 — 작년 필기 + 기출. 수업 후 올해 필기로 보충하고 연습문제를 붙입니다.</div>' if pre else '')
-             + f'<div class="toc"><div><b>1부</b>개념 설명</div>'
-             f'<div><b>2부</b>기출문제<span>{len(items)}문항 + 정답·해설</span></div>'
-             + (f'<div><b>3부</b>연습문제<span>수업 후에 추가</span></div>' if pre else
-                f'<div><b>3부</b>연습문제<span>{len(practice)}문항 + 해설</span></div>')
+             + ('<div class="stage">수업 전 자료 — 작년 필기 기준. 수업 후 올해 필기로 보충합니다.</div>' if pre else '')
+             + '<div class="toc"><div><b>정리</b>개념 설명</div>'
+             '<div><b>기출</b>기출 문제지·퀴즈 앱<span>「기출 n번」= 문제지 번호</span></div>'
+             + ('' if pre else f'<div><b>변형</b>변형문제 PDF·퀴즈 앱<span>{len(practice)}문항</span></div>')
              + '</div></div>')
 
     doc = (f'<!doctype html><html><head><meta charset="utf-8"><style>{B.CSS}{BL.EXTRA_CSS}{CSS}</style></head>'
-           f'<body>{cover}{p1}{p2}{p3}</body></html>')
+           f'<body>{cover}{p1}</body></html>')
     # 파일 이름에 단계를 붙여 폴더에서도 바로 구분되게: …_학습자료(수업 전).pdf / …_학습자료(수업 후).pdf
     sdir = os.path.join(ROOT, '학습자료', SJ.folder(a.subject))
     out = os.path.join(sdir, f"{L['id']}_{BL.safe(name)}_학습자료({'수업 전' if pre else '수업 후'}).pdf")
     work = os.path.join(ROOT, 'work', '_study', a.subject, L['id']); os.makedirs(work, exist_ok=True)
-    print(f'== {os.path.relpath(out, ROOT)}  (기출 {len(items)} · 연습 {len(practice)})')
+    print(f'== {os.path.relpath(out, ROOT)}  (정리본 · 변형문제 {len(practice)})')
     total = B.render_pdf(doc, work, out, f"{inf['name']} {name} 학습자료")
-    ok = verify(out, work, total, len(items), len(practice), len(pending))
+    ok = verify(out, work, total)
     if ok:
         # 같은 수업의 예전 이름·다른 단계 파일은 지운다(수업 후판이 수업 전판을 대신함 — 한 수업에 하나만)
         for x in os.listdir(sdir):
@@ -562,19 +515,14 @@ def cmd_build(a):
         import compress_pdf
         print('   ' + compress_pdf.report(out, compress_pdf.compress(out)))
         # 3부 연습문제만 따로: 문제지/<과목>/변형문제/ (문제만) + 해설지/<과목>/변형문제/ (정답·해설) — 앱 「문제지 → 변형문제」
-        if practice:
+        if practice and not a.skip_practice:
             import subprocess
             r = subprocess.run([sys.executable, os.path.join(ROOT, '_자동관리/tools/build_practice.py'), a.subject, L['id']])
             ok &= r.returncode == 0
-    if pending:
-        print(f'[CHECK] 정답·해설을 아직 안 넣은 기출 {len(pending)}문항 — 나중에 채워 다시 build')
-    if missing:
-        print(f'[FAIL] 해설이 비어 있는 기출 {len(missing)}개: {missing} — _자동관리/해설/{a.subject}/<시험id>.json 에 채운 뒤 다시 build')
-        ok = False
     sys.exit(0 if ok else 1)
 
 
-def verify(out, work, total, n_g, n_p, n_pending=0):
+def verify(out, work, total):
     import pymupdf
     d = pymupdf.open(out)
     pv = os.path.join(work, 'pv'); os.makedirs(pv, exist_ok=True)
@@ -587,16 +535,13 @@ def verify(out, work, total, n_g, n_p, n_pending=0):
     need = [f'{B.FAMILY}-Regular', f'{B.FAMILY}-Bold', 'StudyBatang-Regular', 'StudyBatang-Bold']
     lack = [f for f in need if f not in fonts]
     stray = [f for f in fonts if f not in need and f != 'Helvetica']  # Helvetica = 쪽 번호 캔버스 기본값
-    q_nums = re.findall(r'^(\d{1,3})\.\s', txt, re.M)
-    aks = len(re.findall(r'^\d{1,3}번\s*\n?정답', txt, re.M))
+    leak = [t for t in ('PART 2', 'PART 3', '기출문제 정답·해설', '연습문제 정답·해설') if t in txt]
     print(f'output: {out}  pages: {total}')
     print(f"[{'OK' if not lack else 'FAIL'}] 글씨체: {fonts}" + (f'  !! 빠짐 {lack}' if lack else '')
           + (f'  (대체 글꼴 {stray} — 해당 글자가 두 글씨체에 없음)' if stray else ''))
-    print(f"[{'OK' if len(q_nums) >= n_g + n_p else 'FAIL'}] 문항 번호 {len(q_nums)}개 (기출 {n_g} + 연습 {n_p})")
-    print(f"[{'OK' if aks == n_g - n_pending + n_p else 'CHECK'}] 정답·해설 항목 {aks}개 (기출 {n_g - n_pending}"
-          + (f" (+ 나중에 {n_pending})" if n_pending else '') + f" + 연습 {n_p})")
+    print(f"[{'OK' if not leak else 'FAIL'}] 정리본 = 1부만" + (f'  !! 남은 부분 {leak}' if leak else ''))
     print(f'previews: {pv}/NN.png  -> 페이지를 눈으로 확인할 것')
-    return not lack and len(q_nums) >= n_g + n_p
+    return not lack and not leak
 
 
 def main():
@@ -605,6 +550,7 @@ def main():
     f = sp.add_parser('find'); f.add_argument('subject'); f.add_argument('key', nargs='?', default='')
     g = sp.add_parser('gichul'); g.add_argument('subject'); g.add_argument('lecture')
     b = sp.add_parser('build'); b.add_argument('subject'); b.add_argument('lecture')
+    b.add_argument('--skip-practice', action='store_true', help='변형문제 PDF는 다시 만들지 않기(정리본만 다시 만들 때)')
     fg = sp.add_parser('fig'); fg.add_argument('subject'); fg.add_argument('lecture')
     fg.add_argument('page', type=int, help='필기본 PDF 쪽 번호(1부터)'); fg.add_argument('name', help='저장 이름(확장자 없이)')
     fg.add_argument('--box', type=float, nargs=4, metavar=('X0', 'Y0', 'X1', 'Y1'), help='잘라낼 영역, 쪽 크기 대비 0~1')
