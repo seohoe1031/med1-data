@@ -99,13 +99,21 @@ def timetable():
 
 
 def lectures():
-    """{정규화한 수업명: (과목키, 수업 id, 수업명)}"""
+    """{정규화한 수업명: (과목키, 수업 id, 수업명)}
+
+    합친 수업은 앱 시간표에 show_name(예: 「약물치료 및 물리적 치료법1·2」)으로 적히므로
+    show_name 으로도 찾을 수 있게 한다. 이게 없으면 그날 시간표 수업 목록에서 합친 수업이
+    통째로 빠져, 남은 수업(예: CP 기억력장애) 하나로 내용 비교가 몰린다(2026-12-14 오분류)."""
     table = {}
     for f in sorted(INFO.glob('*.json')):
         data = json.loads(f.read_text(encoding='utf-8'))
         for lec in data.get('lectures', []):
             name = lec.get('name') or ''
             table.setdefault(norm(name), (f.stem, lec.get('id'), name))
+        for lec in data.get('lectures', []):
+            show = lec.get('show_name') or ''
+            if show and not lec.get('merged_into'):
+                table.setdefault(norm(show), (f.stem, lec.get('id'), lec.get('name') or show))
     return table
 
 
@@ -636,20 +644,26 @@ def main(dry=False):
             left.append((folder.name, '전사본이 비어 있음'))
             continue
         # 그날 시간표에 있는 수업들 (시간표 순서) — 내용으로 가릴 때 이 중에서 고른다
-        today = []
+        today, slots_n = [], Counter()
         for _a, _b, title, _p in (tt.get(day) or (0, []))[1]:
             h = lec_table.get(norm(title))
-            if h and h not in today:
-                today.append(h)
+            if h:
+                slots_n[h] += 1          # 같은 수업이 하루에 두 칸(예: 4교시·6교시)이면 녹음도 둘까지 받는다
+                if h not in today:
+                    today.append(h)
         bounds = split_points(blocks, cands, by_time, today)
         if year is None:
             entry = tt.get(day)
             year = entry[0] if entry else 0
         stem = f'전사본_{year}-{day[0]:02d}-{day[1]:02d}'
         if day not in taken:   # 그날 녹음이 이미 들어간 수업(앞서 올린 것)도 '이미 있음'으로 친다
-            taken[day] = [h for h in today
-                          if list((lec_target(h)[0] / '전사본').glob(stem + lec_target(h)[1] + '*.srt'))]
+            taken[day] = [h for h in today   # 이미 있는 전사본 개수만큼 (같은 수업 두 칸이면 둘까지)
+                          for _f in (lec_target(h)[0] / '전사본').glob(stem + lec_target(h)[1] + '*.srt')
+                          if not _f.name.endswith('_정리.md')]
         done = taken[day]
+
+        def full(x):
+            return done.count(x) >= slots_n.get(x, 1)
 
         plan, bad = [], None
         for n, start in enumerate(bounds):
@@ -661,11 +675,11 @@ def main(dry=False):
             # (본문에 지나가듯 나온 다른 수업 이름에 끌려가지 않게)
             if by_text and today and by_text not in today and how != 'early':
                 by_text = None
-            if not by_text and n == 0 and today and (not by_time or by_time in done):
-                rest = [x for x in today if x not in done]
+            if not by_text and n == 0 and today and (not by_time or full(by_time)):
+                rest = [x for x in today if not full(x)]
                 if by_time in today:   # 시간표에서 그 교시 뒤의 수업부터
                     k = today.index(by_time)
-                    rest = [x for x in today[k:] if x not in done] or rest
+                    rest = [x for x in today[k:] if not full(x)] or rest
                 if rest:
                     by_time = rest[0]
                     note = (f'  (시간표의 그 교시 수업은 이미 다른 녹음이 있어 그날 다음 수업 "{by_time[2]}" 으로 봄 — 확인 필요)'
