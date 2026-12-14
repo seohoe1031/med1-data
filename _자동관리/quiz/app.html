@@ -133,15 +133,41 @@ details.key summary{font-weight:600;cursor:pointer;color:var(--vi)}
 .memo .note{margin:4px 0 0}
 .lec .star{color:var(--sa);font-weight:600}
 .term{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:18px 4px 8px;border-bottom:1.5px solid var(--vi)}.term b{font-size:16px;color:var(--vi)}.term .pr{font-size:12px;color:var(--mut)}.term .qb{min-height:36px;padding:6px 12px;font-size:13px;white-space:nowrap}
+/* 색상 고르기(헤더 「색상」): 강조색(--vi·--vis)과 화면 밝기 — 이 기기에만 저장(knu1.quiz.color). 정답 파랑·오답 빨강과 헷갈리지 않는 색만 */
+.cbtn{float:right;margin:-3px 10px 0 0;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:999px;padding:2px 11px;font-size:12.5px;font-weight:600;min-height:28px;display:inline-flex;align-items:center;gap:6px}
+.cbtn i{width:10px;height:10px;border-radius:50%;background:var(--vi)}
+.cbtn[aria-expanded=true]{border-color:var(--vi);color:var(--vi)}
+.cpan{clear:both;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:6px 0 12px}
+.cpan h2{font-size:13px;color:var(--mut);margin:0 0 8px;font-weight:600}.cpan h2+.sw{margin-bottom:12px}
+.sw{display:flex;gap:10px;flex-wrap:wrap}
+.sw button{display:flex;flex-direction:column;align-items:center;gap:4px;border:0;background:none;padding:2px;font-size:12px;color:var(--mut);min-width:48px}
+.sw button i{width:34px;height:34px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.sw button[aria-pressed=true]{color:var(--ink);font-weight:600}.sw button[aria-pressed=true] i{box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--c)}
+.cpan .seg{margin:0}
 .mtxt{font-size:13px;color:var(--mut);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(min-width:700px){.imgs.two{grid-template-columns:1fr 1fr}}
 </style>
+<script>
+/* 색상 고르기 — 화면이 그려지기 전에 고른 색을 먼저 입힌다(번쩍임 방지). 목록·적용은 아래 본 스크립트의 QCOL */
+window.QCOL={list:[['em','에메랄드','#0a9e72','#38d9a9','#e6f8f1','#12332a'],['tl','청록','#0b7285','#3bc9db','#e3f4f7','#0f2f35'],
+  ['vl','보라','#6741d9','#b197fc','#efebfd','#251f3d'],['or','주황','#d9480f','#ffa94d','#fff0e6','#3a2514'],['gr','먹색','#495057','#ced4da','#eef0f2','#2a2e35']],
+  get(){try{return Object.assign({c:'em',m:'auto'},JSON.parse(localStorage.getItem('knu1.quiz.color')||'{}'))}catch(e){return{c:'em',m:'auto'}}},
+  apply(v){const r=document.documentElement,c=this.list.find(x=>x[0]===v.c)||this.list[0];
+    if(v.m==='light'||v.m==='dark')r.dataset.theme=v.m;else delete r.dataset.theme;
+    let st=document.getElementById('qcolor');if(!st){st=document.createElement('style');st.id='qcolor';document.head.appendChild(st)}
+    st.textContent=c[0]==='em'?'':`:root{--vi:light-dark(${c[2]},${c[3]});--vis:light-dark(${c[4]},${c[5]})}`}};
+QCOL.apply(QCOL.get());
+</script>
 </head>
 <body>
 <div id="home">
   <header class="qtop"><div class="wrap">
-    <span class="ver" id="qver"></span><a class="home" id="homeLink" href="../../">← 본과 1학년</a>
+    <span class="ver" id="qver"></span><button class="cbtn" id="cbtn" aria-expanded="false" aria-controls="cpan"><i></i>색상</button><a class="home" id="homeLink" href="../../">← 본과 1학년</a>
+    <div class="cpan" id="cpan" hidden>
+      <h2>강조 색</h2><div class="sw" id="csw" role="group" aria-label="강조 색"></div>
+      <h2>화면</h2><div class="seg" id="cmode" role="group" aria-label="화면 밝기"><button data-m="auto">기기 설정 따라</button><button data-m="light">밝게</button><button data-m="dark">어둡게</button></div>
+    </div>
     <h1>기출 풀이</h1>
     <p class="sub" id="qsub"></p>
     <div class="big" id="hero"></div>
@@ -196,8 +222,17 @@ details.key summary{font-weight:600;cursor:pointer;color:var(--vi)}
 const $=s=>document.getElementById(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='121418';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='121419';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
+/* 색상 고르기: 헤더 「색상」 → 강조 색 5가지·화면(기기 설정/밝게/어둡게). 이 기기에만 저장, 모든 과목·화면에 같이 */
+function colUI(){const v=QCOL.get();
+  $('csw').innerHTML=QCOL.list.map(c=>`<button data-c="${c[0]}" style="--c:light-dark(${c[2]},${c[3]})" aria-pressed="${v.c===c[0]}"><i></i>${c[1]}</button>`).join('');
+  $('cmode').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===v.m))}
+function colSet(k,x){const v=QCOL.get();v[k]=x;try{localStorage.setItem('knu1.quiz.color',JSON.stringify(v))}catch(e){}QCOL.apply(v);colUI()}
+if(!window.QCOL)$('cbtn').hidden=true;   /* 머리말 스크립트가 안 돈 경우: 버튼만 숨김 */
+$('cbtn').onclick=()=>{const o=$('cpan').hidden;$('cpan').hidden=!o;$('cbtn').setAttribute('aria-expanded',o);if(o)colUI()};
+$('csw').onclick=e=>{const b=e.target.closest('[data-c]');if(b)colSet('c',b.dataset.c)};
+$('cmode').onclick=e=>{const b=e.target.closest('[data-m]');if(b)colSet('m',b.dataset.m)};
 const CUT={};     /* 오답 소거: 문제 id → 지운 보기 번호(이번에 연 동안만) */
 const cutSet=id=>CUT[id]||(CUT[id]=new Set());
 /* knu1 앱(2/quiz)에서 열릴 때: 파일은 저장소 _자동관리/quiz/ 에서 APP.raw 로 받는다. 그냥 열면(로컬 확인) 같은 폴더에서 */
