@@ -161,7 +161,7 @@ One commit per exam is fine. When done, always merge into `main` and push withou
   분류하기 전에 `python3 _자동관리/tools/split_check.py <과목> <수업>` — `[합치기]`(매뉴얼 1개)면 아래 「두 수업 합쳐줘」대로 합치고,
   `[따로]`(매뉴얼 2개 이상)면 출제자가 같아도 각각 분류한다 — 내용으로 나누고(`--by 내용`, `--why` 에 범위), 과목정보 그 수업 `memo` 에 「나눔 범위」를 적는다.
   `[CHECK]`(한 수업에만 매뉴얼)면 그 파일이 다른 수업 범위까지 담았는지 보고 정하고, `[대기]`(매뉴얼 없음)면 일단 내용으로 나눠 둔다.
-  (이미 합친 것: 정신건강의학 02+03, 15+16, 17+18, 26+27, 32+33, 51+52, 진단의기본 34+35)
+  (이미 합친 것: 정신건강의학 02+03, 15+16, 17+18, 26+27, 32+33, 39+40, 51+52, 진단의기본 34+35)
 - **"두 수업 합쳐줘" / "이름 바꿔줘" / "바뀐 파일은 (수정) 붙여줘"** → edit `_자동관리/과목정보/<과목>.json`, never the
   school's `name`: `"show_name"` (name used in PDFs/files), `"merged_into": "<id>"` on the absorbed
   lecture (it keeps its id so numbers don't shift, gets no file, `classify.py` refuses it and
