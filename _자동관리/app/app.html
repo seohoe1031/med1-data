@@ -188,6 +188,8 @@ header.top .today{margin:0; font-size:15px; color:var(--muted); font-variant-num
 .wk-grid{display:grid; grid-template-columns:30px repeat(var(--n),minmax(0,1fr)); grid-template-rows:auto repeat(4,minmax(46px,auto)) 22px repeat(4,minmax(46px,auto)); gap:3px; font-size:12.5px; line-height:1.35}
 .wk-head{font:inherit; color:inherit; background:var(--sheet); border:1px solid var(--rule); border-radius:10px; padding:6px 2px; text-align:center; cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; position:relative; min-width:0}
 .wk-head:hover{border-color:var(--faint)}
+.wk-head.wk-off{cursor:default; opacity:.75}
+.wk-head.wk-off:hover{border-color:var(--rule)}
 .wk-head b{font-size:14px; font-weight:700}
 .wk-head span{font-size:11px; color:var(--muted); font-variant-numeric:tabular-nums}
 .wk-head.is-today{border-color:var(--today); box-shadow:inset 0 0 0 1px var(--today)}
@@ -1599,9 +1601,16 @@ function buildDayHTML(){
   return {html, dayIso:day.d};
 }
 
-/* ---- 주간 보기: 그 주(월~토)를 1~9교시 칸에 한꺼번에 ---- */
-function weekDaysOf(day){
-  return DATA.filter(d=>d.wk===day.wk && !(d.w==='토' && !(d.s&&d.s.length) && !d.a));   // 수업 없는 토요일은 뺀다
+/* ---- 주간 보기: 그 주(월~일, 주말 포함)를 1~9교시 칸에 한꺼번에 ---- */
+function weekDaysOf(day){   // 그 주 월~일 7일 모두 (시간표에 없는 날은 빈 날로 채운다)
+  const t=new Date(day.d+'T00:00:00Z'), off=(t.getUTCDay()+6)%7; t.setUTCDate(t.getUTCDate()-off);
+  const W=['월','화','수','목','금','토','일'], out=[];
+  for(let i=0;i<7;i++){
+    const iso=t.toISOString().slice(0,10), hit=DATA.find(d=>d.d===iso);
+    out.push(hit || {d:iso,w:W[i],wk:day.wk,c:day.c,s:[],_blank:true});
+    t.setUTCDate(t.getUTCDate()+1);
+  }
+  return out;
 }
 function buildWeekHTML(){
   const today=todayISO(), day=DATA.find(d=>d.d===currentISO())||DATA[0];
@@ -1616,6 +1625,7 @@ function buildWeekHTML(){
   html+='<div style="grid-row:1;grid-column:1"></div>';
   days.forEach((d,i)=>{
     const isT=d.d===today, memo=tt.memos[d.d];
+    if(d._blank){ html+='<div class="wk-head wk-off'+(isT?' is-today':'')+'" style="grid-row:1;grid-column:'+(i+2)+'"><b>'+esc(d.w)+'</b><span>'+esc(monthDay(d.d))+'</span></div>'; return; }
     html+='<button type="button" class="wk-head'+(isT?' is-today':'')+'" style="grid-row:1;grid-column:'+(i+2)+'" data-dayview="'+esc(d.d)+'" title="'+esc(shortDateLabel(d.d))+' 자세히 보기"><b>'+esc(d.w)+'</b><span>'+esc(monthDay(d.d))+'</span>'+(memo?'<i class="wk-memo" aria-label="메모 있음"></i>':'')+'</button>';
   });
   for(let p=1;p<=9;p++){
@@ -4255,7 +4265,7 @@ window.S3=(function(){
     return html;
   }
 
-  /* 주간 보기 칸: 학습자료 · 전사본 · Quiz 만 작게 */
+  /* 주간 보기 칸: 학습자료 · 전사본 만 작게 (Quiz 버튼은 2026-12-14 사용자 요청으로 뺌) */
   function weekActs(cid,name){
     const ls=findLecs(cid,name); if(!ls.length) return '';
     const out=[];
@@ -4264,7 +4274,6 @@ window.S3=(function(){
       if(l.s) out.push(`<a class="tt-doc wk-act wk-study" href="${h(blob(l.s))}" target="_blank" rel="noopener" data-path="${h(l.s)}" data-label="${h(l.name+' '+studyLabel(l))}" title="${h(l.name)} 학습자료">${h(pre)}자료</a>`);
       const s=SUBJ.find(x=>x.cid===l.cid);
       if(s&&(l.tx||[]).length) out.push(`<button type="button" class="wk-act" data-tx-subj="${h(s.subject)}" data-tx-lid="${h(l.id)}" title="${h(l.name)} 전사본">${h(pre)}전사본</button>`);
-      if(s&&window.KNU1_QUIZ&&KNU1_QUIZ.has(s.subject,l.id)) out.push(`<a class="wk-act wk-quiz" href="${h(KNU1_QUIZ.url(s.subject,l.id))}" title="${h(l.name)} 기출 풀이">${h(pre)}Quiz</a>`);
     });
     return out.length?`<div class="wk-acts">${out.join('')}</div>`:'';
   }
