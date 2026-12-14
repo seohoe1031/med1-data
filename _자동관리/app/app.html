@@ -1732,6 +1732,18 @@ function initTimetable(){
     if(e.target.closest('[data-next]')){ goNext(); return; }
   });
   document.getElementById('mainContent').addEventListener('input',e=>{ if(e.target && e.target.id==='tt-memo') onMemoChange(e); });
+  /* 노트북 키보드 ← → : 하루 보기는 하루씩, 주간 보기는 한 주씩 (2026-12-14 사용자 요청) */
+  document.addEventListener('keydown',e=>{
+    if(e.key!=='ArrowLeft' && e.key!=='ArrowRight') return;
+    if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.defaultPrevented) return;
+    if(document.getElementById('panel-timetable').hidden || (tt.query||'').trim()) return;
+    const a=document.activeElement;
+    if(a && (/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) || a.isContentEditable || a.closest('[role=tablist],dialog,[role=dialog]'))) return;
+    if(document.querySelector('dialog[open],[aria-modal="true"]:not([hidden])')) return;
+    e.preventDefault();
+    const d=e.key==='ArrowLeft'?-1:1;
+    if(tt.mode==='week') goWeek(d); else (d<0?goPrev:goNext)();
+  });
   renderAll();
 }
 
