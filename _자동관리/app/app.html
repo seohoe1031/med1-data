@@ -188,8 +188,7 @@ header.top .today{margin:0; font-size:15px; color:var(--muted); font-variant-num
 .wk-grid{display:grid; grid-template-columns:30px repeat(var(--n),minmax(0,1fr)); grid-template-rows:auto repeat(4,minmax(46px,auto)) 22px repeat(4,minmax(46px,auto)); gap:3px; font-size:12.5px; line-height:1.35}
 .wk-head{font:inherit; color:inherit; background:var(--sheet); border:1px solid var(--rule); border-radius:10px; padding:6px 2px; text-align:center; cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; position:relative; min-width:0}
 .wk-head:hover{border-color:var(--faint)}
-.wk-head.wk-off{cursor:default; opacity:.75}
-.wk-head.wk-off:hover{border-color:var(--rule)}
+.wk-head.wk-off{opacity:.75}
 .wk-head b{font-size:14px; font-weight:700}
 .wk-head span{font-size:11px; color:var(--muted); font-variant-numeric:tabular-nums}
 .wk-head.is-today{border-color:var(--today); box-shadow:inset 0 0 0 1px var(--today)}
@@ -852,7 +851,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26121411';
+  const APP_VER='26121413';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -1462,6 +1461,18 @@ const tt={viewDate:null, query:'', memos:{}, sync:'local', mode:(()=>{ try{ retu
 let memoDb=null, pushedLocal=false;
 const memoTimers={};
 
+/* 시간표(DATA)에 없는 날(일요일, 수업 없는 토요일)도 빈 날로 다룬다 — 2026-12-14 사용자 요청(일요일 표시) */
+const W7=['월','화','수','목','금','토','일'];
+function isoAdd(iso,n){ const t=new Date(iso+'T00:00:00Z'); t.setUTCDate(t.getUTCDate()+n); return t.toISOString().slice(0,10); }
+function weekMon(iso){ const t=new Date(iso+'T00:00:00Z'); return isoAdd(iso,-((t.getUTCDay()+6)%7)); }
+function dayAt(iso){   // 그날 시간표, 없으면 빈 날 (학기 첫날 ~ 마지막 주 일요일 안에서만)
+  if(!iso || iso<DATA[0].d || iso>isoAdd(weekMon(DATA[DATA.length-1].d),6)) return null;
+  const hit=DATA.find(d=>d.d===iso); if(hit) return hit;
+  const mon=weekMon(iso), sun=isoAdd(mon,6);
+  const ref=DATA.find(d=>d.d>=mon&&d.d<=sun) || DATA.filter(d=>d.d<iso).pop() || DATA[0];
+  return {d:iso, w:W7[(new Date(iso+'T00:00:00Z').getUTCDay()+6)%7], wk:ref.wk, c:ref.c, s:[], _blank:true};
+}
+function curDay(){ return dayAt(currentISO()) || DATA[0]; }
 function findTodayIdx(t){ let i=DATA.findIndex(d=>d.d===t); if(i===-1){ i=DATA.findIndex(d=>d.d>t); if(i===-1) i=DATA.length-1; } return i; }
 function currentISO(){ return tt.viewDate || todayISO(); }
 function loadLocalMemos(){ try{ const raw=localStorage.getItem('med-timetable-memos'); if(raw) return JSON.parse(raw)||{}; }catch(e){} return {}; }
@@ -1485,18 +1496,20 @@ function startMemos(db){
   }, ()=>{ tt.sync='unavailable'; updateMemoHint(); });
 }
 
-function goPrev(){ const i=DATA.findIndex(d=>d.d===currentISO()); if(i>0){ tt.viewDate=DATA[i-1].d; renderAll(); } }
-function goNext(){ const i=DATA.findIndex(d=>d.d===currentISO()); if(i!==-1 && i<DATA.length-1){ tt.viewDate=DATA[i+1].d; renderAll(); } }
+function goPrev(){ const p=isoAdd(curDay().d,-1); if(dayAt(p)){ tt.viewDate=p; renderAll(); } }
+function goNext(){ const p=isoAdd(curDay().d,1); if(dayAt(p)){ tt.viewDate=p; renderAll(); } }
 function goWeek(dir){
-  const cur=currentISO(), t=new Date(cur+'T00:00:00Z'); t.setUTCDate(t.getUTCDate()+7*dir);
-  const target=t.toISOString().slice(0,10);
-  let pick;
+  const cur=curDay().d, target=isoAdd(cur,7*dir);
+  let pick=dayAt(target);
+  if(!pick){
   if(dir>0){ pick=DATA.find(d=>d.d>=target) || DATA[DATA.length-1]; }
   else { for(let i=DATA.length-1;i>=0;i--){ if(DATA[i].d<=target){ pick=DATA[i]; break; } } pick=pick||DATA[0]; }
+  }
   if(pick && pick.d!==cur){ tt.viewDate=pick.d; renderAll(); }
 }
 function clearSearch(){ tt.query=''; const inp=document.getElementById('tt-search'); if(inp) inp.value=''; }
-function goToday(){ tt.viewDate=DATA[findTodayIdx(todayISO())].d; clearSearch(); renderAll(); }
+function todayView(){ const t=todayISO(); return dayAt(t) ? t : DATA[findTodayIdx(t)].d; }
+function goToday(){ tt.viewDate=todayView(); clearSearch(); renderAll(); }
 function jumpTo(iso){ tt.viewDate=iso; clearSearch(); renderAll(); }
 function onMemoChange(e){
   const iso=currentISO(), value=e.target.value;
@@ -1580,7 +1593,7 @@ function courseLinks(c){
 }
 function buildDayHTML(){
   const today=todayISO(), viewDate=currentISO();
-  const day=DATA.find(d=>d.d===viewDate)||DATA[0];
+  const day=curDay();
   const isToday=day.d===today;
   let html='<div class="daynav">';
   html+='<div class="nav-group"><button type="button" class="nav-btn wk" data-prevweek aria-label="1주 전" title="1주 전">«</button>';
@@ -1593,7 +1606,7 @@ function buildDayHTML(){
   if(day.a) html+='<div class="tt-banner allday">'+esc(day.a)+'</div>';
   const sessions=day.s||[];
   if(!day.h && !day.a){
-    html+= sessions.length ? '<div class="session-list">'+buildTimelineHTML(sessions,day)+'</div>' : '<div class="empty-state">예정된 수업이 없습니다.</div>';
+    html+= sessions.length ? '<div class="session-list">'+buildTimelineHTML(sessions,day)+'</div>' : '<div class="empty-state">'+(day.w==='일'?'일요일 · ':day.w==='토'?'토요일 · ':'')+'예정된 수업이 없습니다.</div>';
   }
   html+='<div class="memo-section"><label class="memo-label" for="tt-memo">메모</label>';
   html+='<textarea id="tt-memo" class="memo-textarea" placeholder="이 날의 준비물, 과제, 메모를 적어두세요"></textarea>';
@@ -1603,17 +1616,12 @@ function buildDayHTML(){
 
 /* ---- 주간 보기: 그 주(월~일, 주말 포함)를 1~9교시 칸에 한꺼번에 ---- */
 function weekDaysOf(day){   // 그 주 월~일 7일 모두 (시간표에 없는 날은 빈 날로 채운다)
-  const t=new Date(day.d+'T00:00:00Z'), off=(t.getUTCDay()+6)%7; t.setUTCDate(t.getUTCDate()-off);
-  const W=['월','화','수','목','금','토','일'], out=[];
-  for(let i=0;i<7;i++){
-    const iso=t.toISOString().slice(0,10), hit=DATA.find(d=>d.d===iso);
-    out.push(hit || {d:iso,w:W[i],wk:day.wk,c:day.c,s:[],_blank:true});
-    t.setUTCDate(t.getUTCDate()+1);
-  }
+  const mon=weekMon(day.d), out=[];
+  for(let i=0;i<7;i++){ const iso=isoAdd(mon,i); out.push(dayAt(iso) || {d:iso,w:W7[i],wk:day.wk,c:day.c,s:[],_blank:true}); }
   return out;
 }
 function buildWeekHTML(){
-  const today=todayISO(), day=DATA.find(d=>d.d===currentISO())||DATA[0];
+  const today=todayISO(), day=curDay();
   const days=weekDaysOf(day); if(!days.length) days.push(day);
   const range=monthDay(days[0].d)+' – '+monthDay(days[days.length-1].d);
   let html='<div class="daynav"><div class="nav-group"><button type="button" class="nav-btn" data-prevweek aria-label="1주 전" title="1주 전">‹</button></div>';
@@ -1625,8 +1633,7 @@ function buildWeekHTML(){
   html+='<div style="grid-row:1;grid-column:1"></div>';
   days.forEach((d,i)=>{
     const isT=d.d===today, memo=tt.memos[d.d];
-    if(d._blank){ html+='<div class="wk-head wk-off'+(isT?' is-today':'')+'" style="grid-row:1;grid-column:'+(i+2)+'"><b>'+esc(d.w)+'</b><span>'+esc(monthDay(d.d))+'</span></div>'; return; }
-    html+='<button type="button" class="wk-head'+(isT?' is-today':'')+'" style="grid-row:1;grid-column:'+(i+2)+'" data-dayview="'+esc(d.d)+'" title="'+esc(shortDateLabel(d.d))+' 자세히 보기"><b>'+esc(d.w)+'</b><span>'+esc(monthDay(d.d))+'</span>'+(memo?'<i class="wk-memo" aria-label="메모 있음"></i>':'')+'</button>';
+    html+='<button type="button" class="wk-head'+(d._blank?' wk-off':'')+(isT?' is-today':'')+'" style="grid-row:1;grid-column:'+(i+2)+'" data-dayview="'+esc(d.d)+'" title="'+esc(shortDateLabel(d.d))+' 자세히 보기"><b>'+esc(d.w)+'</b><span>'+esc(monthDay(d.d))+'</span>'+(memo?'<i class="wk-memo" aria-label="메모 있음"></i>':'')+'</button>';
   });
   for(let p=1;p<=9;p++){
     html+='<div class="wk-time'+(p===5?' wk-lunchrow':'')+'" style="grid-row:'+R(p)+';grid-column:1"><b>'+(p===5?'':p)+'</b><span>'+(p===5?'':PERIODS[p][0])+'</span></div>';
@@ -1685,7 +1692,7 @@ function renderMain(){
   }
 }
 function buildWeekPanelHTML(day){
-  const today=todayISO(), weekDays=DATA.filter(d=>d.wk===day.wk);
+  const today=todayISO(), weekDays=weekDaysOf(day);   // 월~일 모두 (일요일 포함)
   let html='<div class="week-label">'+esc(day.wk)+'</div><div class="week-items">';
   weekDays.forEach(d=>{
     const cls='week-item'+(d.d===day.d?' is-current':'')+(d.d===today?' is-today':'');
@@ -1703,14 +1710,14 @@ function buildWeekPanelHTML(day){
   return html+'</div>';
 }
 function renderWeekPanel(){
-  const day=DATA.find(d=>d.d===currentISO())||DATA[0];
+  const day=curDay();
   document.getElementById('weekPanel').innerHTML=buildWeekPanelHTML(day);
 }
 function renderAll(){ renderWeekPanel(); renderMain(); }
 
 function initTimetable(){
   tt.memos=loadLocalMemos();
-  tt.viewDate=DATA[findTodayIdx(todayISO())].d;
+  tt.viewDate=todayView();
   document.getElementById('todaySub').textContent=fullDateLabel(todayISO());
   document.getElementById('todayBtn').addEventListener('click',goToday);
   document.getElementById('viewBtn').addEventListener('click',()=>setViewMode(tt.mode==='week'?'day':'week'));
