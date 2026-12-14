@@ -196,7 +196,7 @@ details.key summary{font-weight:600;cursor:pointer;color:var(--vi)}
 const $=s=>document.getElementById(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='121408';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='121418';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 const CUT={};     /* 오답 소거: 문제 id → 지운 보기 번호(이번에 연 동안만) */
 const cutSet=id=>CUT[id]||(CUT[id]=new Set());
@@ -208,7 +208,7 @@ let ART_URL='https://claude.ai/artifact/P1oHmZSD7e6moejE21GL6z';
 /* 공유용 앱(knu1 apps.js 의 qsubj·qexams): 한 과목, 고른 시험의 기출만 */
 const QF=window.APP_QUIZ||null;if(QF)ART_URL=QF.art||'';   /* 공유용: 정한 아티팩트만(없으면 AI 버튼·변형 탭 없음) */
 /* 공유용 앱별 켜고 끄는 기능(apps.js 의 qopts, 띄어 써서 여럿): noresume 다시 열 때 보던 수업으로 안 감 · noyear 연도 버튼 없음 · nokey 「이 수업 핵심」 없음
-   newfirst 수업별 기출은 최근 시험부터 · jump 번호로 이동·슬라이더 · memos 스크랩 탭에 메모 모아 보기 */
+   (newfirst 는 이제 모든 앱 기본) · jump 번호로 이동·슬라이더 · memos 스크랩 탭에 메모 모아 보기 */
 const QO=new Set(((QF&&QF.opts)||'').split(/\s+/).filter(Boolean)),QOn=k=>QO.has(k);
 function qfilter(d){if(!QF||!(QF.exams||QF.lecs))return d;const X=QF.exams&&new Set(QF.exams),R=QF.lecs&&QF.lecs.split('-');
   const inR=l=>!R||(l>=R[0]&&l<=(R[1]||R[0]));   /* 수업 번호 범위(예: 01-31) — 그 수업 기출은 어느 시험에 나왔든 다 */
@@ -325,6 +325,7 @@ function termWrap(f){const T=SUBJ.terms||[];const out=bank.lectures.map(L=>[L,f(
     return`<div class="term"><span><b>${esc(tm.t)}</b> <span class="pr">${a}–${b} · ${opt.mode==='w'?`오답 ${t.n}`:opt.mode==='s'?`★ ${t.n}`:`${sv}/${t.n} 풀이${sv?` · 정답률 ${Math.round(t.ok/sv*100)}%`:''}`}</span></span>${t.n&&curTerm()<0?`<button class="qb ghost" data-term="${i}">${esc(tm.t)} 범위 풀기</button>`:''}</div>`+h}).join('')}
 function startTerm(i){const tm=(SUBJ.terms||[])[i];if(!tm)return;
   curLec=null;examY=null;let list=pool(opt.mode,null).filter(it=>termOf(it.l)===i);
+  if(opt.mode==='p')list=newFirst(list);   /* 최근 시험부터 */
   const full=list,vb=vBatch(list);vMore=vb.nb>1?{all:full.map(x=>x.id),again:()=>startTerm(i),b:vb.b,nb:vb.nb}:null;list=vb.list;
   if(opt.onlyNew&&opt.mode!=='w'&&opt.mode!=='s')list=list.filter(it=>!done(it.id));
   if(opt.shuf){list=list.slice();for(let k=list.length-1;k>0;k--){const j=Math.random()*(k+1)|0;[list[k],list[j]]=[list[j],list[k]]}}
@@ -334,7 +335,7 @@ function startTerm(i){const tm=(SUBJ.terms||[])[i];if(!tm)return;
 }
 function start(lec){
   curLec=lec;examY=null;let list=pool(opt.mode,lec);
-  if(QOn('newfirst')&&opt.mode==='p'){const X=bank.allx||[],rk=it=>X.indexOf(it.x||it.y);list=list.slice().sort((a,b)=>rk(b)-rk(a)||a.n-b.n)}   /* 최근 시험부터 */
+  if(opt.mode==='p')list=newFirst(list);   /* 최근 시험부터 */
   const full=list,vb=vBatch(list);vMore=vb.nb>1?{all:full.map(x=>x.id),again:()=>start(lec),b:vb.b,nb:vb.nb}:null;list=vb.list;
   if(opt.onlyNew&&opt.mode!=='w'&&opt.mode!=='s')list=list.filter(it=>!done(it.id));
   if(opt.shuf){list=list.slice();for(let i=list.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[list[i],list[j]]=[list[j],list[i]]}}
@@ -344,6 +345,9 @@ function start(lec){
   enterQ(lec);$('home').hidden=true;$('quiz').hidden=false;window.scrollTo(0,0);renderQ();
 }
 /* 시험: bank.exams 가 있으면 그것(한 해에 시험이 둘 이상), 없으면 연도마다 하나 */
+/* 기출은 최근 시험부터(2026-12-14 사용자 요청): 연도 내림차순, 같은 해는 시험 순서(bank.exams) 뒤쪽부터, 같은 시험 안은 원래 순서 그대로 */
+function newFirst(list){const X=bank.allx||(bank.exams||[]).map(e=>e.x),rk=it=>X.indexOf(it.x||it.y);
+  return list.slice().sort((a,b)=>(+b.y||0)-(+a.y||0)||rk(b)-rk(a))}
 function YEARS(){return[...new Set(bank.items.filter(i=>i.k==='p').map(i=>i.y))].sort()}
 function EXAMS(){return bank.exams||YEARS().map(y=>({x:y,t:y}))}
 function exLabel(it){const e=it.x&&bank.exams&&bank.exams.find(e=>e.x===it.x);return e?e.t:it.y}
