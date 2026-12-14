@@ -1,0 +1,210 @@
+{
+ "exam": {
+  "id": "220921_본1_치료의_기본_필기본수록",
+  "subject": "치료의기본",
+  "title": "220921 본1 치료의 기본 (필기본 수록)",
+  "date": "2022-09-21",
+  "year": 2022,
+  "note": "필기본 수록"
+ },
+ "questions": {
+  "1": {
+   "answer": [
+    3
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "미국마취과학회 금식 지침에서 모유는 4시간이다. 맑은 유동식은 2시간, 조제분유·우유·가벼운 식사는 6시간, 기름지거나 고기가 든 든든한 식사는 8시간이다.\n모유는 맑은 물(2시간)보다 위에 오래 남지만 분유(6시간)보다는 빨리 비워진다는 점을 기억하면 헷갈리지 않는다."
+  },
+  "2": {
+   "answer": [
+    1
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "ASA 2는 기능 장애가 없는 경한 전신질환(mild systemic disease)이다 — 흡연, 사교적 음주, 비만, 임신, 잘 조절되는 당뇨·고혈압 등.\n②는 ASA 3(기능 제한이 있는 중증 전신질환), ③은 ASA 4(지속적으로 생명을 위협), ④는 ASA 5(수술하지 않으면 생존할 수 없음), ⑤는 ASA 6(장기 적출 예정인 뇌사자)이다."
+  },
+  "9": {
+   "answer": [
+    3
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "국소마취제는 신경세포 안쪽에서 전압개폐 Na⁺ 통로(voltage gated Na channel)에 결합해 Na⁺ 유입을 막고, 탈분극과 활동전위 전도를 차단한다. 열린 상태와 불활성화 상태의 통로에 더 잘 결합한다.\nCa 통로, K 통로, Na-K 펌프, 리간드개폐 통로는 국소마취제의 주된 작용 부위가 아니다."
+  },
+  "10": {
+   "answer": [
+    1
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "lidocaine은 amide형으로 발현이 빠르고 역가·작용시간이 중간이며, 가장 널리 쓰이는 국소마취제다. 표면마취도 되고 정맥으로 주면 Class IB 항부정맥제로도 쓰인다는 점이 다른 보기와 구별된다.\nprilocaine·mepivacaine도 중간 작용이지만 prilocaine은 주로 EMLA 크림으로, mepivacaine은 표면마취 효과가 약하다. ropivacaine·bupivacaine은 긴 작용 약이다."
+  },
+  "11": {
+   "answer": [],
+   "answer_by": "필기본",
+   "answer_text": "1. 정중접근법(midline approach)  2. 정중옆접근법(paramedian approach)",
+   "source_note": "",
+   "explanation": "정중접근법은 아래위 극돌기(spinous process) 사이의 한가운데로 바늘을 똑바로 넣어 극상인대 → 극간인대 → 황색인대 순으로 지난다. 가장 흔히 쓰고 해부학적 기준을 잡기 쉽다.\n정중옆접근법은 정중선에서 약간 옆에서 비스듬히 들어가 척추판(lamina)에 닿은 뒤 안쪽으로 방향을 잡아 황색인대에 이른다. 극상·극간인대를 지나지 않으므로 척추측만증 같은 변형, 인대 석회화, 자세를 충분히 굽히지 못하는 환자에서 유리하다."
+  },
+  "12": {
+   "answer": [],
+   "answer_by": "필기본",
+   "answer_text": "저항소실법(loss of resistance technique)",
+   "source_note": "",
+   "explanation": "생리식염수나 공기를 채운 주사기를 바늘에 연결하고, 주사기 끝을 손으로 계속 밀면서 바늘을 조금씩 전진시킨다. 인대(특히 황색인대)를 지나는 동안은 빡빡해서 잘 밀리지 않다가, 경막외강에 들어가는 순간 저항이 갑자기 사라져 주사기가 쑥 밀려 들어간다.\n경막외강은 상대적으로 음압이므로 바늘 허브에 매단 물방울이 빨려 들어가는 것을 보는 현적법(hanging drop method)도 있지만, 실제로는 저항소실법을 주로 쓴다."
+  },
+  "17": {
+   "answer": [
+    2,
+    3
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "2) 신선가스 유량이 높거나 호흡회로의 용적이 적으면 마취유도와 회복시간이 빨라진다. 3) 섭취량이 많을수록 폐포농도 증가가 느려지고 마취유도도 느리게 된다.",
+   "explanation": "신선가스 유량이 낮으면 유도·회복이 느려지지만, 호흡회로 용적이 '작으면' 사강이 줄어 오히려 빨라지므로 ②는 틀렸다. 마취제가 혈액으로 많이 섭취될수록 폐포분압이 늦게 올라 유도가 느려지므로 ③도 틀렸다.\n①은 마취의 목표가 뇌·척수(중추신경계)의 분압이라는 뜻으로 옳고, ④는 용해도가 높은(환기 제한) 약일수록 환기 변화의 영향을 크게 받는다는 뜻으로 옳으며, ⑤는 분배계수가 클수록 혈액이 저장소 역할을 해 유도가 지연된다는 뜻으로 옳다."
+  },
+  "18": {
+   "answer": [
+    2,
+    4
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "2) MAC 증가는 요구량이 정상보다 증가한다는 뜻. 4) 임신, 체온 감소, 급성 알코올 투여 시 MAC이 감소한다.",
+   "explanation": "MAC이 증가했다는 것은 마취제에 덜 예민해져 요구량이 정상보다 '증가'한다는 뜻이므로 ②는 틀렸다. 임신과 체온 감소는 MAC을 낮추지만 알코올은 '급성' 투여일 때 감소, '만성' 투여일 때 증가하므로 ④는 틀렸다.\ndesflurane 1 MAC은 약 6 vol%이고, MAC이 낮을수록 역가가 높으며, 성별·비만은 MAC에 영향이 없다."
+  },
+  "19": {
+   "answer": [
+    2,
+    4,
+    5
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "1) 아산화질소는 뇌혈류를 증가시켜 두개내압을 증가시킨다. 3) Desflurane은 돌발파억제 및 항경련 효과가 있다.",
+   "explanation": "sevoflurane은 혈관을 확장해 전신혈관저항과 동맥압을 낮춘다(②). 흡입마취제는 아산화질소를 포함해 일회호흡량을 줄이고 호흡수를 늘리는 얕고 빠른 호흡을 만들며(④), 분당환기량이 줄어 PaCO2가 오른다(⑤).\n아산화질소는 뇌대사율과 뇌혈류를 늘려 두개내압을 '높이고'(①), desflurane은 경련을 일으키지 않는다(③)."
+  },
+  "21": {
+   "answer": [
+    2
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "skin graft inlay는 볼고랑·바깥귀길·코 안·질강처럼 깊숙이 들어간 공간에, 미리 Silastic이나 dental compound로 만든 틀(mold)에 이식편을 진피면이 바깥을 향하게 감싸 넣어 고정하는 방법이다. 틀은 이식편이 수축하지 않도록 약 6개월간 끼워 둔다.\nskin graft outlay는 tie-over 드레싱 때 솜 대신 dental compound 틀을 쓰는 방법으로 결손보다 넓은 이식편을 얹어 나중에 수축되면 평평해지게 하는 것이고, tie-over는 작은 이식편·얼굴·손에, 개방 드레싱은 넓은 개방창에 쓴다."
+  },
+  "22": {
+   "answer": [
+    1
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "이식편은 수혜부 바닥의 혈관에서 혈장을 흡수하고 새 혈관이 자라 들어와야 생착하므로, 바닥에 혈류가 좋은 혈관이 많아야 한다.\n이식편은 수혜부와 간극 없이 밀착해야 하고(②), 초기에 움직이면 생착이 어렵다(③). 골막 없는 뼈·연골막 없는 연골에는 생착하지 않으며(④), 괴사조직은 혈관이 자라 들어가는 것을 방해한다(⑤)."
+  },
+  "23": {
+   "answer": [
+    4
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "천공지 피판의 단점은 꼼꼼하고 지루한 피판 박리, 수술 시간 증가, 천공지 혈관의 위치·크기의 다양성, 가파른 학습곡선 네 가지다.\n공여부 기능 상실 감소, 디자인의 다양성, 근육 보존, 수술 후 회복 향상은 모두 장점이다."
+  },
+  "24": {
+   "answer": [
+    5
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "줄기세포는 자가 재생 능력(self-renewal)을 가져 한 개의 세포에서 무수히 반복 증식할 수 있다. '자가 재생능력이 없어 증식이 어렵다'는 정의와 정반대다.\n역분화로 만든 유도만능줄기세포(iPSC), 반복 증식, 다양한 세포로의 분화 능력, 클론 형성 능력은 모두 줄기세포의 특징이다."
+  },
+  "33": {
+   "answer": [
+    1
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "ASA 기본 마취 감시 표준(Standards for Basic Anesthetic Monitoring)의 Standard I은 '전신마취·부위마취·감시마취관리 동안 자격을 갖춘 마취 인력이 수술방에 계속 있어야 한다'는 것이다.\n산소화(oxygenation), 환기(ventilation), 순환(circulation), 체온(temperature)을 지속적으로 평가하라는 내용은 모두 Standard II에 속한다. 어떤 기계보다 사람이 먼저라는 뜻이다."
+  },
+  "35": {
+   "answer": [
+    4
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "회복실 저체온의 가장 흔한 원인은 수술실·회복실의 냉방기 사용이며, 실내 온도를 26도 이상으로 유지해 예방한다.\n상기도 폐쇄는 분비물 제거 → 기도유지기·턱 밀어올리기 → 안면마스크 지속기도양압 순으로 처치하고 바로 삽관하지 않는다. 저혈압의 가장 흔한 원인은 저혈량(심실 전부하 감소)이고, 방광팽창은 오히려 고혈압·초조의 원인이다. 저혈량으로 인한 전부하 감소는 '고혈압'이 아니라 '저혈압'의 가장 흔한 원인이며, 통증은 각성기 초조·섬망의 대표적인 원인이다."
+  },
+  "36": {
+   "answer": [
+    5
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "성인 수술 후 구역·구토의 주요 위험요인은 여성, 비흡연, 수술 후 구역·구토의 과거력, 수술 후 아편유사제 사용 4가지다. 이 환자는 남자이고 흡연자이며 고령이라 나머지 요인은 해당하지 않고, 수술 후 마약성 진통제(fentanyl)만 위험요인이다. 성인에서 수술 시간은 주요 위험요인에 들지 않는다(소아에서는 30분 이상 수술이 위험요인)."
+  },
+  "37": {
+   "answer": [
+    2
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "ketamine은 다른 약제와 달리 혈압과 맥박수를 올리며 호흡을 잘 유지할 수 있는 약제로서 마취 후 저혈압이 예상되는 환자에게 사용할 수 있다.",
+   "explanation": "ketamine은 중추신경계를 자극해 혈압과 심박수를 올린다. 나머지 진정제(diazepam, midazolam, propofol, thiopental)는 혈압을 유지하거나 떨어뜨리는 쪽이며, 특히 propofol과 thiopental은 저혈압을 일으킨다."
+  },
+  "38": {
+   "answer": [
+    1
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "신경근차단제의 역전을 위하여 acetylcholine의 농도를 높이기 위하여 anticholinesterase를 사용하게 되며 anticholinesterase의 부작용인 cholinergic side effect를 차단하기 위하여 anticholinergic drug인 atropine, scopolamine, glycopyrrolate를 사용하게 된다. Succinylcholine은 depolarizing neuromuscular blocking agent이고 Sugammadex는 새로 개발된 신경근차단제의 역전제로 신경근차단제 자체를 cage 안에 가둠으로써 작동을 하지 않도록 한다.",
+   "explanation": "역전에는 anticholinesterase(pyridostigmine 등)로 acetylcholine 농도를 높이는데, 이때 전신에 나타나는 cholinergic side effect를 막으려고 anticholinergic인 glycopyrrolate를 함께 준다. pyridostigmine은 부작용을 '만드는' 쪽이고, rocuronium·succinylcholine은 신경근차단제 자체, sugammadex는 rocuronium을 감싸 없애는 다른 기전의 역전제다."
+  },
+  "41": {
+   "answer": [
+    3
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "쉽게 깨지 않지만 반복 자극이나 통증 자극에는 의도적으로 반응하고, 기도 유지에 도움이 필요할 수 있으며 자발 환기가 부적절할 수 있는 단계는 깊은 진정이다.\n중등도 진정은 말이나 가벼운 접촉에 반응하고 기도 처치가 필요 없으며, 마취(전신마취)는 통증 자극에도 깨지 않는다. Anxiolysis는 최소 진정의 다른 이름이다."
+  },
+  "42": {
+   "answer": [
+    4
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "진정·진통·기억상실 세 작용을 모두 가진 약물은 케타민이다(필기의 Medications 표에서 sedation +++, analgesia +++, amnesia +). Propofol은 진통이 없고, morphine은 기억상실이 없으며, midazolam은 진통이 없고, chloral hydrate는 진정만 있다.\n※ 확인 필요: 필기본에 실린 문항 그림에 금기·부작용 항목의 세부 내용이 빠져 있어, 1번 항목만으로 답을 골라야 한다."
+  },
+  "43": {
+   "answer": [
+    4
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "췌장암·췌장염 같은 상복부 내장통은 교감신경을 타고 전달되므로 복강신경얼기블록이 대표 적응증이다.\n① 경막외내시경은 약물 직접 주입, 유착·반흔 제거(기계·약물·레이저), 카테터·척수자극기 거치 등 치료에도 쓰인다. ② 삼차신경통에는 삼차신경(Gasserian ganglion, foramen ovale) 블록을 한다 — 얼굴신경은 운동신경이다. ③ 치료 범위를 넓히는 것은 냉각 고주파(cooled RF)이고, 박동성 고주파는 42℃ 이하로 효과가 일반 고주파보다 약하다. ⑤ 척수강 내 투여는 경구의 약 300배, 정맥의 약 100배 효과다."
+  },
+  "44": {
+   "answer": [
+    5
+   ],
+   "answer_by": "필기본",
+   "answer_text": "",
+   "source_note": "",
+   "explanation": "스테로이드는 혈당을 올리므로(표 45-2 내분비계: 고혈당, 당뇨병 유발) 당뇨 환자에게는 양을 줄여 쓴다.\n① 경막 내(지주막하) 주입은 전척수마취로 호흡근 마비·무호흡이 문제다 — 경련은 척추동맥 같은 혈관 내 주입 때 생긴다. ② 스테로이드는 반복하면 쿠싱 증후군 같은 부작용이 생길 수 있어 횟수를 줄이는 것이 좋다. ③ 골 시멘트 유출은 척추성형술의 가장 흔한 합병증이며 척추관 안으로 새면 척수·신경근을 압박하므로 늘 주의한다. ④ 성상신경절블록에서 가장 주의할 구조물은 척추동맥이다(소량으로도 경련)."
+  }
+ }
+}

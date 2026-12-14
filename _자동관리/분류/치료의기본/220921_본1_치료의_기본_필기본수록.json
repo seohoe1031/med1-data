@@ -1,0 +1,167 @@
+{
+ "exam": {
+  "id": "220921_본1_치료의_기본_필기본수록",
+  "subject": "치료의기본",
+  "title": "220921 본1 치료의 기본 (필기본 수록)",
+  "date": "2022-09-21",
+  "year": 2022,
+  "source": "_자동관리/원본/치료의기본/220921_본1_치료의_기본_필기본수록.json",
+  "note": "필기본 수록"
+ },
+ "questions": {
+  "1": {
+   "lecture": "25",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "25강 필기본_2026에 실린 기출"
+  },
+  "2": {
+   "lecture": "25",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "25강 필기본_2026에 실린 기출"
+  },
+  "9": {
+   "lecture": "21",
+   "by": "필기본",
+   "author": "김세영",
+   "candidates": [],
+   "note": "21강 필기본_2026에 실린 기출"
+  },
+  "10": {
+   "lecture": "21",
+   "by": "필기본",
+   "author": "김세영",
+   "candidates": [],
+   "note": "21강 필기본_2026에 실린 기출"
+  },
+  "11": {
+   "lecture": "22",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "22강 필기본_2026에 실린 기출"
+  },
+  "12": {
+   "lecture": "22",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "22강 필기본_2026에 실린 기출"
+  },
+  "17": {
+   "lecture": "18",
+   "by": "필기본",
+   "author": "김현지",
+   "candidates": [],
+   "note": "18강 필기본_2026에 실린 기출"
+  },
+  "18": {
+   "lecture": "18",
+   "by": "필기본",
+   "author": "김현지",
+   "candidates": [],
+   "note": "18강 필기본_2026에 실린 기출"
+  },
+  "19": {
+   "lecture": "18",
+   "by": "필기본",
+   "author": "김현지",
+   "candidates": [],
+   "note": "18강 필기본_2026에 실린 기출"
+  },
+  "21": {
+   "lecture": "51",
+   "by": "필기본",
+   "author": "",
+   "candidates": [],
+   "note": "51강 필기본_2026에 실린 기출"
+  },
+  "22": {
+   "lecture": "51",
+   "by": "필기본",
+   "author": "",
+   "candidates": [],
+   "note": "51강 필기본_2026에 실린 기출"
+  },
+  "23": {
+   "lecture": "51",
+   "by": "필기본",
+   "author": "",
+   "candidates": [],
+   "note": "51강 필기본_2026에 실린 기출"
+  },
+  "24": {
+   "lecture": "51",
+   "by": "필기본",
+   "author": "",
+   "candidates": [],
+   "note": "51강 필기본_2026에 실린 기출"
+  },
+  "33": {
+   "lecture": "25",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "25강 필기본_2026에 실린 기출"
+  },
+  "35": {
+   "lecture": "24",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "24강 필기본_2026에 실린 기출"
+  },
+  "36": {
+   "lecture": "24",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "24강 필기본_2026에 실린 기출"
+  },
+  "37": {
+   "lecture": "19",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "19강 필기본_2026에 실린 기출"
+  },
+  "38": {
+   "lecture": "19",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "19강 필기본_2026에 실린 기출"
+  },
+  "41": {
+   "lecture": "23",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "23강 필기본_2026에 실린 기출"
+  },
+  "42": {
+   "lecture": "23",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "23강 필기본_2026에 실린 기출"
+  },
+  "43": {
+   "lecture": "30",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "30강 필기본_2026에 실린 기출"
+  },
+  "44": {
+   "lecture": "30",
+   "by": "필기본",
+   "author": null,
+   "candidates": [],
+   "note": "30강 필기본_2026에 실린 기출"
+  }
+ }
+}

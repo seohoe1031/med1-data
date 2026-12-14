@@ -67,6 +67,8 @@ def mark_exam_labels(exams):
             ex['_label'] = f"{ex['year']}년 {int(m.group(1))}월 {int(m.group(2))}일 시험"
         else:
             ex['_label'] = f"{ex['year']}년 시험"
+        if ex.get('note'):   # 예: 필기본 수록 (원본 시험 PDF 없이 옮겨 적은 문항)
+            ex['_label'] += f"({ex['note']})"
 
 
 def safe(name):
@@ -84,6 +86,10 @@ def ensure_work(subj, ex):
         alt = os.path.join(ROOT, '_자동관리/원본', subj, os.path.basename(ex['source']))
         if os.path.exists(alt):
             src = alt
+    if src.endswith('.json'):   # 원본 PDF 없이 필기본 등에서 옮겨 적은 기출 (text_exam_work)
+        if not os.path.exists(src):
+            sys.exit(f"!! {ex['id']}: 원본 {ex['source']} 이 없습니다.")
+        return text_exam_work(src, work)
     if not os.path.exists(os.path.join(work, 'parsed.json')):
         if not os.path.exists(src):
             sys.exit(f"!! {ex['id']}: 원본 {ex['source']} 도, 작업 폴더도 없습니다.")
@@ -101,6 +107,28 @@ def ensure_work(subj, ex):
     if not os.path.exists(meta.get('source', '')) and os.path.exists(src):
         meta['source'] = src
         json.dump(meta, open(mp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return work
+
+
+def text_exam_work(src, work):
+    """원본 PDF가 없는 시험: _자동관리/원본/<과목>/<시험id>.json 에 옮겨 적은 문항으로 작업 폴더를 만든다.
+    {"exam": {...}, "questions": [{n, author?, stem, box?, choices}]}  — 정답·해설은 _자동관리/해설/ 에 따로.
+    문제지와 같은 코드(build_q)로 그리도록 parsed/meta/fixes 를 PDF 추출 결과와 같은 모양으로 쓴다(매번 다시 씀)."""
+    d = json.load(open(src, encoding='utf-8'))
+    os.makedirs(os.path.join(work, 'fig'), exist_ok=True)
+    parsed = []
+    for q in d['questions']:
+        blocks = [{'t': 'text', 'lines': [q['stem']]}]
+        if q.get('box'):
+            blocks.append({'t': 'box', 'lines': q['box'] if isinstance(q['box'], list) else [q['box']]})
+        parsed.append({'n': q['n'], 'blocks': blocks, 'notes': [], 'answer_text': [],
+                       'choices': [{'n': f'{i + 1})', 'lines': [c], 'figs': [], 'label': None, 'mk': False,
+                                    'mk_num': False, 'mk_lines': []} for i, c in enumerate(q.get('choices', []))]})
+    ex = d.get('exam', {})
+    meta = {'title': ex.get('title', ''), 'date': ex.get('date', ''), 'source': src,
+            'authors': {str(q['n']): q.get('author') for q in d['questions'] if q.get('author')}}
+    for f_, v in (('parsed.json', parsed), ('meta.json', meta), ('fixes.json', {'authors': None})):
+        json.dump(v, open(os.path.join(work, f_), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return work
 
 

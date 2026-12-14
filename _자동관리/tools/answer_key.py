@@ -55,6 +55,10 @@ def main():
     exams = sys.argv[2:] or sorted(f[:-5] for f in os.listdir(base) if f.endswith('.json'))
     for ex_id in exams:
         cls = json.load(open(os.path.join(base, f'{ex_id}.json'), encoding='utf-8'))
+        if cls['exam'].get('source', '').endswith('.json'):
+            # 원본 PDF 없이 옮겨 적은 시험(필기본 수록 등): 정답 표시를 읽을 PDF가 없으니 해설 JSON에 직접 적은 값을 그대로 둔다
+            print(f"{ex_id}: 원본 PDF 없는 시험 — 정답은 _자동관리/해설/ 에 적힌 그대로 둠")
+            continue
         work = ensure_work(subj, cls['exam'])
         parsed = json.load(open(os.path.join(work, 'parsed.json'), encoding='utf-8'))
         if parsed and 'notes' not in parsed[0]:
