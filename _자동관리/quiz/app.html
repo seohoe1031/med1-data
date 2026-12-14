@@ -148,17 +148,6 @@ details.key summary{font-weight:600;cursor:pointer;color:var(--vi)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(min-width:700px){.imgs.two{grid-template-columns:1fr 1fr}}
 </style>
-<script>
-/* 색상 고르기 — 화면이 그려지기 전에 고른 색을 먼저 입힌다(번쩍임 방지). 목록·적용은 아래 본 스크립트의 QCOL */
-window.QCOL={list:[['em','에메랄드','#0a9e72','#38d9a9','#e6f8f1','#12332a'],['tl','청록','#0b7285','#3bc9db','#e3f4f7','#0f2f35'],
-  ['vl','보라','#6741d9','#b197fc','#efebfd','#251f3d'],['or','주황','#d9480f','#ffa94d','#fff0e6','#3a2514'],['gr','먹색','#495057','#ced4da','#eef0f2','#2a2e35']],
-  get(){try{return Object.assign({c:'em',m:'auto'},JSON.parse(localStorage.getItem('knu1.quiz.color')||'{}'))}catch(e){return{c:'em',m:'auto'}}},
-  apply(v){const r=document.documentElement,c=this.list.find(x=>x[0]===v.c)||this.list[0];
-    if(v.m==='light'||v.m==='dark')r.dataset.theme=v.m;else delete r.dataset.theme;
-    let st=document.getElementById('qcolor');if(!st){st=document.createElement('style');st.id='qcolor';document.head.appendChild(st)}
-    st.textContent=c[0]==='em'?'':`:root{--vi:light-dark(${c[2]},${c[3]});--vis:light-dark(${c[4]},${c[5]})}`}};
-QCOL.apply(QCOL.get());
-</script>
 </head>
 <body>
 <div id="home">
@@ -218,18 +207,26 @@ QCOL.apply(QCOL.get());
 <div class="toast" id="toast" role="status"></div>
 
 <script>
+/* 색상 고르기 — 고른 색을 먼저 입힌다. (앱 안에서 열 때 머리말 스크립트는 안 돌 수 있어 본 스크립트 맨 앞에 둠) */
+window.QCOL={list:[['em','에메랄드','#0a9e72','#38d9a9','#e6f8f1','#12332a'],['tl','청록','#0b7285','#3bc9db','#e3f4f7','#0f2f35'],
+  ['vl','보라','#6741d9','#b197fc','#efebfd','#251f3d'],['or','주황','#d9480f','#ffa94d','#fff0e6','#3a2514'],['gr','먹색','#495057','#ced4da','#eef0f2','#2a2e35']],
+  get(){try{return Object.assign({c:'em',m:'auto'},JSON.parse(localStorage.getItem('knu1.quiz.color')||'{}'))}catch(e){return{c:'em',m:'auto'}}},
+  apply(v){const r=document.documentElement,c=this.list.find(x=>x[0]===v.c)||this.list[0];
+    if(v.m==='light'||v.m==='dark')r.dataset.theme=v.m;else delete r.dataset.theme;
+    let st=document.getElementById('qcolor');if(!st){st=document.createElement('style');st.id='qcolor';document.head.appendChild(st)}
+    st.textContent=c[0]==='em'?'':`:root{--vi:light-dark(${c[2]},${c[3]});--vis:light-dark(${c[4]},${c[5]})}`}};
+QCOL.apply(QCOL.get());
 {
 const $=s=>document.getElementById(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='121419';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='121420';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 /* 색상 고르기: 헤더 「색상」 → 강조 색 5가지·화면(기기 설정/밝게/어둡게). 이 기기에만 저장, 모든 과목·화면에 같이 */
 function colUI(){const v=QCOL.get();
   $('csw').innerHTML=QCOL.list.map(c=>`<button data-c="${c[0]}" style="--c:light-dark(${c[2]},${c[3]})" aria-pressed="${v.c===c[0]}"><i></i>${c[1]}</button>`).join('');
   $('cmode').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===v.m))}
 function colSet(k,x){const v=QCOL.get();v[k]=x;try{localStorage.setItem('knu1.quiz.color',JSON.stringify(v))}catch(e){}QCOL.apply(v);colUI()}
-if(!window.QCOL)$('cbtn').hidden=true;   /* 머리말 스크립트가 안 돈 경우: 버튼만 숨김 */
 $('cbtn').onclick=()=>{const o=$('cpan').hidden;$('cpan').hidden=!o;$('cbtn').setAttribute('aria-expanded',o);if(o)colUI()};
 $('csw').onclick=e=>{const b=e.target.closest('[data-c]');if(b)colSet('c',b.dataset.c)};
 $('cmode').onclick=e=>{const b=e.target.closest('[data-m]');if(b)colSet('m',b.dataset.m)};
