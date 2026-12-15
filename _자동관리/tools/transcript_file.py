@@ -1,7 +1,14 @@
 """올리기/전사본/ 의 강의 녹음 전사본을 시간표로 수업을 찾아 학습자료 폴더에 넣는다.
 
-폴더 이름에서 날짜와 교시를 읽어(`1117_01.1교시`, `2026-11-17_3교시`),
-앱 시간표(_자동관리/app/app.html 의 DATA)로 그날 어떤 과목을 했는지 좁힌 뒤,
+폴더 이름에서 날짜와 교시를 읽는다(`1117_01.1교시`, `2026-11-17_3교시`, `01.1215_1,2교시`).
+
+**날짜와 교시가 둘 다 적혀 있으면 앱 시간표(_자동관리/app/app.html 의 DATA)에서 그 날짜·교시의
+수업을 찾아 그대로 넣는다** (사용자 요청, 2026-12-15 — 내용으로 고르다 엉뚱한 수업에 들어간 일이 있었다).
+적힌 교시들(예: 1,2교시)에 수업이 여럿이면 녹음을 그 수업들 사이에서만 나눈다.
+시간표 앱의 순서를 실제 수업 순서에 맞춰 두면 된다.
+
+날짜만 있거나 교시에 시간표 수업이 없을 때는 예전처럼:
+앱 시간표로 그날 어떤 과목을 했는지 좁힌 뒤,
 **전사본 첫머리를 읽어** 교수님이 말한 수업 이름으로 수업을 정한다.
 (실제 수업 순서가 시간표와 다른 경우가 많아, 시간표는 후보를 좁히는 데만 쓴다.)
 수업 이름을 말하지 않았거나 지나가듯 말한 경우에는 **수업 내용**으로 가린다:
@@ -232,7 +239,8 @@ def guess_by_prof(head, cands):
 
 
 def parse_folder(name):
-    """'1117_01.1교시' → ((11, 17), 1),  '1117' → ((11, 17), None).  못 읽으면 None
+    """'1117_01.1교시' → ((11, 17), [1]),  '1215_1,2교시' → ((12, 15), [1, 2]),
+    '1117' → ((11, 17), None).  못 읽으면 None
 
     교시는 없어도 된다. 하루를 통째로 녹음한 경우 날짜만 쓰면 되고,
     어느 수업인지는 내용으로 가린다."""
@@ -243,9 +251,21 @@ def parse_folder(name):
         d = re.search(r'(?<!\d)()(0[1-9]|1[0-2])[-_.]?([0-3]\d)(?!\d)', n)
         if not d or not 1 <= int(d.group(3)) <= 31:
             return None
-    m = re.search(r'(\d{1,2})\s*(?:교시|차시)', n)
-    period = int(m.group(1)) if m else None
-    return (int(d.group(2)), int(d.group(3))), period
+    return (int(d.group(2)), int(d.group(3))), parse_periods(n)
+
+
+def parse_periods(n):
+    """'1,2교시' → [1, 2],  '3·4교시' → [3, 4],  '1~3교시' → [1, 2, 3],  '4교시' → [4], 없으면 None"""
+    m = re.search(r'((?:\d{1,2}\s*[,·~\-]\s*)*\d{1,2})\s*(?:교시|차시)', unicodedata.normalize('NFC', n))
+    if not m:
+        return None
+    out = []
+    for part in re.split(r'\s*[,·]\s*', m.group(1)):
+        r = re.match(r'(\d{1,2})\s*[~\-]\s*(\d{1,2})$', part)
+        nums = list(range(int(r[1]), int(r[2]) + 1)) if r and int(r[1]) <= int(r[2]) else \
+            [int(x) for x in re.findall(r'\d{1,2}', part)]
+        out += [x for x in nums if 1 <= x <= 10 and x not in out]
+    return out or None
 
 
 def scan(text, name):
@@ -518,7 +538,7 @@ def day_subjects(tt, lec_table, day):
     if not entry:
         return keys
     for _a, _b, title, _p in entry[1]:
-        hit = lec_table.get(norm(title))
+        hit = title_hit(lec_table, title)
         if hit and hit[0] not in keys:
             keys.append(hit[0])
     return keys
@@ -536,23 +556,42 @@ def name_forms(name):
 
 
 
-def find_lecture(tt, lec_table, day, period):
+def title_hit(lec_table, title):
+    """시간표 칸의 수업 이름 → 과목정보 수업. 시간표에는 줄인 이름(「성격장애」 → 성격장애1)이나
+    합친 이름(「…1·2」)이 적히기도 하므로 똑같은 이름이 없으면 앞부분이 맞는 수업을 찾는다."""
+    t = norm(title)
+    if not t:
+        return None
+    if t in lec_table:
+        return lec_table[t]
+    for key, val in lec_table.items():
+        if key.startswith(t) or (len(key) >= 4 and t.startswith(key)):
+            return val
+    for key, val in lec_table.items():
+        if key and len(key) >= 4 and (key in t or t in key):
+            return val
+    return None
+
+
+def find_lecture(tt, lec_table, day, periods):
+    """폴더 이름의 날짜·교시 → (시간표 순서대로 그 교시들의 수업 목록, 연도, 못 찾은 이유)"""
     entry = tt.get(day)
     if not entry:
-        return None, None, '시간표에 그 날짜가 없음'
+        return [], None, '시간표에 그 날짜가 없음'
     year, slots = entry
-    if period is None:
-        return None, year, '폴더 이름에 교시가 없어 내용으로만 가림'
-    for a, b, title, _prof in slots:
-        if a <= period <= b:
-            hit = lec_table.get(norm(title))
-            if hit:
-                return hit, year, None
-            for key, val in lec_table.items():
-                if key and (key in norm(title) or norm(title) in key):
-                    return val, year, None
-            return None, None, f'시간표 수업 "{title}" 을 과목정보에서 못 찾음'
-    return None, None, f'{period}교시에 수업이 없음'
+    if not periods:
+        return [], year, '폴더 이름에 교시가 없어 내용으로만 가림'
+    hits, why = [], None
+    for a, b, title, _prof in sorted(slots, key=lambda x: x[0]):
+        if any(a <= p <= b for p in periods):
+            hit = title_hit(lec_table, title)
+            if hit and hit not in hits:
+                hits.append(hit)
+            elif not hit:
+                why = f'시간표 수업 "{title}" 을 과목정보에서 못 찾음'
+    if hits:
+        return hits, year, None
+    return [], year, why or f'{",".join(map(str, periods))}교시에 수업이 없음'
 
 
 def audio_plan(folder, srts):
@@ -625,14 +664,15 @@ def main(dry=False):
             # 폴더 이름에 날짜가 없으면 올린 날(그 폴더를 올린 커밋의 한국 날짜)로 시간표를 찾는다
             up = upload_day(folder)
             if up:
-                m = re.search(r'(\d{1,2})\s*(?:교시|차시)', unicodedata.normalize('NFC', folder.name))
-                parsed = (up, int(m.group(1)) if m else None)
+                parsed = (up, parse_periods(folder.name))
                 guessed = f'  (폴더 이름에 날짜가 없어 올린 날 {up[0]}/{up[1]} 수업으로 봄)'
         if not parsed:
             left.append((folder.name, '폴더 이름에서 날짜·교시를 못 읽음 (예: 1117_1교시)'))
             continue
-        day, period = parsed
-        by_time, year, why = find_lecture(tt, lec_table, day, period)
+        day, periods = parsed
+        period = '·'.join(map(str, periods)) if periods else None
+        slot_hits, year, why = find_lecture(tt, lec_table, day, periods)
+        by_time = slot_hits[0] if slot_hits else None
 
         # 그날 과목의 수업들 중에서 전사본 첫머리에 나오는 수업 이름 찾기
         keys = day_subjects(tt, lec_table, day)
@@ -646,12 +686,15 @@ def main(dry=False):
         # 그날 시간표에 있는 수업들 (시간표 순서) — 내용으로 가릴 때 이 중에서 고른다
         today, slots_n = [], Counter()
         for _a, _b, title, _p in (tt.get(day) or (0, []))[1]:
-            h = lec_table.get(norm(title))
+            h = title_hit(lec_table, title)
             if h:
                 slots_n[h] += 1          # 같은 수업이 하루에 두 칸(예: 4교시·6교시)이면 녹음도 둘까지 받는다
                 if h not in today:
                     today.append(h)
-        bounds = split_points(blocks, cands, by_time, today)
+        if slot_hits:   # 날짜·교시가 적혀 있으면 시간표가 우선 — 그 교시 수업들 사이에서만 나눈다
+            bounds = [0] if len(slot_hits) == 1 else split_points(blocks, slot_hits, by_time, slot_hits)
+        else:
+            bounds = split_points(blocks, cands, by_time, today)
         if year is None:
             entry = tt.get(day)
             year = entry[0] if entry else 0
@@ -668,6 +711,17 @@ def main(dry=False):
         plan, bad = [], None
         for n, start in enumerate(bounds):
             stop = bounds[n + 1] if n + 1 < len(bounds) else len(blocks)
+            if slot_hits:
+                hit = slot_hits[0]
+                if len(slot_hits) > 1:   # 교시 여럿에 수업이 여럿: 내용으로 고르되 그 수업들 안에서만, 못 가리면 시간표 순서
+                    g, _r, _how = guess_by_text(text_of(blocks, start, stop), slot_hits, None, slot_hits)
+                    hit = g if g in slot_hits else slot_hits[min(n, len(slot_hits) - 1)]
+                note = f'  (폴더 이름의 {day[0]}/{day[1]} {period}교시대로 시간표 수업에 넣음)' + (guessed if n == 0 else '')
+                if len(bounds) > 1:
+                    note += f'  (한 녹음 안의 {n + 1}번째 수업, {start_sec(blocks[start]) // 60}분부터)'
+                plan.append((hit, start, stop, note))
+                done.append(hit)
+                continue
             by_text, _r, how = guess_by_text(text_of(blocks, start, stop), cands,
                                              by_time if n == 0 else None, today)
             note = ''
