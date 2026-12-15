@@ -230,7 +230,7 @@ QCOL.apply(QCOL.get());
 const $=s=>document.getElementById(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='121501';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='121511';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 /* 색상 고르기: 헤더 「색상」 → 강조 색 5가지·화면(기기 설정/밝게/어둡게). 이 기기에만 저장, 모든 과목·화면에 같이 */
 function colUI(){const v=QCOL.get();
@@ -315,11 +315,11 @@ function renderHome(){
   $('t-shuf').setAttribute('aria-pressed',opt.shuf);$('t-new').setAttribute('aria-pressed',opt.onlyNew);
   const A=all().filter(it=>!it.xo&&inTerm(it.l)),s=stat(A),past=A.filter(i=>i.k==='p').length,vars=A.length-past,wrong=A.filter(i=>prog[i.id]&&prog[i.id].c===0).length,nS=A.filter(i=>marked(i.id)).length;
   $('hero').innerHTML=`<div><b>${past}</b><span>기출</span></div><div><b>${vars}</b><span>변형${gen.length?` (AI ${gen.length})`:''}</span></div><div><b>${s.ok+s.bad}</b><span>푼 문제</span></div><div><b>${s.ok+s.bad?Math.round(s.ok/(s.ok+s.bad)*100):0}%</b><span>정답률</span></div><div><b>${wrong}</b><span>오답</span></div><div><b>${nS}</b><span>스크랩</span></div>`;
-  const rows=termWrap(L=>{const full=pool(opt.mode,L.id),vb=vBatch(full,L.id),list=vb.list;const t=stat(list);
+  const rows=termWrap(L=>{const full=pool(opt.mode,L.id),vb=vBatch(full,L.id),list=vb.list;const t=stat(full);   /* 정답률·진행은 항상 수업 전체 문제 기준(2026-12-15) */
     if((opt.mode==='w'||opt.mode==='s'||(opt.mode==='v'&&noV))&&!list.length)return'';
     const w=t.n?t.ok/t.n*100:0,r=t.n?t.bad/t.n*100:0;
     const sv=t.ok+t.bad,pc=sv?Math.round(t.ok/sv*100):0;
-    const ct=opt.mode==='w'?`오답 ${t.n}`:opt.mode==='s'?`<span class="star">★ ${t.n}</span>`:`${sv}/${t.n}`+(vb.nb>1?`<br><span class="pr">${vb.b+1}/${vb.nb}세트</span>`:'')+(sv?`<br><b class="acc ${pc>=80?'hi':pc<60?'lo':''}" title="푼 ${sv}문제 중 ${t.ok}개 정답">정답률 ${pc}%</b>`:'');
+    const ct=opt.mode==='w'?`오답 ${t.n}`:opt.mode==='s'?`<span class="star">★ ${t.n}</span>`:`${sv}/${t.n}`+(vb.nb>1?`<br><span class="pr">${vb.b+1}/${vb.nb}세트</span>`:'')+(t.n?(sv?`<br><b class="acc ${pc>=80?'hi':pc<60?'lo':''}" title="전체 ${t.n}문제 중 ${sv}문제 풀어 ${t.ok}개 정답">정답률 ${pc}%</b>`:'<br><b class="acc" style="opacity:.5">정답률 –</b>'):'');
     const pk=VN_ON()&&vPick===L.id&&full.length;
     return`<button class="lec" data-l="${L.id}"${VN_ON()?` aria-expanded="${!!pk}"`:''}><span class="no">${L.id}</span><span><span class="nm">${(SUBJ.dropped||[]).includes(L.id)?`<s title="올해(2026) 시간표에 없는 수업">${esc(L.t)}</s>`:esc(L.t)}</span>${(SUBJ.noexam||[]).includes(L.id)?` <span class="nx" title="${esc((SUBJ.noexam_memo||{})[L.id]||'올해 시험에 나오지 않는 수업')}">미출제</span>`:''} <span class="pr">${esc(L.pr||'')}</span><span class="bar"><i class="g" style="width:${w}%"></i><i class="r" style="width:${r}%"></i></span></span><span class="ct">${ct}${t.n?'':'<br>문제 없음'}</span></button>${pk?vPickBox(L.id,full):''}`});
   const aiBox=opt.mode==='v'&&window.APP&&SUBJ.ai&&ART_URL?`<div class="gen" style="margin-top:0"><h3>AI로 변형문제 만들기</h3><p class="note">내 Claude 계정으로 수업별 변형문제를 만들어 풀 수 있어요(claude.ai 로그인 필요, 만든 문제는 내 계정에만 저장).</p><div class="row"><a class="qb" href="${ART_URL}" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;flex:1">Claude에서 변형문제 만들기 →</a></div></div>`:'';
@@ -371,7 +371,7 @@ function termOf(id){const T=SUBJ.terms||[];for(let i=0;i<T.length;i++)if(!T[i].t
 function termWrap(f){const T=SUBJ.terms||[];const out=bank.lectures.map(L=>[L,f(L)]);
   if(!T.length)return out.map(x=>x[1]).join('');
   return T.map((tm,i)=>{if(curTerm()>=0&&curTerm()!==i)return'';const ls=out.filter(([L])=>termOf(L.id)===i);const h=ls.map(x=>x[1]).join('');if(!h)return'';
-    const list=VN_ON()?ls.flatMap(([L])=>vBatch(pool(opt.mode,L.id),L.id).list):pool(opt.mode,null).filter(it=>termOf(it.l)===i),t=stat(list),sv=t.ok+t.bad;
+    const list=pool(opt.mode,null).filter(it=>termOf(it.l)===i),t=stat(list),sv=t.ok+t.bad;   /* 전체 문제 기준 */
     const a=ls[0][0].id,b=ls[ls.length-1][0].id;
     return`<div class="term"><span><b>${esc(tm.t)}</b> <span class="pr">${a}–${b} · ${opt.mode==='w'?`오답 ${t.n}`:opt.mode==='s'?`★ ${t.n}`:`${sv}/${t.n} 풀이${sv?` · 정답률 ${Math.round(t.ok/sv*100)}%`:''}`}</span></span>${t.n&&curTerm()<0?`<button class="qb ghost" data-term="${i}">${esc(tm.t)} 범위 풀기</button>`:''}</div>`+(VN_ON()&&vPick==='T'+i&&t.n?vPickBox('T'+i,pool(opt.mode,null).filter(it=>termOf(it.l)===i)):'')+h}).join('')}
 function startTerm(i){const tm=(SUBJ.terms||[])[i];if(!tm)return;
@@ -415,7 +415,7 @@ function renderQ(){
   {const to=opt.mode==='p'?'v':'p',ok=!!curLec&&!examY&&(opt.mode==='p'||opt.mode==='v')&&pool(to,curLec).length>0;
    $('qswap').hidden=!ok;if(ok)$('qswap').textContent=to==='v'?'변형으로 ⇄':'기출로 ⇄'}
   $('qix').textContent=n?(examY?`${byId(queue[qi]).n}번 / ${n}`:`${Math.min(qi+1,n)} / ${n}`):'';$('qprog').style.width=n?((qi+1)/n*100)+'%':'0';
-  $('prev').disabled=qi<=0;$('next').textContent=qi>=n-1?(opt.mode==='p'&&pool('v',curLec).length?'변형문제로 →':vMore&&vLeft()?`다음 ${Math.min(vMore.n||0,vLeft())}문제 →`:'목록으로'):'다음';
+  $('prev').disabled=qi<=0;$('next').textContent=qi>=n-1?(opt.mode==='p'&&pool('v',curLec).length?'변형문제로 →':'목록으로'):'다음';
   const jx=QOn('jump')&&n>1,
     jbox=`<div class="jump"><label for="jumpN">번호로 이동</label><input id="jumpN" type="number" inputmode="numeric" min="1" max="${n}" placeholder="1–${n}"><button class="qb ghost" id="jumpGo" style="min-height:42px;padding:8px 14px">이동</button></div>`,
     slide=jx?`<div class="jump"><input id="jumpS" type="range" min="1" max="${n}" value="${Math.min(qi+1,n)}" style="flex:1;min-width:0" aria-label="문제 위치(1번부터 끝까지)"><span id="jumpL" style="white-space:nowrap">${Math.min(qi+1,n)} / ${n}</span></div>`:'';
@@ -612,7 +612,7 @@ function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clear
 function go(d){flushMemo();const n=queue.length;
   if(d>0&&qi>=n-1){if(opt.mode==='p'&&pool('v',curLec).length){const t=stat(queue.map(byId).filter(Boolean));const lec=curLec;
       opt.mode='v';saveLocal();start(lec);toast(`기출 ${t.n}문항 중 ${t.ok}개 정답 — 이제 변형문제예요`);return}
-    if(vMore&&vLeft()){const t=stat(queue.map(byId).filter(Boolean));vMore.again();toast(`${t.n}문제 중 ${t.ok}개 정답 — 다음 문제를 뽑았어요`);return}
+    if(vMore){const t=stat(queue.map(byId).filter(Boolean)),L=vLeft();back();toast(`${t.n}문제 중 ${t.ok}개 정답${L?` — 다시 누르면 다음 ${Math.min(vMore.n||L,L)}문제`:''}`);return}   /* 세트를 다 풀면 목록으로(2026-12-15 사용자 요청) — 다음 세트는 수업을 다시 누르면 */
     back();return}qi=Math.max(0,Math.min(n-1,qi+d));renderQ();window.scrollTo({top:0})}
 function showHome(){flushMemo();savePos(null);$('qresetDlg').classList.remove('on');$('quiz').hidden=true;$('home').hidden=false;renderHome()}
 /* 주소: 문제 화면은 #과목/수업, 홈은 #과목. 앱 안에서 문제를 열면 기록을 하나 쌓아(pushState) 브라우저 뒤로가기도 홈으로 온다.
