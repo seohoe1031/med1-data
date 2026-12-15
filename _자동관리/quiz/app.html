@@ -123,6 +123,13 @@ details.key summary{font-weight:600;cursor:pointer;color:var(--vi)}
 .verd .src{font-size:13px;color:var(--mut)}
 .nav{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 0 calc(10px + env(safe-area-inset-bottom))}
 .nav .wrap{display:flex;gap:10px}.nav .qb{flex:1}
+/* 아래 이동줄(2026-12-15): 슬라이더로 넘기기 + 번호 바로 입력 + 이전·목록·다음 */
+.nav .nsl{align-items:center;gap:10px;margin-bottom:8px}.nav .nsl[hidden]{display:none}
+.nav .nsl input[type=range]{flex:1;min-width:0;height:32px;accent-color:var(--vi);margin:0}
+.nav .nsl form{display:flex;align-items:center;gap:6px;flex:none;font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}
+.nav .nsl input[type=text]{width:3.6em;font:inherit;font-size:16px;text-align:center;padding:6px 4px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--ink)}
+.nav .nsl .qb{flex:none;min-height:38px;padding:6px 12px}
+.nav #nlist{flex:0 0 auto;padding-left:16px;padding-right:16px}
 .gen{margin:18px 0;padding:16px;border:1.5px dashed var(--vi);border-radius:14px}
 .gen h3{margin:0 0 4px;font-size:17px}
 .gen .st{font-size:14px;color:var(--mut);margin-top:8px;white-space:pre-wrap}
@@ -208,8 +215,12 @@ details.key summary{font-weight:600;cursor:pointer;color:var(--vi)}
   <div class="wrap"><form class="jpop" id="jpop" hidden autocomplete="off"><label for="jpN" id="jpL">몇 번으로 갈까요?</label><input id="jpN" type="text" inputmode="numeric" pattern="[0-9]*" enterkeyhint="go" maxlength="4"><button class="qb" id="jpGo" type="submit">이동</button><button class="qb ghost" id="jpX" type="button" aria-label="닫기">✕</button></form></div></div>
   <div class="wrap"><div class="dlg" id="qresetDlg"><span id="qresetTxt"></span><div class="row"><button class="qb" id="qresetYes" style="background:var(--sa)">초기화</button><button class="qb ghost" id="qresetNo">취소</button></div></div></div>
   <main class="wrap qwrap" id="qmain"></main>
-  <div class="nav"><div class="wrap">
+  <div class="nav"><div class="wrap nsl" id="nsl" hidden>
+    <input type="range" id="nS" min="1" max="1" value="1" aria-label="문제 넘기기 슬라이더">
+    <form id="nF" autocomplete="off"><input type="text" id="nN" inputmode="numeric" pattern="[0-9]*" enterkeyhint="go" maxlength="4" aria-label="이동할 번호"><span id="nT"></span><button class="qb ghost" type="submit">이동</button></form>
+  </div><div class="wrap">
     <button class="qb ghost" id="prev">이전</button>
+    <button class="qb ghost" id="nlist">목록</button>
     <button class="qb" id="next">다음</button>
   </div></div>
 </div>
@@ -230,7 +241,7 @@ QCOL.apply(QCOL.get());
 const $=s=>document.getElementById(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='121511';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='121512';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 /* 색상 고르기: 헤더 「색상」 → 강조 색 5가지·화면(기기 설정/밝게/어둡게). 이 기기에만 저장, 모든 과목·화면에 같이 */
 function colUI(){const v=QCOL.get();
@@ -415,6 +426,7 @@ function renderQ(){
   {const to=opt.mode==='p'?'v':'p',ok=!!curLec&&!examY&&(opt.mode==='p'||opt.mode==='v')&&pool(to,curLec).length>0;
    $('qswap').hidden=!ok;if(ok)$('qswap').textContent=to==='v'?'변형으로 ⇄':'기출로 ⇄'}
   $('qix').textContent=n?(examY?`${byId(queue[qi]).n}번 / ${n}`:`${Math.min(qi+1,n)} / ${n}`):'';$('qprog').style.width=n?((qi+1)/n*100)+'%':'0';
+  navSync();
   $('prev').disabled=qi<=0;$('next').textContent=qi>=n-1?(opt.mode==='p'&&pool('v',curLec).length?'변형문제로 →':'목록으로'):'다음';
   const jx=QOn('jump')&&n>1,
     jbox=`<div class="jump"><label for="jumpN">번호로 이동</label><input id="jumpN" type="number" inputmode="numeric" min="1" max="${n}" placeholder="1–${n}"><button class="qb ghost" id="jumpGo" style="min-height:42px;padding:8px 14px">이동</button></div>`,
@@ -509,6 +521,23 @@ function jumpTo(raw){const v=parseInt(String(raw).replace(/[^0-9]/g,''),10);if(!
   flushMemo();qi=k;renderQ();window.scrollTo({top:0});return true}
 function openJump(){const n=queue.length;if(n<2)return;const p=$('jpop');p.hidden=false;$('qix').setAttribute('aria-expanded','true');
   const i=$('jpN');i.value='';i.placeholder=examY?`문항 번호`:`1–${n}`;$('jpL').textContent=examY?'몇 번 문제로?':`몇 번째로? (전체 ${n})`;i.focus()}
+/* 아래 이동줄: 슬라이더(끌면 번호가 바뀌고 놓으면 이동) · 번호 칸(시험지 순서면 문항 번호) */
+const nLab=k=>{const it=examY&&byId(queue[k]);return it?it.n:k+1};
+function navSync(){const n=queue.length;$('nsl').hidden=n<2;if(n<2)return;const S=$('nS');S.max=n;S.value=qi+1;
+  if(document.activeElement!==$('nN'))$('nN').value=nLab(qi);$('nT').textContent=examY?'번':`/ ${n}`}
+$('nS').oninput=()=>{$('nN').value=nLab(+$('nS').value-1)};
+$('nS').onchange=()=>{const k=+$('nS').value-1;if(k!==qi){flushMemo();qi=k;renderQ();window.scrollTo({top:0})}};
+$('nF').onsubmit=e=>{e.preventDefault();const i=$('nN');if(jumpTo(i.value))i.blur();else i.select()};
+$('nN').onfocus=()=>setTimeout(()=>$('nN').select(),0);
+$('nN').onkeydown=e=>{e.stopPropagation();if(e.key==='Escape'){$('nN').blur();navSync()}};
+$('nN').onblur=()=>setTimeout(navSync,0);
+$('nlist').onclick=()=>back();
+/* 문제 화면에서 손가락으로 옆으로 밀면 이전·다음(화면 가장자리·입력칸·글 고르는 중은 제외) */
+{let T=null;const M=$('qmain');
+ M.addEventListener('touchstart',e=>{const t=e.touches[0];T=e.touches.length===1&&!e.target.closest('input,textarea,select,.lb')&&t.clientX>24&&t.clientX<innerWidth-24?{x:t.clientX,y:t.clientY,t:Date.now()}:null},{passive:true});
+ M.addEventListener('touchend',e=>{if(!T)return;const t=e.changedTouches[0],dx=t.clientX-T.x,dy=t.clientY-T.y,dt=Date.now()-T.t;T=null;
+   if(dt>700||Math.abs(dx)<70||Math.abs(dy)>Math.abs(dx)*0.6)return;const sel=window.getSelection&&String(getSelection());if(sel)return;
+   if(dx<0)go(1);else if(qi>0)go(-1)},{passive:true})}
 function closeJump(){$('jpop').hidden=true;$('qix').setAttribute('aria-expanded','false')}
 $('qix').onclick=()=>$('jpop').hidden?openJump():closeJump();
 $('jpX').onclick=closeJump;
