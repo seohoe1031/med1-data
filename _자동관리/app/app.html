@@ -851,7 +851,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26121516';
+  const APP_VER='26121601';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -1153,7 +1153,7 @@ const DATA = [
 {d:'2026-12-14',w:'월',wk:'12월 13주',c:'정신건강의학, 사례바탕의료인문1',s:[[2,3,'약물치료 및 물리적 치료법1·2','이상원'],[4,4,'약물치료 및 물리적 치료법3·4','이태영'],[7,7,'CP 기억력장애','이지민']]},
 {d:'2026-12-15',w:'화',wk:'12월 13주',c:'정신건강의학, 사례바탕의료인문1',s:[[1,2,'정신사회 심리학적 치료1·2','우정민'],[3,3,'성격장애','우정민'],[4,4,'정신사회 심리학적 치료3','김경민'],[6,6,'소아청소년 정신의학1','정운선'],[7,7,'소아청소년 정신의학2','정운선'],[8,8,'소아청소년 정신의학3','정운선'],[9,9,'소아청소년 정신의학4','정운선']]},
 {d:'2026-12-16',w:'수',wk:'12월 13주',c:'정신건강의학, 사례바탕의료인문1',s:[]},
-{d:'2026-12-17',w:'목',wk:'12월 13주',c:'정신건강의학, 사례바탕의료인문1',s:[[3,4,'정신의학평가 2 (정신건강의학 2차 시험)',''],[6,8,'사례바탕의료인문1 - 응급환자 의사결정 -','류현욱']]},
+{d:'2026-12-17',w:'목',wk:'12월 13주',c:'정신건강의학, 사례바탕의료인문1',s:[[1,2,'정신의학평가 2 (정신건강의학 2차 시험)','','','09:00–10:30'],[6,8,'사례바탕의료인문1 - 응급환자 의사결정 -','류현욱']]},
 {d:'2026-12-18',w:'금',wk:'12월 13주',c:'정신건강의학, 사례바탕의료인문1',a:'전국 기초의학종합평가 2차',s:[]},
 {d:'2026-12-19',w:'토',wk:'12월 13주',c:'정신건강의학, 사례바탕의료인문1',s:[]},
 {d:'2026-12-21',w:'월',wk:'12월 14주',c:'신경학, 사례바탕의료인문1',s:[[1,1,'신경학개요','조대철'],[2,2,'신경방사선수술','박성현'],[3,3,'기능신경외과학','박성현'],[4,4,'기능신경외과학','박성현'],[6,6,'신경영상진단','윤성원'],[7,7,'신경영상진단','윤성원'],[8,8,'뇌파','전지예'],[9,9,'치매 및 기타 퇴행성 질환 증례토의','강경훈']]},
@@ -1368,7 +1368,7 @@ function updateCounts(){
 /* 시간표에서 이 교수님 수업 찾기 */
 function ttSessionsOf(nm){
   const out=[];
-  DATA.forEach(d=>(d.s||[]).forEach(r=>{ const cid=sessionCid(d,r[2]); if(namesOf(r[3]||"").some(n=>profKey(n,cid)===nm)) out.push({iso:d.d, w:d.w, p1:r[0], p2:r[1], subject:r[2]}); }));
+  DATA.forEach(d=>(d.s||[]).forEach(r=>{ const cid=sessionCid(d,r[2]); if(namesOf(r[3]||"").some(n=>profKey(n,cid)===nm)) out.push({iso:d.d, w:d.w, p1:r[0], p2:r[1], tm:r[5], subject:r[2]}); }));
   return out;
 }
 
@@ -1446,7 +1446,8 @@ panels.addEventListener("click",async e=>{
 /* ================= 시간표 ================= */
 const PERIODS={1:['08:30','09:20'],2:['09:30','10:20'],3:['10:30','11:20'],4:['11:30','12:20'],5:['12:30','13:20'],6:['13:30','14:20'],7:['14:30','15:20'],8:['15:30','16:20'],9:['16:30','17:20']};
 const WEEKDAY_KO=['일','월','화','수','목','금','토'];
-function timeLabel(p1,p2){ if(!p1) return '온라인 대체'; return ((p1===p2)?(p1+'교시'):(p1+'–'+p2+'교시'))+' '+PERIODS[p1][0]+'–'+PERIODS[p2][1]; }
+/* 교시 경계에 맞지 않는 시간은 칸의 6번째 값에 'HH:MM–HH:MM' 으로 적는다(예: 12/17 정신과 2차 시험 9:00–10:30, 2026-12-15). 칸 위치는 가장 가까운 교시로 */
+function timeLabel(p1,p2,tm){ if(tm) return tm; if(!p1) return '온라인 대체'; return ((p1===p2)?(p1+'교시'):(p1+'–'+p2+'교시'))+' '+PERIODS[p1][0]+'–'+PERIODS[p2][1]; }
 function todayISO(){ const d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
 function fullDateLabel(iso){ const p=iso.split('-').map(Number); const d=new Date(p[0],p[1]-1,p[2]); return p[0]+'년 '+p[1]+'월 '+p[2]+'일 ('+WEEKDAY_KO[d.getDay()]+')'; }
 function shortDateLabel(iso){ const p=iso.split('-').map(Number); return p[0]+'년 '+p[1]+'월 '+p[2]+'일'; }
@@ -1534,7 +1535,7 @@ function buildSessionCard(row,day){
   const p1=row[0], p2=row[1], subject=row[2], prof=row[3]||'', duty=row[4]||'';
   const t=tagOf(subject), cid=sessionCid(day,subject), co=cid&&COURSES.find(c=>c.id===cid);
   let html='<div class="session-card"'+(cid?' data-cid="'+cid+'"':'')+'>';
-  html+='<div class="session-top"><span class="session-time">'+esc(timeLabel(p1,p2))+(co?'<span class="session-course">'+esc(co.tab)+'</span>':'')+'</span>'+tagPill(t,TAG_META[t])+'</div>';
+  html+='<div class="session-top"><span class="session-time">'+esc(timeLabel(p1,p2,row[5]))+(co?'<span class="session-course">'+esc(co.tab)+'</span>':'')+'</span>'+tagPill(t,TAG_META[t])+'</div>';
   html+='<div class="session-subject">'+esc(subject)+(window.S3?S3.badge(sessionCid(day,subject),subject):'')+'</div>';
   if(window.S3) html+=S3.sessDocs(sessionCid(day,subject),subject);
   if(prof) html+='<div class="session-prof">'+linkTtProf(prof, sessionCid(day,subject))+'</div>';
@@ -1584,7 +1585,7 @@ function buildResultsHTML(query){
       const subject=row[2], prof=row[3]||'', duty=row[4]||'';
       if(subject.toLowerCase().includes(q) || prof.toLowerCase().includes(q) || duty.toLowerCase().includes(q)){
         const t=tagOf(subject);
-        results.push({iso:d.d, dateLabel:shortDateLabel(d.d), dow:d.w, timeLabel:timeLabel(row[0],row[1]), subject, prof, duty, tagKey:t, tagLabel:TAG_META[t]});
+        results.push({iso:d.d, dateLabel:shortDateLabel(d.d), dow:d.w, timeLabel:timeLabel(row[0],row[1],row[5]), subject, prof, duty, tagKey:t, tagLabel:TAG_META[t]});
       }
     });
     if(d.h && d.h.toLowerCase().includes(q)){
@@ -1658,9 +1659,9 @@ function buildWeekHTML(){
       for(let p=row[0];p<=row[1];p++) cover[p]=1;
       const subject=row[2], prof=row[3]||'', t=tagOf(subject), cid=sessionCid(d,subject);
       html+='<div class="wk-cell'+tcls+'"'+(cid?' data-cid="'+cid+'"':'')+' style="grid-row:'+R(row[0])+'/'+(R(row[1])+1)+';grid-column:'+col+'">';
-      html+='<button type="button" class="wk-main" data-dayview="'+esc(d.d)+'" title="'+esc(timeLabel(row[0],row[1])+' · '+subject+(prof?' · '+prof:''))+'">';
+      html+='<button type="button" class="wk-main" data-dayview="'+esc(d.d)+'" title="'+esc(timeLabel(row[0],row[1],row[5])+' · '+subject+(prof?' · '+prof:''))+'">';
       if(t!=='lecture') html+='<span class="wk-tag" style="color:var(--tag-'+t+'-c);background:var(--tag-'+t+'-bg)">'+esc(TAG_META[t])+'</span>';
-      html+='<span class="wk-sub">'+esc(subject)+'</span>'+(prof?'<span class="wk-prof">'+esc(prof)+'</span>':'')+'</button>';
+      html+='<span class="wk-sub">'+esc(subject)+'</span>'+(row[5]?'<span class="wk-prof">'+esc(row[5])+'</span>':'')+(prof?'<span class="wk-prof">'+esc(prof)+'</span>':'')+'</button>';
       if(window.S3 && t!=='exam') try{ html+=S3.weekActs(cid,subject); }catch(e){}
       html+='</div>';
     });
@@ -2895,7 +2896,7 @@ function renderDialog(){
   const lecHtml=Object.entries(byCourse).map(([cn,ls])=>ls.map(l=>`<li><span>${esc(l.lecture)}<span class="cn">${esc(cn)}</span></span><span class="hh">${esc(l.hs)}</span></li>`).join("")).join("");
   const today=todayISO(), ses=ttSessionsOf(nm);
   const upcoming=ses.filter(s=>s.iso>=today), past=ses.filter(s=>s.iso<today);
-  const sesItem=s=>`<li class="jl"><button type="button" class="jt${s.iso<today?" past":""}" data-tt="${s.iso}"><span><span class="js">${esc(s.subject)}</span><span class="cn">${esc(monthDay(s.iso))} (${esc(s.w)}) · ${esc(timeLabel(s.p1,s.p2))}</span></span><span class="hh${s.iso===today?" now":""}">${s.iso===today?"오늘":""}</span></button></li>`;
+  const sesItem=s=>`<li class="jl"><button type="button" class="jt${s.iso<today?" past":""}" data-tt="${s.iso}"><span><span class="js">${esc(s.subject)}</span><span class="cn">${esc(monthDay(s.iso))} (${esc(s.w)}) · ${esc(timeLabel(s.p1,s.p2,s.tm))}</span></span><span class="hh${s.iso===today?" now":""}">${s.iso===today?"오늘":""}</span></button></li>`;
   const ttHtml = ses.length ? `<h3>시간표</h3>${upcoming.length?`<ul class="lec">${upcoming.map(sesItem).join("")}</ul>`:`<p class="empty" style="padding:4px 0;text-align:left">이번 학기 남은 수업이 없습니다.</p>`}${past.length?`<details class="pastd"${pastOpen?" open":""}><summary>지난 수업 ${past.length}개</summary><ul class="lec">${past.map(sesItem).join("")}</ul></details>`:""}` : "";
   const revHtml = window.S2 ? S2.dialogReviews(nm) : "";
   dlg.innerHTML=`
@@ -2932,7 +2933,7 @@ window.S2=(function(){
     jindan:[{name:'지필시험',d:'2026-10-13',t:'2~3교시'},{name:'임상수기 종합시험',d:'2026-11-13',t:'치료의 기본과 합동'}],
     chiryo:[{name:'지필시험',d:'2026-11-12',t:'7~8교시'},{name:'임상수기 종합시험',d:'2026-11-13',t:'진단의 기본과 합동'}],
     infect:[{name:'시험',d:'2026-11-30',t:'2~3교시'}],
-    psych:[{name:'1차 CBT',d:'2026-12-10'},{name:'2차 CBT',d:'2026-12-17'}],
+    psych:[{name:'1차 CBT',d:'2026-12-10'},{name:'2차 CBT',d:'2026-12-17',t:'09:00–10:30'}],
     neuro:[{name:'1차 CBT',d:'2026-12-31'},{name:'2차 CBT',d:'2027-01-13'}],
     resp:[{name:'OSCE 폐진찰 평가',d:'2027-01-27'},{name:'1차',d:'2027-01-29'},{name:'2차',d:'2027-02-05'}]
   };
