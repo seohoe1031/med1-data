@@ -365,11 +365,23 @@ GAP_SEC = 90           # 이만큼 조용하면 쉬는 시간으로 보고 수�
 TEXT_MAX = 60000       # 한 구간에서 읽을 글자 수 상한
 
 
+DOTS = re.compile(r'^(?:\s*(?:\.{2,}|…+))+|(?:(?:\.{2,}|…+)\s*)+$')
+
+
+def clean_line(t):
+    """whisper 가 붙이는 말줄임표(「...말...」)를 앞뒤에서 지운다 — 2026-12-16 사용자 요청.
+    영상 소리 같은 잡음 뒤에 한 번 붙기 시작하면 앞 문장을 따라 해서 녹음 끝까지 모든 줄에 붙는다.
+    줄 가운데의 말줄임표는 그대로 둔다. 「...」 만 있는 줄은 빈 줄이 되어 빠진다."""
+    return DOTS.sub('', t).strip()
+
+
 def srt_blocks(path):
-    """srt 파일 → [{'time': 시간줄, 'text': [글줄]}]"""
+    """srt 파일 → [{'time': 시간줄, 'text': [글줄]}] (말줄임표는 clean_line 으로 지움)"""
     blocks, cur = [], None
     for line in path.read_text(encoding='utf-8', errors='replace').split('\n'):
         t = line.strip()
+        if '-->' not in t and not t.isdigit():
+            t = clean_line(t)
         if '-->' in t:
             cur = {'time': t, 'text': []}
             blocks.append(cur)
