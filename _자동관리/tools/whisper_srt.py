@@ -8,11 +8,13 @@
 """
 import argparse
 import os
+import re
 import sys
 import time
 
 DEFAULT_PROMPT = ("의과대학 강의 녹음입니다. 한국어 설명에 영어 의학 용어가 섞여 있습니다. "
                   "pathophysiology, diagnosis, antibiotics, RT-PCR, incubation period.")
+DOTS = re.compile(r'^(?:\s*(?:\.{2,}|…+))+|(?:(?:\.{2,}|…+)\s*)+$')
 MODEL = os.environ.get('KNUTS_MODEL', 'large-v3-turbo')
 
 
@@ -48,7 +50,10 @@ def main():
     print(f'모델 준비 {time.time() - t0:.0f}초', flush=True)
 
     t1 = time.time()
-    opts = dict(language='ko', initial_prompt=prompt, beam_size=5, vad_filter=True)
+    # condition_on_previous_text=False: 앞 문장을 이어 받지 않는다. 켜 두면 한 번 생긴 「...말...」 꼴을
+    # 녹음 끝까지 따라 하고(2026-12-15 소아3·4 전사본 2,070줄) 같은 말 되풀이도 잘 생긴다(2026-12-16).
+    opts = dict(language='ko', initial_prompt=prompt, beam_size=5, vad_filter=True,
+                condition_on_previous_text=False)
     if a.batch > 0:
         segs, _ = BatchedInferencePipeline(model=model).transcribe(audio, batch_size=a.batch, **opts)
     else:
@@ -58,7 +63,7 @@ def main():
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     with open(a.out, 'w', encoding='utf-8', newline='\n') as f:
         for s in segs:
-            text = s.text.strip()
+            text = DOTS.sub('', s.text.strip()).strip()   # 앞뒤 말줄임표 지우기
             if not text:
                 continue
             n += 1
