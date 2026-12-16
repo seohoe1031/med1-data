@@ -86,6 +86,9 @@ h2.sec{font-size:15px;margin:18px 0 4px}
 .vpick .row{margin:8px 0 0}.vpick form{display:flex;gap:6px;align-items:center}
 .vpick input{width:4.2em;font:inherit;font-size:16px;padding:6px 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:38px}
 .lec[aria-expanded=true]{border-bottom-color:transparent;background:var(--vis);border-radius:12px 12px 0 0}
+.qnew{border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:10px;min-height:44px;padding:0 10px;font:inherit;font-size:13px;font-weight:600;white-space:nowrap;cursor:pointer}
+.qnew[aria-pressed=true]{border-color:var(--vi);background:var(--vi);color:#fff}
+@media(max-width:400px){.qbar .wrap{gap:6px}.qnew,.swap{padding:0 7px;font-size:12px}}
 .swap{border:1px solid var(--vi);background:var(--card);color:var(--vi);border-radius:10px;min-height:44px;padding:0 12px;font:inherit;font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer}
 .icon{border:1px solid var(--line);background:var(--card);border-radius:10px;min-width:44px;min-height:44px;font-size:18px}
 .prog{height:3px;background:var(--line)}.prog i{display:block;height:100%;background:var(--vi);transition:width .2s}
@@ -210,6 +213,7 @@ details.key summary{font-weight:600;cursor:pointer;color:var(--vi)}
     <button class="icon" id="back" aria-label="목록으로">←</button>
     <div class="ttl" id="qttl"></div><button class="ix" id="qix" aria-haspopup="dialog" aria-controls="jpop" title="눌러서 번호로 이동 (G)"></button>
     <button class="swap" id="qswap" hidden></button>
+    <button class="qnew" id="qnew" aria-pressed="false" hidden title="안 푼 문제만 보기 (U)">안 푼 것만</button>
     <button class="icon" id="qreset" aria-label="이 목록 기록 초기화" title="기록 초기화">↺</button>
   </div><div class="prog"><i id="qprog"></i></div>
   <div class="wrap"><form class="jpop" id="jpop" hidden autocomplete="off"><label for="jpN" id="jpL">몇 번으로 갈까요?</label><input id="jpN" type="text" inputmode="numeric" pattern="[0-9]*" enterkeyhint="go" maxlength="4"><button class="qb" id="jpGo" type="submit">이동</button><button class="qb ghost" id="jpX" type="button" aria-label="닫기">✕</button></form></div></div>
@@ -265,7 +269,7 @@ function fmtStem(q){
   return q;
 }
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='121612';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='121619';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 /* 색상 고르기: 헤더 「색상」 → 강조 색 5가지·화면(기기 설정/밝게/어둡게). 이 기기에만 저장, 모든 과목·화면에 같이 */
 function colUI(){const v=QCOL.get();
@@ -382,7 +386,7 @@ function vPickBox(k,full){const n=full.length,left=full.filter(it=>!done(it.id))
   <form data-vf="${esc(k)}" autocomplete="off"><input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="직접" aria-label="직접 문제 수 입력" value="${cur&&cur<n&&!ch.includes(cur)?cur:''}"><button class="chip" type="submit">시작</button></form></div></div>`}
 function vGo(k,v){v=Math.max(0,Math.floor(+v||0));opt.vnL=opt.vnL||{};opt.vnL[k]=v;opt.vn=v;vPick=null;saveLocal();
   if(String(k).startsWith('T'))startTerm(+String(k).slice(1));else start(k)}
-let qAll=null,qAgain=null;   /* 「안 푼 문제만」으로 거르기 전 목록(기록 초기화가 이걸 지운다)과 그 목록을 다시 여는 함수 */
+let qAll=null,qAgain=null,examN=0;   /* 「안 푼 문제만」으로 거르기 전 목록(기록 초기화가 이걸 지운다)과 그 목록을 다시 여는 함수 */
 let vMore=null;   /* {all:[id…], again} — 고른 수만큼 뽑아 푸는 중일 때 */
 /* 계정마다 다른 문제: 계정(공유 링크 계정 이름·GitHub 로그인, 없으면 이 기기) 값으로 문제 순서를 정해 N개씩 묶는다.
    지금 묶음 = 아직 안 푼 문제가 남은 첫 묶음. 다 풀면 다음 묶음이 나온다(같은 계정은 어느 기기에서나 같은 묶음) */
@@ -441,7 +445,9 @@ function YEARS(){return[...new Set(bank.items.filter(i=>i.k==='p').map(i=>i.y))]
 function EXAMS(){return bank.exams||YEARS().map(y=>({x:y,t:y}))}
 function exLabel(it){const e=it.x&&bank.exams&&bank.exams.find(e=>e.x===it.x);return e?e.t:it.y}
 function startExam(y,resume){
-  vMore=null;qAll=qAgain=null;curLec=null;examY=y;const list=bank.items.filter(i=>i.k==='p'&&(i.x||i.y)===y).sort((a,b)=>a.n-b.n);
+  vMore=null;curLec=null;examY=y;let list=bank.items.filter(i=>i.k==='p'&&(i.x||i.y)===y).sort((a,b)=>a.n-b.n);
+  qAll=list.map(i=>i.id);qAgain=()=>startExam(y,true);examN=list.length;   /* 「안 푼 문제만」이면 푼 문항은 빼고 번호 순서 그대로(2026-12-16) */
+  if(opt.onlyNew)list=list.filter(it=>!done(it.id));
   queue=list.map(i=>i.id);qi=0;
   if(resume){const k=list.findIndex(i=>!done(i.id));if(k>0)qi=k}
   $('qttl').textContent=`${(EXAMS().find(e=>e.x===y)||{t:y}).t} 기출 · 시험지 순서`;
@@ -452,7 +458,8 @@ function renderQ(){
   picked=new Set();const m=$('qmain');const n=queue.length;
   {const to=opt.mode==='p'?'v':'p',ok=!!curLec&&!examY&&(opt.mode==='p'||opt.mode==='v')&&pool(to,curLec).length>0;
    $('qswap').hidden=!ok;if(ok)$('qswap').textContent=to==='v'?'변형으로 ⇄':'기출로 ⇄'}
-  $('qix').textContent=n?(examY?`${byId(queue[qi]).n}번 / ${n}`:`${Math.min(qi+1,n)} / ${n}`):'';$('qprog').style.width=n?((qi+1)/n*100)+'%':'0';
+  {const on=!!qAgain&&(!!examY||(opt.mode!=='w'&&opt.mode!=='s'));$('qnew').hidden=!on;$('qnew').setAttribute('aria-pressed',!!opt.onlyNew)}
+  $('qix').textContent=n?(examY?`${byId(queue[qi]).n}번 / ${examN||n}`:`${Math.min(qi+1,n)} / ${n}`):'';$('qprog').style.width=n?((qi+1)/n*100)+'%':'0';
   navSync();
   $('prev').disabled=qi<=0;$('next').textContent=qi>=n-1?(opt.mode==='p'&&pool('v',curLec).length?'변형문제로 →':'목록으로'):'다음';
   const jx=QOn('jump')&&n>1,
@@ -709,7 +716,11 @@ $('lecs').onclick=e=>{const mm=e.target.closest('[data-mm]');if(mm){startMemos(+
 function vToggle(k){vPick=vPick===k?null:k;renderHome();if(vPick){const p=document.querySelector('#lecs .vpick');if(p&&p.scrollIntoView){const r=p.getBoundingClientRect();if(r.bottom>innerHeight)p.scrollIntoView({block:'nearest',behavior:'smooth'})}}}
 $('lecs').addEventListener('submit',e=>{const f=e.target.closest('[data-vf]');if(!f)return;e.preventDefault();const inp=f.querySelector('input'),v=parseInt(inp.value,10);
   if(!(v>0)){inp.focus();toast('풀 문제 수를 숫자로 적어 주세요');return}vGo(f.dataset.vf,v)});
-$('back').onclick=back;$('qswap').onclick=swapMode;
+$('back').onclick=back;$('qswap').onclick=swapMode;$('qnew').onclick=toggleNew;
+/* 문제 화면에서 「안 푼 것만」 켜고 끄기(2026-12-16): 같은 목록을 다시 열고, 보던 문제(또는 그 뒤 첫 안 푼 문제)에 머문다 */
+function toggleNew(){if(!qAgain)return;const cur=queue[qi],ord=qAll||queue.slice();opt.onlyNew=!opt.onlyNew;saveLocal();qAgain();
+  let k=queue.indexOf(cur);if(k<0&&!opt.shuf){const p=ord.indexOf(cur);k=queue.findIndex(id=>ord.indexOf(id)>=p)}
+  if(k>0){qi=k;renderQ()}toast(opt.onlyNew?'안 푼 문제만 보여 줘요':'푼 문제도 함께 보여 줘요')}
 $('qreset').onclick=()=>{const n=(qAll||queue).filter(done).length;   /* 「안 푼 문제만」이 켜져 있으면 queue 에는 푼 문제가 없으므로 거르기 전 목록으로 센다 */$('qresetTxt').textContent=n?`지금 보고 있는 목록(${$('qttl').textContent})의 풀이 기록 ${n}개를 지우고 처음부터 다시 풀까요?`:'이 목록에는 지울 풀이 기록이 없습니다.';$('qresetYes').hidden=!n;$('qresetDlg').classList.add('on')};
 $('qresetNo').onclick=()=>$('qresetDlg').classList.remove('on');
 $('qresetYes').onclick=()=>{const now=Date.now();for(const id of qAll||queue)if(prog[id])prog[id]={t:now};persist();$('qresetDlg').classList.remove('on');if(qAgain)qAgain();else{qi=0;renderQ()}window.scrollTo({top:0});toast('이 목록의 기록을 지웠습니다')};$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
@@ -729,6 +740,7 @@ document.addEventListener('keydown',e=>{if($('quiz').hidden||e.target.tagName===
   else if(e.key==='Escape'){if(!$('jpop').hidden)closeJump();else back()}
   else if(c==='KeyG'){e.preventDefault();openJump()}
   else if(c==='KeyX'){if(it&&it.o)setElim(!opt.elim)}
+  else if(c==='KeyU'){if(!$('qnew').hidden)toggleNew()}
   else if(c==='KeyR')click('retry');
   else if(c==='KeyS')click('star');
   else if(c==='KeyM'){if(click('memoBtn')&&$('memo')&&!$('memoBox').hidden)e.preventDefault()}
