@@ -240,8 +240,32 @@ QCOL.apply(QCOL.get());
 {
 const $=s=>document.getElementById(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* 문제 본문 속 보기·조건 목록(가. 나. / (가) (나) / ㄱ. ㄴ. / (1) (2) / 1) 2) / 1. 2. / A. B.) 앞에서 줄을 바꾼다.
+   첫 항목부터 차례대로 두 개 이상 이어질 때만, 첫 항목은 글 맨 앞·줄 처음·문장 끝(? . : 〉 등) 뒤에 있을 때만 쪼갠다. */
+function fmtStem(q){
+  q=String(q||'');
+  const KO='가나다라마바사아자차카타파하',JA='ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ',AB='ABCDEFGH';
+  const fams=[
+    [KO,c=>c+'\\.(?![.\\d])',0],[JA,c=>c+'\\.',0],
+    [KO,c=>'\\('+c+'\\)(?![와과는은이가를을의도에])',1],[JA,c=>'\\('+c+'\\)',1],
+    ['123456789',c=>'\\('+c+'\\)(?![와과는은이가를을의도에])',1],['123456789',c=>c+'\\)',0],
+    ['123456789',c=>c+'[.,](?!\\d)\\s',0],[AB,c=>c+'\\.\\s',0]];
+  for(const [set,mk,paren] of fams){
+    let pos=[],from=0;
+    for(let i=0;i<set.length;i++){
+      const re=new RegExp('(^|[\\s'+(paren||i?'.,;:?!)\\]〉」"\'”’':'')+(paren&&i?'\\S':'')+'])'+mk(set[i]),'g');
+      re.lastIndex=from;let m,hit=-1;
+      while((m=re.exec(q))){const at=m.index+m[1].length;
+        if(i===0){const before=q.slice(0,at).replace(/[ \t]+$/,'');if(before&&!/[\n?.:!〉>」)\]"'”’]$/.test(before))continue}
+        hit=at;break}
+      if(hit<0)break;pos.push(hit);from=hit+1}
+    if(pos.length<2)continue;
+    for(const p of pos.reverse()){const head=q.slice(0,p).replace(/[ \t]+$/,'');if(!head||head.endsWith('\n'))continue;q=head+'\n'+q.slice(p)}
+  }
+  return q;
+}
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='121608';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='121612';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 /* 색상 고르기: 헤더 「색상」 → 강조 색 5가지·화면(기기 설정/밝게/어둡게). 이 기기에만 저장, 모든 과목·화면에 같이 */
 function colUI(){const v=QCOL.get();
@@ -449,7 +473,7 @@ function renderQ(){
   else{const cs=cutSet(it.id);
     body=`<div class="elrow"><label><input type="checkbox" id="elimChk"${opt.elim?' checked':''}> 오답 소거</label><span>${opt.elim?'보기 오른쪽 ✕ 를 누르면 지워져요':'켜면 아닌 보기를 ✕ 로 지울 수 있어요'}</span></div>${multi?`<p class="note" style="margin:10px 0 0">정답 ${it.a.length}개를 고른 뒤 채점하세요.</p>`:''}<div class="opts${opt.elim?' elim':''}">${it.o.map((o,i)=>`<button class="opt${opt.elim&&cs.has(i+1)?' cut':''}" data-i="${i+1}" aria-pressed="false"><span class="n">${NUM[i]||i+1}</span><span class="t">${esc(o)}</span>${opt.elim?`<span class="x" data-x="${i+1}" role="button" aria-label="${i+1}번 보기 지우기" title="지우기 (Shift+${i+1})">✕</span>`:''}</button>`).join('')}</div>${multi?'<div class="row"><button class="qb" id="grade">채점</button></div>':''}`}
   body+=`<p class="kbd"><kbd>1</kbd>~<kbd>${it.o?Math.min(it.o.length,9):5}</kbd> 답 고르기 · <kbd>Shift</kbd>+숫자 오답 소거 · <kbd>X</kbd> 소거 켜기/끄기 · <kbd>Enter</kbd>/<kbd>→</kbd> 다음 · <kbd>←</kbd> 이전 · <kbd>G</kbd> 번호로 이동 · <kbd>R</kbd> 다시 풀기 · <kbd>S</kbd> 스크랩 · <kbd>M</kbd> 메모 · <kbd>Esc</kbd> 목록</p>`;
-  m.innerHTML=keyBox+skip+`<article class="qcard"><div class="tag">${tag}</div><div class="stem">${esc(it.q)}</div>${imgs?`<div class="imgs${(it.img||[]).length>1?' two':''}">${imgs}</div>`:''}${body}<div id="fb"></div>${markBox(it)}</article>`+genBox;
+  m.innerHTML=keyBox+skip+`<article class="qcard"><div class="tag">${tag}</div><div class="stem">${esc(fmtStem(it.q))}</div>${imgs?`<div class="imgs${(it.img||[]).length>1?' two':''}">${imgs}</div>`:''}${body}<div id="fb"></div>${markBox(it)}</article>`+genBox;
   m.querySelectorAll('.opt').forEach(b=>b.onclick=e=>{const x=e.target.closest('[data-x]');if(x){toggleCut(it,+x.dataset.x);return}choose(it,+b.dataset.i)});
   if($('elimChk'))$('elimChk').onchange=e=>setElim(e.target.checked);
   if($('grade'))$('grade').onclick=()=>grade(it);
