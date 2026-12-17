@@ -856,7 +856,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26121720';
+  const APP_VER='26121800';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -4046,7 +4046,8 @@ window.S3=(function(){
     ].filter(Boolean);
     const extra=[
       ...(l.mine||[]).map(p=>a(blob(p),'<span class="g-tag">내 자료</span>'+h(mineLabel(p))+KVER.tag(p,'정리본'),'g-link g-mine',p)),
-      (l.nf&&l.nf.length)&&a(blob(l.nf[0]),'<span class="g-tag">필기본</span>'+h((l.nf[0].match(/필기본_(\d{4})/)||['',''])[1])+KVER.tag(l.nf[0],'필기본'),'g-link g-mine',/\.pdf$/i.test(l.nf[0])?l.nf[0]:''),
+      /* 필기본은 올해 것을 전부(필야로 같은 수업에 여러 사람 것이 들어오면 필기본_2026, _2 …) — 2026 ②처럼 번호를 붙여 보여 줌. 지난 연도는 가장 최근 것 하나 */
+      ...(l.nf||[]).filter((p,i,A)=>i===0||(p.match(/필기본_(\d{4})/)||[])[1]===(A[0].match(/필기본_(\d{4})/)||[])[1]).map(p=>{ const m=p.match(/필기본_(\d{4})(?:_(\d+))?/)||['','','']; return a(blob(p),'<span class="g-tag">필기본</span>'+h(m[1])+(m[2]?' '+('②③④⑤⑥⑦⑧⑨'[+m[2]-2]||m[2]):'')+KVER.tag(p,'필기본'),'g-link g-mine',/\.pdf$/i.test(p)?p:''); }),
       (l.tx&&l.tx.length)&&a(tree(l.dir+'/전사본'),'<span class="g-tag">전사본</span>'+l.tx.length+'개'+KVER.tag(l.tx,'가장 최근 전사본'),'g-link g-mine'),
     ].filter(Boolean);
     const again=l.s?' again':'';
