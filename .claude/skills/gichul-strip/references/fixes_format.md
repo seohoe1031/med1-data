@@ -13,6 +13,7 @@ Block tags come from `report.txt`: `s0`, `s1`… are the question's blocks in or
 | `spaces` | `{"3/s0": [0, 4], "15/c2": [0], "64/s1": [4]}` | break indices where a space belonged — from `joins.txt`, plus box tags for prose boxes (count breaks from `report.txt`) |
 | `fixes` | `[[q, where, old, new, note], …]` | literal replace. `where` = `"stem"`, `"c3"`, `"l1"`, `"box"` (any grey box of that question, including `split_box` regions). `new=""` deletes (answer hints). `note` is what you report |
 | `regroup` | `{"73": {"1": [lines…], "2": [lines…]}}` | hand-set a choice's lines when a page break scrambled them |
+| `regroup_figs` | `{"39": {"2": ["p26_2.png"], "3": ["p27_0.png"]}}` | hand-set a choice's figures when a page break put a choice's figure under the next choice (choice text empty, next choice has two figures) |
 | `prose_boxes` | `[28, 35]` | boxes that are flowing prose (join lines) rather than tabular lab data (keep line breaks) |
 | `para_starts` | `{"35": ["SI=SI0", "Within minutes"]}` | inside a prose box, start a new paragraph at lines beginning with these |
 | `split_box` | `{"3/s0": [8, 10]}` | lift stem lines [a, b) into a grey box (e.g. `CVP ↑, CO ↓ …`) |

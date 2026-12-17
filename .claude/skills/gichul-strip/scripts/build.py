@@ -207,6 +207,9 @@ def is_image_choice(q):
 def build_q(q, disp=None, byline_text=None):
     """disp: number to print (default: original number). byline_text: replaces the 출제자 line."""
     n = q['n']
+    rf = FX.get('regroup_figs', {}).get(str(n))
+    if rf:   # hand-set figure lists per choice (a page break put a choice's figure under the next choice)
+        q = dict(q, choices=[dict(c, figs=rf.get(str(i + 1), c['figs'])) for i, c in enumerate(q['choices'])])
     dn = n if disp is None else disp
     imgq = is_image_choice(q)
     boxfirst = (bool(q['blocks']) and q['blocks'][0]['t'] == 'box'
