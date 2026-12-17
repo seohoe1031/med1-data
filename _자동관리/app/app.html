@@ -856,7 +856,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26121714';
+  const APP_VER='26121719';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -5252,77 +5252,136 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
 })();
 </script>
 <style>
-/* ---- 전사본(KNUTS) ---- */
-#panel-knuts{padding:14px 0 40px}
-.kn-sub{margin:0 0 18px}
-.kn-sub>h2{font-size:18px;margin:0 0 8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.kn-row{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line,#e2e6ea);border-radius:12px;background:var(--card,#fff);margin-bottom:6px;width:100%;text-align:left;cursor:pointer}
-.kn-row:has(.kn-open){padding:0}
-.kn-open{display:flex;align-items:center;gap:10px;flex:1;min-width:0;padding:12px 4px 12px 14px;border:0;background:transparent;text-align:left;cursor:pointer;font:inherit;color:inherit}
-.kn-go{flex:none;margin-right:10px;padding:6px 12px;border-radius:999px;border:1px solid #0b5d63;color:#0b5d63;background:transparent;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}
-.kn-go:hover{background:#0b5d63;color:#fff}
-.kn-row:hover{border-color:#0b5d63}
-.kn-row .kn-id{font-variant-numeric:tabular-nums;font-weight:700;color:#0b5d63;min-width:2.2em}
-.kn-row .kn-nm{flex:1;font-weight:600}
-.kn-row .kn-ct{font-size:12px;color:#5b666b;white-space:nowrap}
-.kn-row.kn-none{opacity:.55;cursor:default;background:transparent;border-style:dashed}
-.kn-row.kn-none:hover{border-color:var(--line,#e2e6ea)}
-.kn-row.kn-none .kn-id,.kn-row.kn-none .kn-nm{font-weight:500;color:inherit}
-.kn-empty{padding:18px;border:1px dashed var(--line,#e2e6ea);border-radius:12px;color:#5b666b}
-.kn-lead{margin:0 0 10px;font-size:14px;font-weight:700;color:#5b666b}
-.kn-subs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
-.kn-card{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 10px;padding:16px;border:1px solid var(--line,#e2e6ea);border-radius:14px;background:var(--card,#fff);text-align:left;cursor:pointer;font:inherit;color:inherit}
-.kn-card:hover{border-color:#0b5d63}
-.kn-card-nm{font-size:17px;font-weight:700}
-.kn-card-ct{grid-column:1;font-size:13px;color:#5b666b}
-.kn-card-ct b{color:#0b5d63}
-.kn-card-go{grid-column:2;grid-row:1/3;font-size:22px;color:#0b5d63}
-.kn-bar.kn-nav{flex-wrap:nowrap}
+/* ---- 전사본(KNUTS) — 앱 색(--sheet·--ink·--rule·--teal)을 따라 밝은/어두운 화면 모두 맞춤 ---- */
+#panel-knuts{padding:16px 0 40px;--kn:var(--sc,var(--teal));font-variant-numeric:tabular-nums}
+#panel-knuts button,#panel-knuts input{font-family:inherit;line-height:1.3}
+.kn-card,.kn-open,.kn-chip,.kn-srch{color:var(--ink)}
+#panel-knuts [data-cid]{--kn:var(--sc,var(--teal))}
+.kn-empty{padding:16px 18px;border:1px dashed var(--rule);border-radius:14px;color:var(--muted);background:var(--sheet);line-height:1.7;font-size:14px;word-break:keep-all}
+.kn-empty b{color:var(--ink)}
+.kn-lead{margin:2px 0 12px;font-size:15px;font-weight:700;color:var(--ink)}
+.kn-lead small{font-size:13px;font-weight:500;color:var(--muted);margin-left:6px}
+/* 과목 카드 */
+.kn-subs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.kn-card{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 12px;padding:18px 18px 16px 22px;border:1px solid var(--rule);border-radius:16px;background:var(--sheet);text-align:left;cursor:pointer;overflow:hidden;transition:border-color .15s,box-shadow .15s}
+.kn-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--kn)}
+.kn-card:hover{border-color:var(--kn);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.kn-card-nm{font-size:17px;font-weight:700;letter-spacing:-.01em}
+.kn-card-ct{grid-column:1;font-size:13px;color:var(--muted)}
+.kn-card-ct b{color:var(--kn);font-weight:700}
+.kn-card-bar{grid-column:1/3;height:5px;border-radius:99px;background:var(--soft);overflow:hidden;margin-top:6px}
+.kn-card-bar i{display:block;height:100%;border-radius:inherit;background:var(--kn)}
+.kn-card-go{grid-column:2;grid-row:1/3;font-size:24px;line-height:1;color:var(--faint)}
+.kn-card:hover .kn-card-go{color:var(--kn)}
+/* 위쪽 줄: ‹ 과목 + 과목 칩 */
+.kn-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.kn-bar.kn-nav{flex-wrap:nowrap;margin-bottom:16px}
 .kn-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
 .kn-chips::-webkit-scrollbar{display:none}
-.kn-chip{flex:none;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line,#e2e6ea);background:var(--card,#fff);cursor:pointer;font:inherit;font-size:14px;font-weight:600;color:inherit;white-space:nowrap}
-.kn-chip.on{background:#0b5d63;border-color:#0b5d63;color:#fff}
-.kn-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
-.kn-btn{min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line,#e2e6ea);background:var(--card,#fff);cursor:pointer;font-size:14px}
-.kn-btn.on{background:#ffe58a;border-color:#e9b800;font-weight:700}
-.kn-btn.pri{background:#0b5d63;color:#fff;border-color:#0b5d63;font-weight:700;text-decoration:none;display:inline-flex;align-items:center}
-.kn-srch{min-height:40px;padding:8px 12px;border-radius:10px;border:1px solid var(--line,#e2e6ea);font-size:16px;flex:1;min-width:150px}
-.kn-list{max-height:min(72vh,900px);overflow-y:auto;overscroll-behavior:contain;border:1px solid var(--line,#e2e6ea);border-radius:12px;padding:8px;background:var(--card,#fff)}
-.kn-p{padding:10px 12px;border-radius:10px;box-shadow:inset 3px 0 0 transparent}
-.kn-p.hl{box-shadow:inset 3px 0 0 #e9b800;background:#fffaea}
-.kn-p+.kn-p{margin-top:2px}
-.kn-t{font-variant-numeric:tabular-nums;font-size:13px;font-weight:700;color:#5b666b;margin-right:6px}
-.kn-p p{margin:2px 0 0;font-size:16px;line-height:1.75}
-.kn-em{background:#ffe58a;border-radius:3px;padding:0 2px;font-weight:700}
-.kn-p mark{background:transparent;outline:2px solid #0b5d63;border-radius:3px}
-.kn-au{position:sticky;top:0;z-index:2;background:var(--card,#fff);border:1px solid var(--line,#e2e6ea);border-radius:12px;padding:8px 10px}
+.kn-chip{flex:none;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--sheet);cursor:pointer;font-size:14px;font-weight:600;white-space:nowrap}
+.kn-chip:hover{border-color:var(--faint)}
+.kn-chip.on{background:var(--kn);border-color:var(--kn);color:var(--sheet)}
+/* 버튼 */
+.kn-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--rule);background:var(--sheet);cursor:pointer;font-size:14px;font-weight:600;text-decoration:none;color:var(--ink);white-space:nowrap}
+#panel-knuts a.kn-btn{color:var(--ink)}
+.kn-btn:hover{border-color:var(--faint)}
+.kn-btn.sm{min-height:34px;padding:0 12px;font-size:13px;border-radius:999px}
+.kn-btn.on{background:var(--amber-bg);border-color:var(--today);color:var(--amber)}
+#panel-knuts .kn-btn.pri{background:var(--kn);color:var(--sheet);border-color:var(--kn)}
+#panel-knuts .kn-btn.pri:hover{filter:brightness(1.08)}
+.kn-btn.back{padding:0 12px 0 8px}
+/* 과목 화면 머리 */
+.kn-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 16px;margin:0 0 4px}
+.kn-head h2{margin:0;font-size:22px;font-weight:700;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.kn-head h2::before{content:"";width:5px;height:22px;border-radius:3px;background:var(--kn)}
+.kn-head .kn-sum{display:block;font-size:13px;font-weight:500;color:var(--muted);margin-top:4px}
+.kn-head .kn-acts{display:flex;gap:6px;flex-wrap:wrap}
+.kn-sub .kterm{margin:12px 0 4px}
+.kn-rows{display:flex;flex-direction:column;gap:6px;margin-top:14px}
+/* 수업 줄 */
+.kn-row{display:flex;align-items:center;gap:8px;border:1px solid var(--rule);border-radius:14px;background:var(--sheet);transition:border-color .15s}
+.kn-row:hover{border-color:var(--kn)}
+.kn-open{display:flex;align-items:center;gap:12px;flex:1;min-width:0;padding:12px 4px 12px 14px;border:0;background:transparent;text-align:left;cursor:pointer;border-radius:14px}
+.kn-id{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:30px;padding:0 6px;border-radius:8px;background:var(--soft);color:var(--kn);font-weight:700;font-size:14px}
+.kn-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.kn-nm{font-weight:600;font-size:15.5px;line-height:1.4;word-break:keep-all}
+.kn-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:12.5px;color:var(--muted)}
+.kn-meta .kver{margin:0}
+.kn-au-tag{display:inline-flex;align-items:center;gap:3px;padding:1px 7px;border-radius:999px;background:var(--teal-bg);color:var(--teal);font-weight:600;font-size:12px}
+.kn-arr{flex:none;font-size:20px;color:var(--faint);padding:0 4px}
+.kn-go{flex:none;margin-right:12px;min-height:32px;padding:0 12px;display:inline-flex;align-items:center;border-radius:999px;border:1px solid var(--rule);color:var(--muted);background:transparent;font-size:12.5px;font-weight:700;text-decoration:none;white-space:nowrap}
+.kn-go:hover{border-color:var(--kn);color:var(--kn)}
+.kn-row.kn-none{border-style:dashed;background:transparent;padding:7px 14px;gap:12px;color:var(--faint)}
+.kn-row.kn-none:hover{border-color:var(--rule)}
+.kn-row.kn-none .kn-id{background:transparent;color:var(--faint);height:24px;font-weight:600}
+.kn-row.kn-none .kn-nm{flex:1;font-weight:500;font-size:14px}
+.kn-row.kn-none .kn-ct{font-size:12px}
+/* 수업 화면 머리 */
+.kn-top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.kn-ttl{flex:1;min-width:0}
+.kn-ttl small{display:block;font-size:12.5px;font-weight:600;color:var(--kn)}
+.kn-ttl b{display:block;font-size:18px;font-weight:700;line-height:1.35;letter-spacing:-.01em;word-break:keep-all}
+.kn-ttl .kver{vertical-align:2px;margin-left:6px}
+.kn-top .kn-acts{display:flex;gap:6px;flex:none}
+.kn-files{gap:6px}
+.kn-files .kn-btn{min-height:34px;border-radius:999px;font-size:13px}
+.kn-files .kn-btn.on{background:var(--ink);border-color:var(--ink);color:var(--sheet)}
+/* 녹음 막대 */
+.kn-au{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px;background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:10px 12px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
 .kn-au audio{display:none}
-.kn-au .kn-hint{font-size:13px;color:#5b666b;flex:1;min-width:180px}
-.kn-au .kn-hint.on{flex:0 1 auto;min-width:0;font-weight:700;color:#0b5d63}
-.kn-au .kn-ctl{min-width:44px;padding:0 10px}
-.kn-au .kn-pl{background:#0b5d63;color:#fff;border-color:#0b5d63;font-size:16px;min-width:52px}
-.kn-au .kn-time{font-variant-numeric:tabular-nums;font-size:14px;font-weight:700;color:#3d4a4f;min-width:0;padding:0 4px;white-space:nowrap}
+.kn-au .kn-hint{font-size:13px;color:var(--muted);flex:1;min-width:180px;line-height:1.5;word-break:keep-all}
+.kn-au .kn-hint.on{flex:0 1 auto;min-width:0;font-weight:700;color:var(--kn)}
+.kn-au .kn-ctl{min-width:42px;padding:0 10px}
+.kn-au .kn-pl{width:46px;height:46px;min-width:46px;padding:0;border-radius:50%;background:var(--kn);color:var(--sheet);border-color:var(--kn);font-size:17px}
+.kn-au .kn-time{font-size:14px;font-weight:700;color:var(--ink);padding:0 4px;white-space:nowrap;margin-right:auto}
+.kn-au #kn-follow.on{background:var(--teal-bg);border-color:var(--teal);color:var(--teal)}
 .kn-slot{display:contents}
-.kn-au .kn-seek{flex:1 1 100%;min-width:0;height:28px;padding:0;accent-color:#0b5d63;order:9}
+.kn-au .kn-seek{flex:1 1 100%;min-width:0;height:24px;margin:0;padding:0;accent-color:var(--kn);order:9}
 .kn-au.flash{animation:knflash .9s 2}
-@keyframes knflash{50%{border-color:#e9b800;box-shadow:0 0 0 3px #ffe58a}}
+@keyframes knflash{50%{border-color:var(--today);box-shadow:0 0 0 3px var(--today-bg)}}
+/* 검색 */
+.kn-find{display:flex;gap:8px;margin-bottom:10px}
+.kn-sbox{position:relative;flex:1;min-width:0}
+.kn-sbox::before{content:"";position:absolute;left:13px;top:50%;width:13px;height:13px;margin-top:-8px;border:2px solid var(--faint);border-radius:50%;pointer-events:none}
+.kn-sbox::after{content:"";position:absolute;left:25px;top:50%;width:2px;height:6px;margin-top:4px;background:var(--faint);transform:rotate(-45deg);pointer-events:none}
+.kn-srch{width:100%;box-sizing:border-box;min-height:42px;padding:8px 12px 8px 38px;border-radius:12px;border:1px solid var(--rule);background:var(--sheet);font-size:16px}
+.kn-srch:focus{outline:none;border-color:var(--kn);box-shadow:0 0 0 3px color-mix(in srgb,var(--kn) 18%,transparent)}
+.kn-find .kn-btn{min-height:42px;border-radius:12px}
+.kn-find .kn-btn small{font-size:12px;font-weight:600;opacity:.75}
+/* 본문 */
+.kn-list{max-height:min(72vh,900px);overflow-y:auto;overscroll-behavior:contain;border:1px solid var(--rule);border-radius:14px;padding:6px;background:var(--sheet)}
+.kn-msg{padding:28px 20px;text-align:center;color:var(--muted);margin:0}
+.kn-msg.err{color:var(--crimson)}
+.kn-p{padding:12px 14px;border-radius:10px;box-shadow:inset 3px 0 0 transparent}
+.kn-p.hl{box-shadow:inset 3px 0 0 var(--today);background:var(--amber-bg)}
+.kn-p+.kn-p{margin-top:4px}
+.kn-ph{display:flex;align-items:center;gap:8px;margin-bottom:2px}
+.kn-t{font-size:12.5px;font-weight:700;color:var(--muted);padding:1px 8px;border-radius:999px;background:var(--soft)}
+.kn-hl-tag{font-size:11.5px;font-weight:700;color:var(--amber)}
+.kn-p p{margin:4px 0 0;font-size:16px;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere}
+.kn-em{background:var(--today-bg);color:var(--today-ink);border-radius:3px;padding:0 2px;font-weight:700}
+.kn-p mark{background:transparent;color:inherit;outline:2px solid var(--kn);border-radius:3px}
 .kn-c{cursor:pointer;border-radius:3px}
-.kn-on .kn-c:hover{background:rgba(11,93,99,.10)}
-.kn-c.kn-now{background:#cdeeea;box-shadow:0 0 0 2px #cdeeea}
-.kn-on .kn-t{cursor:pointer;color:#0b5d63}
-@media (prefers-color-scheme:dark){
-  .kn-row,.kn-list,.kn-btn,.kn-srch,.kn-card,.kn-chip{background:#151d20;border-color:#27353a}
-  .kn-card-ct b,.kn-card-go{color:#6fd3c8}
-  .kn-chip.on{background:#0b5d63;border-color:#0b5d63;color:#fff}
-  .kn-open{background:transparent}
-  .kn-go{color:#6fd3c8;border-color:#2f6f72}
-  .kn-go:hover{background:#0b5d63;color:#fff}
-  .kn-p.hl{background:rgba(255,214,0,.10)}
-  .kn-em{background:rgba(255,214,0,.30);color:inherit}
-  .kn-au{background:#151d20;border-color:#27353a}
-  .kn-c.kn-now{background:#1f4a4a;box-shadow:0 0 0 2px #1f4a4a}
-  .kn-au .kn-time{color:#c9d4d6}
-  .kn-au .kn-hint.on{color:#6fd3c8}
+.kn-on .kn-c:hover{background:color-mix(in srgb,var(--kn) 12%,transparent)}
+.kn-c.kn-now{background:var(--teal-bg);box-shadow:0 0 0 2px var(--teal-bg)}
+.kn-on .kn-t{cursor:pointer;color:var(--kn)}
+.kn-on .kn-t:hover{background:var(--teal-bg)}
+@media (max-width:640px){
+  #panel-knuts{padding-top:12px}
+  .kn-subs{grid-template-columns:1fr;gap:10px}
+  .kn-head h2{font-size:20px}
+  .kn-head .kn-acts{width:100%}
+  .kn-head .kn-acts .kn-btn{flex:1}
+  .kn-go{margin-right:8px;padding:0 10px}
+  .kn-arr{display:none}
+  .kn-top{flex-wrap:wrap}
+  .kn-top .kn-acts{width:100%}
+  .kn-top .kn-acts .kn-btn{flex:1}
+  .kn-ttl b{font-size:17px}
+  .kn-au .kn-hint{min-width:0;flex-basis:100%}
+  .kn-au .kn-hint.on{flex-basis:auto}
+  .kn-list{max-height:calc(100dvh - 150px);padding:4px}
+  .kn-p{padding:11px 10px}
 }
 </style>
 <script>
@@ -5373,7 +5432,7 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
 
   let view=null;   /* {s, l, i} */
   document.addEventListener('knu1:term',()=>{ if(!view&&state.sub&&!panel.hidden) list(); });
-  const state={q:'',only:false,hideNone:false,cache:{},aucache:{},follow:true};
+  const state={q:'',only:false,hideNone:LS.get('kn-hide')==='1',cache:{},aucache:{},follow:true};
 
   /* ---- 녹음: GitHub 릴리스 녹음(조각들) 또는 기기에서 연 파일 ---- */
   const audio=document.createElement('audio');
@@ -5496,6 +5555,9 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
 
   /* 목록: 먼저 과목 카드 → 누르면 그 과목 수업만 (위쪽 칩으로 다른 과목 바로 이동) */
   const subKey=s=>s.cid||s.name;
+  /* 과목 색(--sc): 시간표·기출 화면과 같은 과목별 색 */
+  const CIDS={'진단의기본':'jindan','치료의기본':'chiryo','인체감염학':'infect','정신건강의학':'psych','신경학':'neuro','호흡기·알레르기병학':'resp','사례바탕의료인문1':'hum'};
+  const cidAt=s=>{ const c=s&&(s.cid||CIDS[s.subject]); return c?` data-cid="${esc(c)}"`:''; };
   const subName=s=>s.name||s.subject||'';
   const subNo=s=>{ const l=(s.lectures||[]).find(x=>x.dir||x.folder); const m=l&&String(l.dir||l.folder).match(/\/(\d+)\.\s/); return m?+m[1]:99; };   /* 폴더 번호(03. 인체감염학) 순 */
   const lastDate=s=>(s.lectures||[]).flatMap(l=>(l.tx||[]).map(p=>(String(p).match(/\d{4}-\d{2}-\d{2}/)||[''])[0])).filter(Boolean).sort().pop()||'';
@@ -5512,30 +5574,36 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
     if(!subs.length){
       html+=`<div class="kn-empty"><b>아직 올라온 전사본이 없어요.</b><br>노트북에서 <b>KNUTS 전사.bat</b> 으로 녹음을 전사하고 <b>GitHub 올리기.bat</b> 을 누르면, 날짜·교시로 수업을 찾아 여기에 자동으로 들어옵니다.</div>`;
     } else if(!cur){
-      html+=`<p class="kn-lead">과목을 고르세요</p><div class="kn-subs">`+subs.map(({s,got})=>{
-        const d=lastDate(s);
-        return `<button type="button" class="kn-card" data-sub="${esc(subKey(s))}"><span class="kn-card-nm">${esc(subName(s))}</span>`
-          +`<span class="kn-card-ct">전사본 <b>${got.length}</b> / ${(s.lectures||[]).length}강${d?` · 최근 ${md(d)}`:''}</span><span class="kn-card-go" aria-hidden="true">›</span></button>`;
+      html+=`<p class="kn-lead">과목을 고르세요<small>수업 녹음을 글로 옮긴 전사본</small></p><div class="kn-subs">`+subs.map(({s,got})=>{
+        const d=lastDate(s), n=(s.lectures||[]).length, pc=n?Math.round(got.length/n*100):0;
+        return `<button type="button" class="kn-card" data-sub="${esc(subKey(s))}"${cidAt(s)}><span class="kn-card-nm">${esc(subName(s))}</span>`
+          +`<span class="kn-card-ct">전사본 <b>${got.length}</b> / ${n}강${d?` · 최근 ${md(d)}`:''}</span><span class="kn-card-go" aria-hidden="true">›</span>`
+          +`<span class="kn-card-bar" aria-hidden="true"><i style="width:${pc}%"></i></span></button>`;
       }).join('')+`</div>`;
     } else {
       const {s}=cur, inT=l=>KTERM.inTerm(s,l.id), all=(s.lectures||[]).filter(inT), got=cur.got.filter(inT), ls=state.hideNone?got:all;   /* 시험 범위(1차·2차)를 고르면 그 범위만 */
-      html+=`<div class="kn-bar kn-nav"><button type="button" class="kn-btn" id="kn-home">‹ 과목</button>`
-        +(subs.length>1?`<div class="kn-chips">${subs.map(x=>`<button type="button" class="kn-chip${x===cur?' on':''}" data-sub="${esc(subKey(x.s))}" aria-pressed="${x===cur}">${esc(subName(x.s))}</button>`).join('')}</div>`:'')+`</div>`;
-      html+=`<section class="kn-sub"><h2>${esc(subName(s))}<span class="kn-ct">전사본 ${got.length} / ${all.length}</span><a class="kn-btn pri" style="font-size:13px;min-height:32px" href="${codeURL(subName(s)+' 전사본 정리해줘. 전사본은 각 수업 폴더의 전사본/ 에 있어. 그 수업 필기본과 학습자료를 근거로 의학 용어를 교정하고 정리해줘.')}" target="_blank" rel="noopener">내 Claude로 정리</a><button class="kn-btn" style="font-size:13px;min-height:32px" data-hide>${state.hideNone?'없는 수업도 보기':'있는 것만 보기'}</button></h2>`+KTERM.chips(s);
+      const cid=cidAt(s);
+      html+=`<div class="kn-bar kn-nav"${cid}><button type="button" class="kn-btn back" id="kn-home">‹ 과목</button>`
+        +(subs.length>1?`<div class="kn-chips">${subs.map(x=>`<button type="button" class="kn-chip${x===cur?' on':''}" data-sub="${esc(subKey(x.s))}"${cidAt(x.s)} aria-pressed="${x===cur}">${esc(subName(x.s))}</button>`).join('')}</div>`:'')+`</div>`;
+      html+=`<section class="kn-sub"${cid}><div class="kn-head"><div><h2>${esc(subName(s))}</h2><span class="kn-sum">전사본 있는 수업 ${got.length} / ${all.length}강</span></div>`
+        +`<div class="kn-acts"><button type="button" class="kn-btn sm${state.hideNone?' on':''}" data-hide aria-pressed="${state.hideNone}">${state.hideNone?'✓ ':''}있는 것만</button>`
+        +`<a class="kn-btn sm" href="${codeURL(subName(s)+' 전사본 정리해줘. 전사본은 각 수업 폴더의 전사본/ 에 있어. 그 수업 필기본과 학습자료를 근거로 의학 용어를 교정하고 정리해줘.')}" target="_blank" rel="noopener" title="이 과목 전사본 전체를 내 Claude로 정리">내 Claude로 정리 ↗</a></div></div>`+KTERM.chips(s)+'<div class="kn-rows">';
       ls.forEach(l=>{
-        const n=(l.tx||[]).length;
+        const n=(l.tx||[]).length, d=(l.tx||[]).map(p=>(String(p).match(/\d{4}-\d{2}-\d{2}/)||[''])[0]).filter(Boolean).sort().pop();
         html+=n
-          ? `<div class="kn-row"><button class="kn-open" data-s="${esc(subKey(s))}" data-l="${esc(l.id)}"><span class="kn-id">${esc(l.id)}</span><span class="kn-nm">${esc(l.name)}</span><span class="kn-ct">${(l.au||[]).length?'🎧 ':''}${n}개${KVER.tag(l.tx,'가장 최근 전사본')}</span><span aria-hidden="true">›</span></button>`
-            +`<a class="kn-go" href="${codeURL(lecPrompt(s,l))}" target="_blank" rel="noopener" title="${esc(l.name)} 전사본만 Claude로 정리">정리</a></div>`
-          : `<div class="kn-row kn-none"><span class="kn-id">${esc(l.id)}</span><span class="kn-nm">${esc(l.name)}</span><span class="kn-ct">없음</span></div>`;
+          ? `<div class="kn-row"><button class="kn-open" data-s="${esc(subKey(s))}" data-l="${esc(l.id)}"><span class="kn-id">${esc(l.id)}</span>`
+            +`<span class="kn-txt"><span class="kn-nm">${esc(l.name)}</span><span class="kn-meta">${(l.au||[]).length?'<span class="kn-au-tag">🎧 녹음</span>':''}${d?`<span>${md(d)} 수업</span>`:''}${n>1?`<span>전사본 ${n}개</span>`:''}${KVER.tag(l.tx,'가장 최근 전사본')}</span></span><span class="kn-arr" aria-hidden="true">›</span></button>`
+            +`<a class="kn-go" href="${codeURL(lecPrompt(s,l))}" target="_blank" rel="noopener" title="${esc(l.name)} 전사본만 내 Claude로 정리">정리 ↗</a></div>`
+          : `<div class="kn-row kn-none"><span class="kn-id">${esc(l.id)}</span><span class="kn-nm">${esc(l.name)}</span><span class="kn-ct">전사본 없음</span></div>`;
       });
-      html+='</section>';
+      if(!ls.length) html+='<div class="kn-empty">이 범위에는 아직 전사본이 없어요.</div>';
+      html+='</div></section>';
     }
     panel.innerHTML=html;
     showStatus(); checkStatus();
     panel.querySelectorAll('[data-sub]').forEach(b=>b.addEventListener('click',()=>{ state.sub=b.dataset.sub; state.lastL=null; list(); toTop(); }));
     const home=$('#kn-home'); if(home) home.onclick=()=>{ state.sub=null; state.lastL=null; list(); toTop(); };
-    panel.querySelectorAll('[data-hide]').forEach(b=>b.addEventListener('click',()=>{ state.hideNone=!state.hideNone; list(); }));
+    panel.querySelectorAll('[data-hide]').forEach(b=>b.addEventListener('click',()=>{ state.hideNone=!state.hideNone; LS.set('kn-hide',state.hideNone?'1':'0'); list(); }));
     panel.querySelectorAll('button.kn-open').forEach(b=>b.addEventListener('click',()=>{
       const s=(G().subjects||[]).find(x=>subKey(x)===b.dataset.s);
       const l=s&&(s.lectures||[]).find(x=>String(x.id)===b.dataset.l);
@@ -5545,7 +5613,7 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
     if(cur&&state.lastL){ const b=[...panel.querySelectorAll('button.kn-open')].find(x=>x.dataset.l===state.lastL); if(b) b.scrollIntoView({block:'center'}); }
   }
 
-  const HINT_LOCAL='이 수업 녹음 파일(mp3 등)을 열면 문장을 눌러 그 자리부터 들을 수 있어요. 파일은 이 기기 안에서만 재생되고 어디에도 올라가지 않아요.';
+  const HINT_LOCAL='녹음 파일(mp3 등)을 열면 문장을 눌러 그 자리부터 들을 수 있어요. 파일은 이 기기에서만 재생돼요.';
   function showAu(){
     const path=curPath(), remote=(view.l.au||[]).includes(path), on=ready();
     const h=$('#kn-hint');
@@ -5566,14 +5634,15 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
   async function open(){
     const {s,l,i}=view, path=l.tx[i];
     state.aufail=false;
-    panel.innerHTML=`<div class="kn-bar">
-      <button class="kn-btn" id="kn-back">‹ 목록</button>
-      <b style="flex:1">${esc(l.id)}. ${esc(l.name)}${KVER.tag(path,'이 전사본')}</b>
-      <a class="kn-btn" href="https://github.com/${REPO()}/blob/main/${enc(path)}" target="_blank" rel="noopener">원본</a>
-      <a class="kn-btn pri" href="${codeURL(lecPrompt(s,l))}" target="_blank" rel="noopener">이 수업 정리</a>
+    const cid=cidAt(s);
+    panel.innerHTML=`<div class="kn-view"${cid}><div class="kn-top">
+      <button class="kn-btn back" id="kn-back" title="${esc(subName(s))} 수업 목록">‹ 목록</button>
+      <div class="kn-ttl"><small>${esc(subName(s))}</small><b>${esc(l.id)}. ${esc(l.name)}${KVER.tag(path,'이 전사본')}</b></div>
+      <div class="kn-acts"><a class="kn-btn sm" href="https://github.com/${REPO()}/blob/main/${enc(path)}" target="_blank" rel="noopener" title="GitHub 에서 전사본 파일(srt) 보기">원본 파일</a>
+      <a class="kn-btn sm pri" href="${codeURL(lecPrompt(s,l))}" target="_blank" rel="noopener" title="이 수업 전사본을 내 Claude로 정리">이 수업 정리 ↗</a></div>
     </div>
-    ${l.tx.length>1?`<div class="kn-bar" id="kn-files">${l.tx.map((p,k)=>`<button class="kn-btn${k===i?' on':''}" data-k="${k}">${esc(p.split('/').pop().replace(/\.srt$/,''))}${KVER.tag(p)}</button>`).join('')}</div>`:''}
-    <div class="kn-bar kn-au" id="kn-au">
+    ${l.tx.length>1?`<div class="kn-bar kn-files" id="kn-files">${l.tx.map((p,k)=>`<button class="kn-btn${k===i?' on':''}" data-k="${k}">${esc(p.split('/').pop().replace(/\.srt$/,'').replace(/^전사본_/,''))}${KVER.tag(p)}</button>`).join('')}</div>`:''}
+    <div class="kn-au" id="kn-au">
       <label class="kn-btn pri" id="kn-pick" style="cursor:pointer">🎧 녹음 열기<input type="file" id="kn-file" accept="audio/*,video/mp4,video/webm,.mp3,.m4a,.wav,.ogg,.opus,.aac,.mp4" hidden></label>
       <span class="kn-hint" id="kn-hint"></span>
       <button class="kn-btn kn-ctl" id="kn-b10" hidden title="10초 뒤로">⟲10</button>
@@ -5586,12 +5655,12 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
       <input type="range" class="kn-ctl kn-seek" id="kn-seek" min="0" max="1" step="1" value="0" hidden aria-label="재생 위치">
       <span id="kn-slot" class="kn-slot"></span>
     </div>
-    <div class="kn-bar"><input class="kn-srch" id="kn-q" type="search" placeholder="전사본 검색" value="${esc(state.q)}"><button class="kn-btn${state.only?' on':''}" id="kn-only">강조만</button></div>
-    <div class="kn-list" id="kn-body"><p style="padding:20px;text-align:center;color:#5b666b">불러오는 중…</p></div>`;
+    <div class="kn-find"><label class="kn-sbox"><input class="kn-srch" id="kn-q" type="search" placeholder="전사본에서 찾기" aria-label="전사본에서 찾기" value="${esc(state.q)}"></label><button class="kn-btn${state.only?' on':''}" id="kn-only" aria-pressed="${state.only}" title="교수님이 「중요」「시험에 나온다」고 한 문단만">★ 강조만<small id="kn-emn"></small></button></div>
+    <div class="kn-list" id="kn-body"><p class="kn-msg">불러오는 중…</p></div></div>`;
     $('#kn-back').onclick=()=>{ audio.pause(); view=null; list(); };
     const fs=$('#kn-files');
     if(fs) fs.querySelectorAll('button').forEach(b=>b.onclick=()=>{ view.i=+b.dataset.k; open(); });
-    $('#kn-only').onclick=e=>{ state.only=!state.only; e.currentTarget.classList.toggle('on',state.only); draw(); };
+    $('#kn-only').onclick=e=>{ state.only=!state.only; e.currentTarget.classList.toggle('on',state.only); e.currentTarget.setAttribute('aria-pressed',state.only); draw(); };
     const qi=$('#kn-q'); let qt=0;
     qi.oninput=()=>{ clearTimeout(qt); qt=setTimeout(()=>{ state.q=qi.value; draw(); },180); };
     $('#kn-file').onchange=e=>{ const f=e.target.files[0]; if(f){ setAudio(f); showAu(); } };
@@ -5637,7 +5706,7 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
       }
       if(curPath()===path) draw();
     }catch(e){
-      body.innerHTML=`<p style="padding:20px;text-align:center;color:#d9264f">전사본을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.</p>`;
+      body.innerHTML=`<p class="kn-msg err">전사본을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.</p>`;
     }
   }
 
@@ -5647,11 +5716,12 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
     const q=state.q.trim(), ql=q.toLowerCase();
     const rows=paras.filter(p=>(!state.only||p.em)&&(!q||p.low.includes(ql)));
     cueEls=[]; cueT=[]; nowEl=null;
-    if(!rows.length){ body.innerHTML=`<p style="padding:20px;text-align:center;color:#5b666b">조건에 맞는 문단이 없어요.</p>`; return; }
+    const emn=$('#kn-emn'), ne=paras.filter(p=>p.em).length; if(emn) emn.textContent=ne?' '+ne:'';
+    if(!rows.length){ body.innerHTML=`<p class="kn-msg">${q?`「${esc(q)}」이(가) 들어간 문단이 없어요.`:'교수님 강조 문단이 없어요.'}</p>`; return; }
     const qre=q?new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'):null;
     const mk=h=>qre?h.replace(/(<[^>]*>)|([^<]+)/g,(m,tag,txt)=>tag||txt.replace(qre,'<mark>$1</mark>')):h;
     body.innerHTML=rows.map(p=>
-      `<div class="kn-p${p.em?' hl':''}"><span class="kn-t" data-s="${p.t}">${fmt(p.t)}</span>${p.em?'<span class="kn-ct" style="font-size:11px">교수님 강조</span>':''}<p>${p.c.map(c=>`<span class="kn-c" data-s="${c.s}">${mk(c.h)}</span>`).join(' ')}</p></div>`
+      `<div class="kn-p${p.em?' hl':''}"><div class="kn-ph"><span class="kn-t" data-s="${p.t}" title="이 문단부터 듣기">${fmt(p.t)}</span>${p.em?'<span class="kn-hl-tag">★ 교수님 강조</span>':''}</div><p>${p.c.map(c=>`<span class="kn-c" data-s="${c.s}">${mk(c.h)}</span>`).join(' ')}</p></div>`
     ).join('');
     cueEls=[...body.querySelectorAll('.kn-c')]; cueT=cueEls.map(e=>+e.dataset.s);
     if(q){ const f=body.querySelector('mark'); if(f) f.scrollIntoView({block:'nearest'}); }
