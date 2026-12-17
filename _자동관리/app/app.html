@@ -5311,11 +5311,15 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
 .kn-arr{flex:none;font-size:20px;color:var(--faint);padding:0 4px}
 .kn-go{flex:none;margin-right:12px;min-height:32px;padding:0 12px;display:inline-flex;align-items:center;border-radius:999px;border:1px solid var(--rule);color:var(--muted);background:transparent;font-size:12.5px;font-weight:700;text-decoration:none;white-space:nowrap}
 .kn-go:hover{border-color:var(--kn);color:var(--kn)}
-.kn-row.kn-none{border-style:dashed;background:transparent;padding:7px 14px;gap:12px;color:var(--faint)}
-.kn-row.kn-none:hover{border-color:var(--rule)}
-.kn-row.kn-none .kn-id{background:transparent;color:var(--faint);height:24px;font-weight:600}
-.kn-row.kn-none .kn-nm{flex:1;font-weight:500;font-size:14px}
-.kn-row.kn-none .kn-ct{font-size:12px}
+.kn-gap{display:flex;align-items:center;gap:10px;width:100%;min-height:32px;padding:4px 14px;border:1px dashed var(--rule);border-radius:10px;background:transparent;color:var(--faint);font-size:13px;text-align:left;cursor:pointer}
+.kn-gap:hover{border-color:var(--faint)}
+.kn-gap-no{flex:none;min-width:34px;text-align:center;font-weight:700}
+.kn-gap-nm{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kn-gap-nm span+span::before{content:", "}
+.kn-gap .kn-ct{flex:none;font-size:12px}
+.kn-gap[aria-expanded="true"] .kn-gap-nm{white-space:normal;display:flex;flex-direction:column;gap:2px;padding:4px 0}
+.kn-gap[aria-expanded="true"] .kn-gap-nm span+span::before{content:none}
+.kn-gap[aria-expanded="true"] .kn-gap-no{align-self:flex-start;padding-top:4px}
 /* 수업 화면 머리 */
 .kn-top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
 .kn-ttl{flex:1;min-width:0}
@@ -5555,6 +5559,12 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
 
   /* 목록: 먼저 과목 카드 → 누르면 그 과목 수업만 (위쪽 칩으로 다른 과목 바로 이동) */
   const subKey=s=>s.cid||s.name;
+  /* 앞 수업과 합친 수업(과목정보 merged_into → 앱 현황 mg): 전사본이 따로 없으면 줄을 따로 두지 않고 앞 수업 줄에 「32·33」처럼 묶는다 */
+  const isMerged=l=>!!l.mg&&!(l.tx||[]).length;
+  const realLecs=s=>(s.lectures||[]).filter(l=>!isMerged(l));
+  const mergedIn=(s,l)=>(s.lectures||[]).filter(x=>isMerged(x)&&String(x.mg)===String(l.id)).map(x=>String(x.id));
+  const lecNo=(s,l)=>[String(l.id),...mergedIn(s,l)].join('·');
+  const lecNm=l=>l.show||l.name;
   /* 과목 색(--sc): 시간표·기출 화면과 같은 과목별 색 */
   const CIDS={'진단의기본':'jindan','치료의기본':'chiryo','인체감염학':'infect','정신건강의학':'psych','신경학':'neuro','호흡기·알레르기병학':'resp','사례바탕의료인문1':'hum'};
   const cidAt=s=>{ const c=s&&(s.cid||CIDS[s.subject]); return c?` data-cid="${esc(c)}"`:''; };
@@ -5575,27 +5585,35 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
       html+=`<div class="kn-empty"><b>아직 올라온 전사본이 없어요.</b><br>노트북에서 <b>KNUTS 전사.bat</b> 으로 녹음을 전사하고 <b>GitHub 올리기.bat</b> 을 누르면, 날짜·교시로 수업을 찾아 여기에 자동으로 들어옵니다.</div>`;
     } else if(!cur){
       html+=`<p class="kn-lead">과목을 고르세요<small>수업 녹음을 글로 옮긴 전사본</small></p><div class="kn-subs">`+subs.map(({s,got})=>{
-        const d=lastDate(s), n=(s.lectures||[]).length, pc=n?Math.round(got.length/n*100):0;
+        const d=lastDate(s), n=realLecs(s).length, pc=n?Math.round(got.length/n*100):0;
         return `<button type="button" class="kn-card" data-sub="${esc(subKey(s))}"${cidAt(s)}><span class="kn-card-nm">${esc(subName(s))}</span>`
           +`<span class="kn-card-ct">전사본 <b>${got.length}</b> / ${n}강${d?` · 최근 ${md(d)}`:''}</span><span class="kn-card-go" aria-hidden="true">›</span>`
           +`<span class="kn-card-bar" aria-hidden="true"><i style="width:${pc}%"></i></span></button>`;
       }).join('')+`</div>`;
     } else {
-      const {s}=cur, inT=l=>KTERM.inTerm(s,l.id), all=(s.lectures||[]).filter(inT), got=cur.got.filter(inT), ls=state.hideNone?got:all;   /* 시험 범위(1차·2차)를 고르면 그 범위만 */
+      const {s}=cur, inT=l=>KTERM.inTerm(s,l.id), all=realLecs(s).filter(inT), got=cur.got.filter(inT), ls=state.hideNone?got:all;   /* 시험 범위(1차·2차)를 고르면 그 범위만 */
       const cid=cidAt(s);
       html+=`<div class="kn-bar kn-nav"${cid}><button type="button" class="kn-btn back" id="kn-home">‹ 과목</button>`
         +(subs.length>1?`<div class="kn-chips">${subs.map(x=>`<button type="button" class="kn-chip${x===cur?' on':''}" data-sub="${esc(subKey(x.s))}"${cidAt(x.s)} aria-pressed="${x===cur}">${esc(subName(x.s))}</button>`).join('')}</div>`:'')+`</div>`;
       html+=`<section class="kn-sub"${cid}><div class="kn-head"><div><h2>${esc(subName(s))}</h2><span class="kn-sum">전사본 있는 수업 ${got.length} / ${all.length}강</span></div>`
         +`<div class="kn-acts"><button type="button" class="kn-btn sm${state.hideNone?' on':''}" data-hide aria-pressed="${state.hideNone}">${state.hideNone?'✓ ':''}있는 것만</button>`
         +`<a class="kn-btn sm" href="${codeURL(subName(s)+' 전사본 정리해줘. 전사본은 각 수업 폴더의 전사본/ 에 있어. 그 수업 필기본과 학습자료를 근거로 의학 용어를 교정하고 정리해줘.')}" target="_blank" rel="noopener" title="이 과목 전사본 전체를 내 Claude로 정리">내 Claude로 정리 ↗</a></div></div>`+KTERM.chips(s)+'<div class="kn-rows">';
+      /* 전사본 없는 수업이 이어지면 한 줄로 접는다(누르면 펼침) */
+      const gap=g=>{ if(!g.length) return '';
+        const no=g.length>1?`${g[0].id}–${g[g.length-1].id}`:String(g[0].id);
+        return `<button type="button" class="kn-gap" aria-expanded="false" title="전사본 없는 수업 — 눌러서 이름 보기"><span class="kn-gap-no">${esc(no)}</span>`
+          +`<span class="kn-gap-nm">${g.map(l=>`<span>${esc(lecNo(s,l))} ${esc(lecNm(l))}</span>`).join('')}</span><span class="kn-ct">전사본 없음${g.length>1?' · '+g.length+'강':''}</span></button>`; };
+      let miss=[];
       ls.forEach(l=>{
+        if(!(l.tx||[]).length){ miss.push(l); return; }
+        html+=gap(miss); miss=[];
         const n=(l.tx||[]).length, d=(l.tx||[]).map(p=>(String(p).match(/\d{4}-\d{2}-\d{2}/)||[''])[0]).filter(Boolean).sort().pop();
-        html+=n
-          ? `<div class="kn-row"><button class="kn-open" data-s="${esc(subKey(s))}" data-l="${esc(l.id)}"><span class="kn-id">${esc(l.id)}</span>`
-            +`<span class="kn-txt"><span class="kn-nm">${esc(l.name)}</span><span class="kn-meta">${(l.au||[]).length?'<span class="kn-au-tag">🎧 녹음</span>':''}${d?`<span>${md(d)} 수업</span>`:''}${n>1?`<span>전사본 ${n}개</span>`:''}${KVER.tag(l.tx,'가장 최근 전사본')}</span></span><span class="kn-arr" aria-hidden="true">›</span></button>`
-            +`<a class="kn-go" href="${codeURL(lecPrompt(s,l))}" target="_blank" rel="noopener" title="${esc(l.name)} 전사본만 내 Claude로 정리">정리 ↗</a></div>`
-          : `<div class="kn-row kn-none"><span class="kn-id">${esc(l.id)}</span><span class="kn-nm">${esc(l.name)}</span><span class="kn-ct">전사본 없음</span></div>`;
+        html+=
+          `<div class="kn-row"><button class="kn-open" data-s="${esc(subKey(s))}" data-l="${esc(l.id)}"><span class="kn-id">${esc(lecNo(s,l))}</span>`
+            +`<span class="kn-txt"><span class="kn-nm">${esc(lecNm(l))}</span><span class="kn-meta">${(l.au||[]).length?'<span class="kn-au-tag">🎧 녹음</span>':''}${d?`<span>${md(d)} 수업</span>`:''}${n>1?`<span>전사본 ${n}개</span>`:''}${KVER.tag(l.tx,'가장 최근 전사본')}</span></span><span class="kn-arr" aria-hidden="true">›</span></button>`
+            +`<a class="kn-go" href="${codeURL(lecPrompt(s,l))}" target="_blank" rel="noopener" title="${esc(lecNm(l))} 전사본만 내 Claude로 정리">정리 ↗</a></div>`;
       });
+      html+=gap(miss);
       if(!ls.length) html+='<div class="kn-empty">이 범위에는 아직 전사본이 없어요.</div>';
       html+='</div></section>';
     }
@@ -5603,6 +5621,7 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
     showStatus(); checkStatus();
     panel.querySelectorAll('[data-sub]').forEach(b=>b.addEventListener('click',()=>{ state.sub=b.dataset.sub; state.lastL=null; list(); toTop(); }));
     const home=$('#kn-home'); if(home) home.onclick=()=>{ state.sub=null; state.lastL=null; list(); toTop(); };
+    panel.querySelectorAll('.kn-gap').forEach(b=>b.addEventListener('click',()=>{ const o=b.getAttribute('aria-expanded')!=='true'; b.setAttribute('aria-expanded',o); }));
     panel.querySelectorAll('[data-hide]').forEach(b=>b.addEventListener('click',()=>{ state.hideNone=!state.hideNone; LS.set('kn-hide',state.hideNone?'1':'0'); list(); }));
     panel.querySelectorAll('button.kn-open').forEach(b=>b.addEventListener('click',()=>{
       const s=(G().subjects||[]).find(x=>subKey(x)===b.dataset.s);
@@ -5637,7 +5656,7 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
     const cid=cidAt(s);
     panel.innerHTML=`<div class="kn-view"${cid}><div class="kn-top">
       <button class="kn-btn back" id="kn-back" title="${esc(subName(s))} 수업 목록">‹ 목록</button>
-      <div class="kn-ttl"><small>${esc(subName(s))}</small><b>${esc(l.id)}. ${esc(l.name)}${KVER.tag(path,'이 전사본')}</b></div>
+      <div class="kn-ttl"><small>${esc(subName(s))}</small><b>${esc(lecNo(s,l))}. ${esc(lecNm(l))}${KVER.tag(path,'이 전사본')}</b></div>
       <div class="kn-acts"><a class="kn-btn sm" href="https://github.com/${REPO()}/blob/main/${enc(path)}" target="_blank" rel="noopener" title="GitHub 에서 전사본 파일(srt) 보기">원본 파일</a>
       <a class="kn-btn sm pri" href="${codeURL(lecPrompt(s,l))}" target="_blank" rel="noopener" title="이 수업 전사본을 내 Claude로 정리">이 수업 정리 ↗</a></div>
     </div>
@@ -5732,7 +5751,8 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
   /* 시간표의 「전사본」 → 그 수업 전사본 바로 열기. 이 앱에 전사본 탭이 없으면 전사본 앱을 새 창으로 열고 거기서 이어서 연다 */
   function goLec(subj,lid){
     const s=(G().subjects||[]).find(x=>x.subject===subj||subKey(x)===subj);
-    const l=s&&(s.lectures||[]).find(x=>String(x.id)===String(lid));
+    let l=s&&(s.lectures||[]).find(x=>String(x.id)===String(lid));
+    if(l&&isMerged(l)) l=(s.lectures||[]).find(x=>String(x.id)===String(l.mg));   /* 합친 수업 → 앞 수업 전사본 */
     if(!l||!(l.tx||[]).length) return false;
     view={s,l,i:0}; state.sub=subKey(s); state.q=''; state.only=false; state.lastL=String(l.id);
     return true;

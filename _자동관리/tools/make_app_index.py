@@ -172,6 +172,7 @@ for f in sorted(glob.glob('_자동관리/과목정보/*.json')):
             'nf': note_files(f'학습자료/{SF}/{sdir}') if sdir else [],
             'tx': tx_files(f'학습자료/{SF}/{sdir}') if sdir else [],
             'au': tx_audio(f'학습자료/{SF}/{sdir}') if sdir else [],
+            **({'mg': L['merged_into']} if L.get('merged_into') else {}),   # 앞 수업과 합친 수업 — 전사본 탭이 「없음」 대신 앞 수업 줄에 묶어 보여 준다
         })
     extra = counts.get('99', {})
     whole_q = next((x for x in q_files if x.startswith('00_전체') and x.endswith('.pdf')), None)
