@@ -33,8 +33,11 @@ def file_versions(roots):
 
 
 def note_files(d):
-    """올라와 있는 필기본 파일 (최근 연도 먼저)"""
-    return [f'{d}/필기본/{x}' for x in sorted(ls(f'{d}/필기본'), reverse=True) if re.match(r'필기본_\d{4}', x)]
+    """올라와 있는 필기본 파일 (최근 연도 먼저, 같은 해는 필기본_2026 → _2 → _3 …; 필야로 여러 사람 것이 들어옴)"""
+    def key(x):
+        m = re.match(r'필기본_(\d{4})(?:_(\d+))?', x)
+        return (-int(m.group(1)), int(m.group(2) or 1), x)
+    return [f'{d}/필기본/{x}' for x in sorted((x for x in ls(f'{d}/필기본') if re.match(r'필기본_\d{4}', x)), key=key)]
 
 
 def jaryo_dir(subj, info):

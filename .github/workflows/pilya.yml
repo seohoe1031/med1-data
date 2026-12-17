@@ -1,0 +1,77 @@
+# 필야(동기들이 공유 드라이브에 올리는 올해 필기본)를 매일 밤 받아 압축해서 그 수업 필기본 폴더에 넣는다.
+# 과목 ↔ 드라이브 폴더: _자동관리/필야/설정.json, 이미 받은 파일: _자동관리/필야/<과목>.json
+# 드라이브는 읽기만 한다(링크 공개 폴더라 로그인 없이). 넣고 나면 「앱 현황 갱신」이 이어서 돌아 앱에 나온다.
+name: 필야 필기본 가져오기
+
+on:
+  schedule:
+    - cron: '0 18 * * *'      # 매일 새벽 3시(한국 시간). GitHub 사정으로 조금 늦게 시작할 수 있다
+  workflow_dispatch:
+    inputs:
+      subject:
+        description: '과목 키 (비우면 설정.json 의 과목 전부)'
+        required: false
+        default: ''
+      folder:
+        description: '시험용: 이 드라이브 폴더 id 에서 읽기 (저장소에는 아무것도 쓰지 않음, test 와 함께)'
+        required: false
+        default: ''
+      test:
+        description: '시험용: 이만큼만 받아 압축·수업 찾기까지 해 보고 저장하지 않음 (0 = 실제 실행)'
+        required: false
+        default: '0'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pilya
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: 도구 (Ghostscript 압축, PDF 쪽 수 확인, 폴더 목록 예비)
+        run: |
+          command -v gs || (sudo apt-get update -qq && sudo apt-get install -y -qq ghostscript)
+          pip install -q pymupdf==1.28.2 gdown==5.2.0
+
+      - name: 새 필기본 받아 넣기
+        id: run
+        env:
+          SUBJ: ${{ github.event.inputs.subject }}
+          FOLDER: ${{ github.event.inputs.folder }}
+          TEST: ${{ github.event.inputs.test }}
+        run: |
+          set -- $SUBJ
+          [ -n "$FOLDER" ] && set -- "$@" --folder "$FOLDER"
+          [ -n "$TEST" ] && [ "$TEST" != 0 ] && set -- "$@" --test "$TEST"
+          python3 _자동관리/tools/pilya_fetch.py "$@"
+
+      - name: 바뀌었으면 저장
+        if: github.event.inputs.test == '' || github.event.inputs.test == '0'
+        run: |
+          python3 _자동관리/tools/check_private.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A 학습자료 자료실 _자동관리/필야
+          if git diff --cached --quiet; then echo "새 필기본 없음"; exit 0; fi
+          git commit -q -m "필야 필기본 ${{ steps.run.outputs.added }}개 가져옴"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
+
+      - name: 못 받은 파일이 있으면 실패로 표시 (다음 밤에 다시 받음)
+        if: steps.run.outputs.failed != '' && steps.run.outputs.failed != '0'
+        run: |
+          echo "못 받은 필기본 ${{ steps.run.outputs.failed }}개 — 위 「새 필기본 받아 넣기」 기록을 보세요"; exit 1
