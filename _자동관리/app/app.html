@@ -558,6 +558,11 @@ dialog.pd[open]{display:flex; flex-direction:column}
 .rvw .g-make.again{border-color:var(--rule); color:var(--muted)}
 .rvw .g-link.g-mine{border-color:var(--amber); background:var(--amber-bg); color:var(--ink); gap:6px}
 .rvw .g-tag{font-size:11.5px; font-weight:700; color:var(--amber); white-space:nowrap}
+.rvw .g-more{margin-top:8px}
+.rvw .g-more summary{cursor:pointer; font-size:13.5px; color:var(--muted); padding:6px 0; min-height:32px; list-style:none}
+.rvw .g-more summary::-webkit-details-marker{display:none}
+.rvw .g-more summary::after{content:' ▾'}
+.rvw .g-more[open] summary::after{content:' ▴'}
 .rvw .g-rest{margin-top:8px; border-top:1px solid var(--rule-soft)}
 .rvw .g-rest summary{cursor:pointer; font-size:14px; color:var(--muted); padding:14px 0; min-height:44px}
 .rvw .g-cn{font-weight:400; opacity:.7; font-size:12px}
@@ -4031,11 +4036,15 @@ window.S3=(function(){
   function lecture(s,l){
     const max=Math.max(1,...s.lectures.map(x=>x.total));
     const w=l.total?Math.max(3,Math.round(l.total/max*72)):0;
+    /* 정리본(수업 후)+변형문제까지 다 된 수업은 핵심 링크만 보이고 나머지는 「더보기」로 접음 */
+    const done=!!(l.s&&l.stage!=='pre'&&l.pq);
     const links=[
       pickBtn('q',l,'g-link g-pick'),
       pickBtn('a',l,'g-link g-pick'),
       l.s&&a(blob(l.s),studyLabel(l)+KVER.tag(l.s,'학습자료'),'g-link g-study',l.s),
       l.one&&a(blob(l.one),'한장정리'+KVER.tag(l.one,'한장정리'),0,l.one),
+    ].filter(Boolean);
+    const extra=[
       ...(l.mine||[]).map(p=>a(blob(p),'<span class="g-tag">내 자료</span>'+h(mineLabel(p))+KVER.tag(p,'정리본'),'g-link g-mine',p)),
       (l.nf&&l.nf.length)&&a(blob(l.nf[0]),'<span class="g-tag">필기본</span>'+h((l.nf[0].match(/필기본_(\d{4})/)||['',''])[1])+KVER.tag(l.nf[0],'필기본'),'g-link g-mine',/\.pdf$/i.test(l.nf[0])?l.nf[0]:''),
       (l.tx&&l.tx.length)&&a(tree(l.dir+'/전사본'),'<span class="g-tag">전사본</span>'+l.tx.length+'개'+KVER.tag(l.tx,'가장 최근 전사본'),'g-link g-mine'),
@@ -4053,9 +4062,10 @@ window.S3=(function(){
     return `<article class="prof g-lec" id="g-${s.cid}-${h(l.id)}">
       <div class="part-head"><h5><span class="g-id">${hl(l.id)}</span>${hl(l.name)}${l.exam===false?' <span class="pending">실습</span>':''}${stageChip(l)}${KVER.tag(lecFiles(l),'이 수업 자료 중 가장 최근')}</h5>
         <div class="hours">${w?`<span class="bar" style="width:${w}px"></span>`:''}<span class="n">${l.total?`기출 ${l.total}문항`:'기출 없음'}</span></div></div>
-      ${yearsLine(s,l)}
-      ${nav}
-      ${(links.length||make)?`<p class="g-links">${links.join('')}${make}</p>`:''}
+      ${done?'':yearsLine(s,l)}
+      ${done?'':nav}
+      ${(links.length||(!done&&make))?`<p class="g-links">${links.join('')}${done?'':make}</p>`:''}
+      ${done&&(extra.length||make)?`<details class="g-more"><summary>더보기</summary>${yearsLine(s,l)}${nav}<p class="g-links">${extra.join('')}${make}</p></details>`:(!done&&extra.length?`<p class="g-links">${extra.join('')}</p>`:'')}
     </article>`;
   }
   /* 학습자료 진행: 수업 후 n · 수업 전판 n · 아직 없음 n */
