@@ -856,7 +856,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26121719';
+  const APP_VER='26121720';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -5329,7 +5329,8 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
 .kn-top .kn-acts{display:flex;gap:6px;flex:none}
 .kn-files{gap:6px}
 .kn-files .kn-btn{min-height:34px;border-radius:999px;font-size:13px}
-.kn-files .kn-btn.on{background:var(--ink);border-color:var(--ink);color:var(--sheet)}
+.kn-files .kn-btn.on{background:color-mix(in srgb,var(--kn) 14%,var(--sheet));border-color:var(--kn);color:var(--kn)}
+.kn-files .kn-btn.on .kver{color:inherit;border-color:currentColor}
 /* 녹음 막대 */
 .kn-au{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px;background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:10px 12px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
 .kn-au audio{display:none}
