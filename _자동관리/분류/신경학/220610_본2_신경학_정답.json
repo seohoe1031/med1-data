@@ -1,0 +1,502 @@
+{
+ "exam": {
+  "id": "220610_본2_신경학_정답",
+  "subject": "신경학",
+  "title": "220610 본2 임상신경과학",
+  "date": "2022-06-10",
+  "year": 2022,
+  "source": "_자동관리/원본/신경학/220610_본2_신경학_정답.pdf"
+ },
+ "questions": {
+  "1": {
+   "lecture": "17",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "소아 후두와 종양 수두증 = 소아신경외과"
+  },
+  "2": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "송과체 배아종 진단 = 뇌종양"
+  },
+  "3": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "세균성 수막염·결핵약 부작용 = 감염성질환"
+  },
+  "4": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 83번 → 수업 31"
+  },
+  "5": {
+   "lecture": "56",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 58번 → 수업 56"
+  },
+  "6": {
+   "lecture": "37",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251203 시험 10번 → 수업 37"
+  },
+  "7": {
+   "lecture": "51",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 52,42번 → 수업 51"
+  },
+  "8": {
+   "lecture": "46",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "혼수 환자 운동 반응 = CP 혼수"
+  },
+  "9": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 26번 → 수업 33"
+  },
+  "10": {
+   "lecture": "48",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 14번 → 수업 48"
+  },
+  "11": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 37번 → 수업 66"
+  },
+  "12": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 4번 → 수업 38"
+  },
+  "13": {
+   "lecture": "35",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 21번 → 수업 35"
+  },
+  "14": {
+   "lecture": "03",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 62,74번 → 수업 03"
+  },
+  "15": {
+   "lecture": "67",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 11번 → 수업 67"
+  },
+  "16": {
+   "lecture": "53",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 60번 → 수업 53"
+  },
+  "17": {
+   "lecture": "08",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 113번 → 수업 08"
+  },
+  "18": {
+   "lecture": "52",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 35번 → 수업 52"
+  },
+  "19": {
+   "lecture": "54",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "아밀로이드/FDG PET = 신경핵의학"
+  },
+  "20": {
+   "lecture": "44",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 12,30번 → 수업 44"
+  },
+  "21": {
+   "lecture": "55",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 43번 → 수업 55"
+  },
+  "22": {
+   "lecture": "61",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 9,72번 → 수업 61"
+  },
+  "23": {
+   "lecture": "54",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 33번 → 수업 54"
+  },
+  "24": {
+   "lecture": "48",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 20번 → 수업 48"
+  },
+  "25": {
+   "lecture": "37",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "배아종 치료(방사선) = 중추신경계종양의 방사선치료"
+  },
+  "26": {
+   "lecture": "52",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251203 시험 49번 → 수업 52"
+  },
+  "27": {
+   "lecture": "44",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 12,30번 → 수업 44"
+  },
+  "28": {
+   "lecture": "03",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 62,74번 → 수업 03"
+  },
+  "29": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "세균성 수막염·결핵약 부작용 = 감염성질환"
+  },
+  "30": {
+   "lecture": "46",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251203 시험 6번 → 수업 46"
+  },
+  "31": {
+   "lecture": "08",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251121 시험 87번 → 수업 08"
+  },
+  "32": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 13번 → 수업 38"
+  },
+  "33": {
+   "lecture": "64",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 66번 → 수업 64"
+  },
+  "34": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 40,4번 → 수업 33"
+  },
+  "35": {
+   "lecture": "53",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 15번 → 수업 53"
+  },
+  "36": {
+   "lecture": "40",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 3번 → 수업 40"
+  },
+  "37": {
+   "lecture": "06",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 25,25번 → 수업 06"
+  },
+  "38": {
+   "lecture": "61",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 9,72번 → 수업 61"
+  },
+  "39": {
+   "lecture": "51",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 52,42번 → 수업 51"
+  },
+  "40": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 40,4번 → 수업 33"
+  },
+  "41": {
+   "lecture": "53",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "척추 손상 기전·외상 응급조치 = 척추외상"
+  },
+  "42": {
+   "lecture": "50",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "알코올 금단 발작·실신 = 독성 및 대사성 질환, 실신"
+  },
+  "43": {
+   "lecture": "45",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 46,68번 → 수업 45"
+  },
+  "44": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 59번 → 수업 66"
+  },
+  "45": {
+   "lecture": "03",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 19,26번 → 수업 03"
+  },
+  "46": {
+   "lecture": "03",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 19,26번 → 수업 03"
+  },
+  "47": {
+   "lecture": "44",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "AVM 경련 치료 = 뇌혈관질환(박재찬)"
+  },
+  "48": {
+   "lecture": "06",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 25,25번 → 수업 06"
+  },
+  "49": {
+   "lecture": "34",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 23,57번 → 수업 34"
+  },
+  "50": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 73번 → 수업 31"
+  },
+  "51": {
+   "lecture": "50",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 60번 → 수업 50"
+  },
+  "52": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 49,62번 → 수업 66"
+  },
+  "53": {
+   "lecture": "41",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 27,47번 → 수업 41"
+  },
+  "54": {
+   "lecture": "53",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "척추 손상 기전·외상 응급조치 = 척추외상"
+  },
+  "55": {
+   "lecture": "21",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 10번 → 수업 21"
+  },
+  "56": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 49,62번 → 수업 66"
+  },
+  "57": {
+   "lecture": "50",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "알코올 금단 발작·실신 = 독성 및 대사성 질환, 실신"
+  },
+  "58": {
+   "lecture": "23",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 22번 → 수업 23"
+  },
+  "59": {
+   "lecture": "34",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 23,57번 → 수업 34"
+  },
+  "60": {
+   "lecture": "41",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 27,47번 → 수업 41"
+  },
+  "61": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251203 시험 26번 → 수업 66"
+  },
+  "62": {
+   "lecture": "50",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "알코올 금단 발작·실신 = 독성 및 대사성 질환, 실신"
+  },
+  "63": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "소아 근육 생검 소견 = 말초신경 및 근육질환 병리"
+  },
+  "64": {
+   "lecture": "40",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251203 시험 66,66,66번 → 수업 40"
+  },
+  "65": {
+   "lecture": "45",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 46,68번 → 수업 45"
+  },
+  "66": {
+   "lecture": "11",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "의미치매 = 행동신경학"
+  },
+  "67": {
+   "lecture": "40",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251203 시험 66,66,66번 → 수업 40"
+  },
+  "68": {
+   "lecture": "15",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "항뇌전증약 부작용·선택 = 뇌전증 증례토의"
+  },
+  "69": {
+   "lecture": "15",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "항뇌전증약 부작용·선택 = 뇌전증 증례토의"
+  },
+  "70": {
+   "lecture": "40",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251203 시험 66,66,66번 → 수업 40"
+  }
+ }
+}

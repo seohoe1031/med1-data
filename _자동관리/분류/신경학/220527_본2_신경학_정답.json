@@ -1,0 +1,726 @@
+{
+ "exam": {
+  "id": "220527_본2_신경학_정답",
+  "subject": "신경학",
+  "title": "220527 본2 임상신경과학",
+  "date": "2022-05-27",
+  "year": 2022,
+  "source": "_자동관리/원본/신경학/220527_본2_신경학_정답.pdf"
+ },
+ "questions": {
+  "1": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "진통제·마취제 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "2": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 24번 → 수업 99"
+  },
+  "3": {
+   "lecture": "20",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "흉수 병변 감별 검사 증례 = 탈수초성 질환 증례토의"
+  },
+  "4": {
+   "lecture": "19",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "NMOSD 진단·치료 약제 = 탈수초성 질환"
+  },
+  "5": {
+   "lecture": "19",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "NMOSD 진단·치료 약제 = 탈수초성 질환"
+  },
+  "6": {
+   "lecture": "20",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 18번 → 수업 20"
+  },
+  "7": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "근긴장증 동영상·IMNM 항체 = 근육병"
+  },
+  "8": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 21번 → 수업 24"
+  },
+  "9": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 25,43,21번 → 수업 24"
+  },
+  "10": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "근긴장증 동영상·IMNM 항체 = 근육병"
+  },
+  "11": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 14번 → 수업 25"
+  },
+  "12": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 23번 → 수업 25"
+  },
+  "13": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 25,43,21번 → 수업 24"
+  },
+  "14": {
+   "lecture": "26",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 26번 → 수업 26"
+  },
+  "15": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 25,43,21번 → 수업 24"
+  },
+  "16": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251121 시험 22번 → 수업 24"
+  },
+  "17": {
+   "lecture": "17",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 71번 → 수업 17"
+  },
+  "18": {
+   "lecture": "52",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "Chiari 기형 = 선천성기형"
+  },
+  "19": {
+   "lecture": "48",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 86번 → 수업 48"
+  },
+  "20": {
+   "lecture": "10",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251121 시험 30번 → 수업 10"
+  },
+  "21": {
+   "lecture": "09",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 47번 → 수업 09"
+  },
+  "22": {
+   "lecture": "12",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "추간판 퇴행 = 수핵탈출증"
+  },
+  "23": {
+   "lecture": "04",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 35,46,41번 → 수업 04"
+  },
+  "24": {
+   "lecture": "63",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 1번 → 수업 63"
+  },
+  "25": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "전정편두통 = CP 어지럼/현기증"
+  },
+  "26": {
+   "lecture": "14",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌전증 기전·JME = 뇌전증"
+  },
+  "27": {
+   "lecture": "27",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 81,65번 → 수업 27"
+  },
+  "28": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌농양 = 감염성질환"
+  },
+  "29": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 6,34번 → 수업 31"
+  },
+  "30": {
+   "lecture": "62",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 77번 → 수업 62"
+  },
+  "31": {
+   "lecture": "05",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "정상 뇌파·인공물 = 뇌파"
+  },
+  "32": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "진통제·마취제 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "33": {
+   "lecture": "01",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 79번 → 수업 01"
+  },
+  "34": {
+   "lecture": "64",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "청각 처리·선천성 난청 = Neuro-otology"
+  },
+  "35": {
+   "lecture": "59",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 28번 → 수업 59"
+  },
+  "36": {
+   "lecture": "56",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 66번 → 수업 56"
+  },
+  "37": {
+   "lecture": "01",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "UMN/LMN = 신경학 개요"
+  },
+  "38": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 53,72번 → 수업 30"
+  },
+  "39": {
+   "lecture": "65",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 2번 → 수업 65"
+  },
+  "40": {
+   "lecture": "62",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "척수손상 합병증 = 척수손상의 재활"
+  },
+  "41": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 6,34번 → 수업 31"
+  },
+  "42": {
+   "lecture": "64",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "청각 처리·선천성 난청 = Neuro-otology"
+  },
+  "43": {
+   "lecture": "09",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 68번 → 수업 09"
+  },
+  "44": {
+   "lecture": "14",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌전증 기전·JME = 뇌전증"
+  },
+  "45": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 53,72번 → 수업 30"
+  },
+  "46": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 8번 → 수업 38"
+  },
+  "47": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "진통제·마취제 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "48": {
+   "lecture": "55",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 72번 → 수업 55"
+  },
+  "49": {
+   "lecture": "63",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "삼킴 검사 = 뇌졸중의 재활"
+  },
+  "50": {
+   "lecture": "10",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "선천안진 = Neuro-ophthalmology"
+  },
+  "51": {
+   "lecture": "65",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251203 시험 41번 → 수업 65"
+  },
+  "52": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌농양 = 감염성질환"
+  },
+  "53": {
+   "lecture": "05",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "정상 뇌파·인공물 = 뇌파"
+  },
+  "54": {
+   "lecture": "59",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 125번 → 수업 59"
+  },
+  "55": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 83,65,11번 → 수업 29"
+  },
+  "56": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 23번 → 수업 25"
+  },
+  "57": {
+   "lecture": "28",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 30,32번 → 수업 28"
+  },
+  "58": {
+   "lecture": "47",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 38,40번 → 수업 47"
+  },
+  "59": {
+   "lecture": "58",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "휴지기 fMRI 등 진단법 = 신경재활 총론"
+  },
+  "60": {
+   "lecture": "28",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 83번 → 수업 28"
+  },
+  "61": {
+   "lecture": "47",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 38,40번 → 수업 47"
+  },
+  "62": {
+   "lecture": "22",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "심인성 vs 뇌전증 발작·동영상 발작 = CP 발작/뇌전증"
+  },
+  "63": {
+   "lecture": "12",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 59,60번 → 수업 12"
+  },
+  "64": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 110번 → 수업 31"
+  },
+  "65": {
+   "lecture": "07",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 87번 → 수업 07"
+  },
+  "66": {
+   "lecture": "02",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 37,40번 → 수업 02"
+  },
+  "67": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 57번 → 수업 30"
+  },
+  "68": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 80,16,12,13,14번 → 수업 36"
+  },
+  "69": {
+   "lecture": "12",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 59,60번 → 수업 12"
+  },
+  "70": {
+   "lecture": "46",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 9번 → 수업 46"
+  },
+  "71": {
+   "lecture": "11",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 82번 → 수업 11"
+  },
+  "72": {
+   "lecture": "61",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 144번 → 수업 61"
+  },
+  "73": {
+   "lecture": "22",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "심인성 vs 뇌전증 발작·동영상 발작 = CP 발작/뇌전증"
+  },
+  "74": {
+   "lecture": "35",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 73번 → 수업 35"
+  },
+  "75": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 83,65,11번 → 수업 29"
+  },
+  "76": {
+   "lecture": "02",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 37,40번 → 수업 02"
+  },
+  "77": {
+   "lecture": "61",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251121 시험 18번 → 수업 61"
+  },
+  "78": {
+   "lecture": "13",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 62번 → 수업 13"
+  },
+  "79": {
+   "lecture": "28",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 30,32번 → 수업 28"
+  },
+  "80": {
+   "lecture": "27",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 62번 → 수업 27"
+  },
+  "81": {
+   "lecture": "23",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 27번 → 수업 23"
+  },
+  "82": {
+   "lecture": "15",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "가임기 여성 항뇌전증약 = 뇌전증 증례토의"
+  },
+  "83": {
+   "lecture": "11",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "관념실행증 = 행동신경학"
+  },
+  "84": {
+   "lecture": "07",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251121 시험 65번 → 수업 07"
+  },
+  "85": {
+   "lecture": "35",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 10번 → 수업 35"
+  },
+  "86": {
+   "lecture": "22",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "심인성 vs 뇌전증 발작·동영상 발작 = CP 발작/뇌전증"
+  },
+  "87": {
+   "lecture": "04",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 35,46,41번 → 수업 04"
+  },
+  "88": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 80,16,12,13,14번 → 수업 36"
+  },
+  "89": {
+   "lecture": "42",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 1번 → 수업 42"
+  },
+  "90": {
+   "lecture": "27",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 81,65번 → 수업 27"
+  },
+  "91": {
+   "lecture": "48",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "두통 문진 = CP 두통"
+  },
+  "92": {
+   "lecture": "12",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 55번 → 수업 12"
+  },
+  "93": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 38번 → 수업 30"
+  },
+  "94": {
+   "lecture": "13",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 39번 → 수업 13"
+  },
+  "95": {
+   "lecture": "43",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 16번 → 수업 43"
+  },
+  "96": {
+   "lecture": "04",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 35,46,41번 → 수업 04"
+  },
+  "97": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "곁순환 = 뇌혈관질환(I)"
+  },
+  "98": {
+   "lecture": "27",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 34번 → 수업 27"
+  },
+  "99": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 83,65,11번 → 수업 29"
+  },
+  "100": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 80,16,12,13,14번 → 수업 36"
+  },
+  "101": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 80,16,12,13,14번 → 수업 36"
+  },
+  "102": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 80,16,12,13,14번 → 수업 36"
+  }
+ }
+}
