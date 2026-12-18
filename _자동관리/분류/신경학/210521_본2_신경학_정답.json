@@ -1,0 +1,670 @@
+{
+ "exam": {
+  "id": "210521_본2_신경학_정답",
+  "subject": "신경학",
+  "title": "210521 본2 임상신경과학",
+  "date": "2021-05-21",
+  "year": 2021,
+  "source": "_자동관리/원본/신경학/210521_본2_신경학_정답.pdf"
+ },
+ "questions": {
+  "1": {
+   "lecture": "32",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "이질통 = CP 손발저림/감각이상"
+  },
+  "2": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 2번 → 수업 25"
+  },
+  "3": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 7,9,10,15,16번 → 수업 24"
+  },
+  "4": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 7,9,10,15,16번 → 수업 24"
+  },
+  "5": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 7,9,10,15,16번 → 수업 24"
+  },
+  "6": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 12,11,56번 → 수업 25"
+  },
+  "7": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 12,11,56번 → 수업 25"
+  },
+  "8": {
+   "lecture": "01",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 24,79,84번 → 수업 01"
+  },
+  "9": {
+   "lecture": "18",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 50번 → 수업 18"
+  },
+  "10": {
+   "lecture": "18",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "QSART = 신경생리검사 원리"
+  },
+  "11": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 7,9,10,15,16번 → 수업 24"
+  },
+  "12": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 7,9,10,15,16번 → 수업 24"
+  },
+  "13": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220610 시험 9,40,34,63번 → 수업 33"
+  },
+  "14": {
+   "lecture": "46",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 70번 → 수업 46"
+  },
+  "15": {
+   "lecture": "07",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "MSLT·REM수면행동장애 = 수면장애"
+  },
+  "16": {
+   "lecture": "10",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251121 시험 30번 → 수업 10"
+  },
+  "17": {
+   "lecture": "59",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 47번 → 수업 59"
+  },
+  "18": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "축내 종양·GBM IDH = 뇌종양"
+  },
+  "19": {
+   "lecture": "65",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 37번 → 수업 65"
+  },
+  "20": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 38,45,67,93번 → 수업 30"
+  },
+  "21": {
+   "lecture": "04",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "DWI = 신경영상진단"
+  },
+  "22": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 치료·tPA 합병증·후기 혈전제거·ACA 경색 = 뇌혈관질환(I)(황양하)"
+  },
+  "23": {
+   "lecture": "58",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "LMN 검사·신경망 재조직 = 신경재활 총론"
+  },
+  "24": {
+   "lecture": "56",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 36번 → 수업 56"
+  },
+  "25": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "진통제·마취제 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "26": {
+   "lecture": "01",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 24,79,84번 → 수업 01"
+  },
+  "27": {
+   "lecture": "64",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 42,34번 → 수업 64"
+  },
+  "28": {
+   "lecture": "01",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 24,79,84번 → 수업 01"
+  },
+  "29": {
+   "lecture": "17",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "잠재이분척추·두개골조기유합증 = 소아신경외과"
+  },
+  "30": {
+   "lecture": "05",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "수면 뇌파·뇌전증파 위치 = 뇌파"
+  },
+  "31": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 28,52번 → 수업 49"
+  },
+  "32": {
+   "lecture": "63",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "학습된 비사용 = 뇌졸중의 재활"
+  },
+  "33": {
+   "lecture": "35",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌사 판정 = 신경집중치료"
+  },
+  "34": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 6번 → 수업 31"
+  },
+  "35": {
+   "lecture": "65",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 2번 → 수업 65"
+  },
+  "36": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 38,45,67,93번 → 수업 30"
+  },
+  "37": {
+   "lecture": "58",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "LMN 검사·신경망 재조직 = 신경재활 총론"
+  },
+  "38": {
+   "lecture": "64",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 42,34번 → 수업 64"
+  },
+  "39": {
+   "lecture": "63",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 49번 → 수업 63"
+  },
+  "40": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "이차예방·열공경색 위치·뇌졸중 원인 = 뇌혈관질환(I) 및 증례토의(김용원)"
+  },
+  "41": {
+   "lecture": "04",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 23번 → 수업 04"
+  },
+  "42": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 12,11,56번 → 수업 25"
+  },
+  "43": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 28,52번 → 수업 49"
+  },
+  "44": {
+   "lecture": "59",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 28번 → 수업 59"
+  },
+  "45": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "진통제·마취제 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "46": {
+   "lecture": "05",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "수면 뇌파·뇌전증파 위치 = 뇌파"
+  },
+  "47": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220610 시험 9,40,34,63번 → 수업 33"
+  },
+  "48": {
+   "lecture": "09",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 21,43번 → 수업 09"
+  },
+  "49": {
+   "lecture": "32",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 35번 → 수업 32"
+  },
+  "50": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 2번 → 수업 99"
+  },
+  "51": {
+   "lecture": "17",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "잠재이분척추·두개골조기유합증 = 소아신경외과"
+  },
+  "52": {
+   "lecture": "55",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 48번 → 수업 55"
+  },
+  "53": {
+   "lecture": "10",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 37번 → 수업 10"
+  },
+  "54": {
+   "lecture": "11",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 83번 → 수업 11"
+  },
+  "55": {
+   "lecture": "02",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 66,76번 → 수업 02"
+  },
+  "56": {
+   "lecture": "14",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "첫 발작 후 재발 위험 = 뇌전증"
+  },
+  "57": {
+   "lecture": "19",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 29,55번 → 수업 19"
+  },
+  "58": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 57,83번 → 수업 31"
+  },
+  "59": {
+   "lecture": "47",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 58번 → 수업 47"
+  },
+  "60": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "진성 현기증 = CP 어지럼/현기증"
+  },
+  "61": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220610 시험 9,40,34,63번 → 수업 33"
+  },
+  "62": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 치료·tPA 합병증·후기 혈전제거·ACA 경색 = 뇌혈관질환(I)(황양하)"
+  },
+  "63": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 38,45,67,93번 → 수업 30"
+  },
+  "64": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "이차예방·열공경색 위치·뇌졸중 원인 = 뇌혈관질환(I) 및 증례토의(김용원)"
+  },
+  "65": {
+   "lecture": "09",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 21,43번 → 수업 09"
+  },
+  "66": {
+   "lecture": "35",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 74번 → 수업 35"
+  },
+  "67": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 치료·tPA 합병증·후기 혈전제거·ACA 경색 = 뇌혈관질환(I)(황양하)"
+  },
+  "68": {
+   "lecture": "15",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "SJS 유발 항경련제 = 뇌전증 증례토의"
+  },
+  "69": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "진통제·마취제 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "70": {
+   "lecture": "02",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 66,76번 → 수업 02"
+  },
+  "71": {
+   "lecture": "19",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 29,55번 → 수업 19"
+  },
+  "72": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "ALS 증례 = 말초신경질환"
+  },
+  "73": {
+   "lecture": "09",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251121 시험 57번 → 수업 09"
+  },
+  "74": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "진통제·마취제 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "75": {
+   "lecture": "47",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "CT 혈종 위치 = 두부외상"
+  },
+  "76": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 25번 → 수업 38"
+  },
+  "77": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "축내 종양·GBM IDH = 뇌종양"
+  },
+  "78": {
+   "lecture": "11",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 82번 → 수업 11"
+  },
+  "79": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220610 시험 9,40,34,63번 → 수업 33"
+  },
+  "80": {
+   "lecture": "42",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 1번 → 수업 42"
+  },
+  "81": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "이차예방·열공경색 위치·뇌졸중 원인 = 뇌혈관질환(I) 및 증례토의(김용원)"
+  },
+  "82": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "진통제·마취제 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "83": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 57,83번 → 수업 31"
+  },
+  "84": {
+   "lecture": "07",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "MSLT·REM수면행동장애 = 수면장애"
+  },
+  "85": {
+   "lecture": "23",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 81번 → 수업 23"
+  },
+  "86": {
+   "lecture": "04",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 46번 → 수업 04"
+  },
+  "87": {
+   "lecture": "07",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 105번 → 수업 07"
+  },
+  "88": {
+   "lecture": "27",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "희소돌기아교종 = 중추신경계 종양의 병리"
+  },
+  "89": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "이차예방·열공경색 위치·뇌졸중 원인 = 뇌혈관질환(I) 및 증례토의(김용원)"
+  },
+  "90": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 38,45,67,93번 → 수업 30"
+  },
+  "91": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 치료·tPA 합병증·후기 혈전제거·ACA 경색 = 뇌혈관질환(I)(황양하)"
+  },
+  "92": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 102번 → 수업 36"
+  },
+  "93": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 치료·tPA 합병증·후기 혈전제거·ACA 경색 = 뇌혈관질환(I)(황양하)"
+  },
+  "94": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "이차예방·열공경색 위치·뇌졸중 원인 = 뇌혈관질환(I) 및 증례토의(김용원)"
+  }
+ }
+}
