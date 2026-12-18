@@ -58,12 +58,14 @@ jobs:
 
       - name: 바뀌었으면 저장
         if: github.event.inputs.test == '' || github.event.inputs.test == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          python3 _자동관리/tools/check_private.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A 학습자료 자료실 _자동관리/필야
           if git diff --cached --quiet; then echo "새 필기본 없음"; exit 0; fi
+          python3 _자동관리/tools/check_private.py      # 올릴 게 있을 때만 (저장소 규칙 1)
           git commit -q -m "필야 필기본 ${{ steps.run.outputs.added }}개 가져옴"
           for i in 1 2 3 4; do
             git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
