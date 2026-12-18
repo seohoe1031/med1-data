@@ -1,0 +1,628 @@
+{
+ "exam": {
+  "id": "200529_본2_신경학_정답",
+  "subject": "신경학",
+  "title": "200529 본2 임상신경과학",
+  "date": "2020-05-29",
+  "year": 2020,
+  "source": "_자동관리/원본/신경학/200529_본2_신경학_정답.pdf"
+ },
+ "questions": {
+  "1": {
+   "lecture": "35",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 85번 → 수업 35"
+  },
+  "2": {
+   "lecture": "14",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 3번 → 수업 14"
+  },
+  "3": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌종양 역학·치료(테모졸로마이드)·수술 목적 = 뇌종양"
+  },
+  "4": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 31,43번 → 수업 49"
+  },
+  "5": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "중증근무력증 검사·근긴장증 유전자 = 근육병, 신경-근육 접합부 질환"
+  },
+  "6": {
+   "lecture": "04",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 41,21번 → 수업 04"
+  },
+  "7": {
+   "lecture": "59",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 17,44번 → 수업 59"
+  },
+  "8": {
+   "lecture": "63",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 39번 → 수업 63"
+  },
+  "9": {
+   "lecture": "05",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 31번 → 수업 05"
+  },
+  "10": {
+   "lecture": "55",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 52번 → 수업 55"
+  },
+  "11": {
+   "lecture": "09",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251121 시험 57번 → 수업 09"
+  },
+  "12": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 64,64,81,94번 → 수업 29"
+  },
+  "13": {
+   "lecture": "17",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "잠재이분척추·두개골조기유합증 = 소아신경외과"
+  },
+  "14": {
+   "lecture": "44",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "비파열 동맥류 치료(ISUIA)·지주막하출혈 = 뇌혈관질환(박재찬)"
+  },
+  "15": {
+   "lecture": "65",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 19번 → 수업 65"
+  },
+  "16": {
+   "lecture": "58",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "신경재활 효과 증명 방법 = 신경재활 총론"
+  },
+  "17": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "전신마취제 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "18": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 14번 → 수업 99"
+  },
+  "19": {
+   "lecture": "05",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌파 몽타주 = 뇌파"
+  },
+  "20": {
+   "lecture": "47",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 59,75번 → 수업 47"
+  },
+  "21": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 45,50번 → 수업 99"
+  },
+  "22": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 45,50번 → 수업 99"
+  },
+  "23": {
+   "lecture": "65",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "전이성 척추종양 = 척수종양"
+  },
+  "24": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 18번 → 수업 31"
+  },
+  "25": {
+   "lecture": "46",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "감금증후군 등 의식 상태 = CP 혼수"
+  },
+  "26": {
+   "lecture": "44",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "비파열 동맥류 치료(ISUIA)·지주막하출혈 = 뇌혈관질환(박재찬)"
+  },
+  "27": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 34,43번 → 수업 24"
+  },
+  "28": {
+   "lecture": "14",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "측두엽 뇌전증 = 뇌전증"
+  },
+  "29": {
+   "lecture": "59",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 17,44번 → 수업 59"
+  },
+  "30": {
+   "lecture": "17",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "잠재이분척추·두개골조기유합증 = 소아신경외과"
+  },
+  "31": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 31,43번 → 수업 49"
+  },
+  "32": {
+   "lecture": "09",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 48,73번 → 수업 09"
+  },
+  "33": {
+   "lecture": "56",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 66번 → 수업 56"
+  },
+  "34": {
+   "lecture": "62",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "욕창 등급 = 척수손상의 재활"
+  },
+  "35": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 64,64,81,94번 → 수업 29"
+  },
+  "36": {
+   "lecture": "01",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "UMN/LMN = 신경학 개요"
+  },
+  "37": {
+   "lecture": "04",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 영상 = 신경영상진단"
+  },
+  "38": {
+   "lecture": "04",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 41,21번 → 수업 04"
+  },
+  "39": {
+   "lecture": "22",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "동영상 발작·가성발작 감별 = CP 발작/뇌전증"
+  },
+  "40": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "중증근무력증 검사·근긴장증 유전자 = 근육병, 신경-근육 접합부 질환"
+  },
+  "41": {
+   "lecture": "22",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "동영상 발작·가성발작 감별 = CP 발작/뇌전증"
+  },
+  "42": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 76번 → 수업 38"
+  },
+  "43": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "전신마취제 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "44": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 치료(tPA·혈전제거)·혈관 영역·연수경색·반음영 = 뇌혈관질환(I)(황양하)"
+  },
+  "45": {
+   "lecture": "11",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 54번 → 수업 11"
+  },
+  "46": {
+   "lecture": "02",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 55,70번 → 수업 02"
+  },
+  "47": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌종양 역학·치료(테모졸로마이드)·수술 목적 = 뇌종양"
+  },
+  "48": {
+   "lecture": "09",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 43번 → 수업 09"
+  },
+  "49": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌종양 역학·치료(테모졸로마이드)·수술 목적 = 뇌종양"
+  },
+  "50": {
+   "lecture": "15",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 11,12,13,12,13번 → 수업 15"
+  },
+  "51": {
+   "lecture": "19",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "시신경척수염·다발성경화증 = 탈수초성 질환"
+  },
+  "52": {
+   "lecture": "47",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 59,75번 → 수업 47"
+  },
+  "53": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 치료(tPA·혈전제거)·혈관 영역·연수경색·반음영 = 뇌혈관질환(I)(황양하)"
+  },
+  "54": {
+   "lecture": "02",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 55,70번 → 수업 02"
+  },
+  "55": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221125 시험 8번 → 수업 38"
+  },
+  "56": {
+   "lecture": "22",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "동영상 발작·가성발작 감별 = CP 발작/뇌전증"
+  },
+  "57": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "전신마취제 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "58": {
+   "lecture": "09",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 48,73번 → 수업 09"
+  },
+  "59": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 치료(tPA·혈전제거)·혈관 영역·연수경색·반음영 = 뇌혈관질환(I)(황양하)"
+  },
+  "60": {
+   "lecture": "11",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 71번 → 수업 11"
+  },
+  "61": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 13,14번 → 수업 25"
+  },
+  "62": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 67번 → 수업 36"
+  },
+  "63": {
+   "lecture": "07",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 65번 → 수업 07"
+  },
+  "64": {
+   "lecture": "15",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 11,12,13,12,13번 → 수업 15"
+  },
+  "65": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 치료(tPA·혈전제거)·혈관 영역·연수경색·반음영 = 뇌혈관질환(I)(황양하)"
+  },
+  "66": {
+   "lecture": "07",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 84번 → 수업 07"
+  },
+  "67": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 13,14번 → 수업 25"
+  },
+  "68": {
+   "lecture": "15",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 11,12,13,12,13번 → 수업 15"
+  },
+  "69": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌 소혈관질환 = 뇌혈관질환(I) 및 증례토의(김용원)"
+  },
+  "70": {
+   "lecture": "15",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 11,12,13,12,13번 → 수업 15"
+  },
+  "71": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 6번 → 수업 25"
+  },
+  "72": {
+   "lecture": "32",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "손목굴증후군 = CP 손발저림/감각이상"
+  },
+  "73": {
+   "lecture": "15",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 11,12,13,12,13번 → 수업 15"
+  },
+  "74": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 64,64,81,94번 → 수업 29"
+  },
+  "75": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231117 시험 2번 → 수업 25"
+  },
+  "76": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 치료(tPA·혈전제거)·혈관 영역·연수경색·반음영 = 뇌혈관질환(I)(황양하)"
+  },
+  "77": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 4,5번 → 수업 24"
+  },
+  "78": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 91,93번 → 수업 36"
+  },
+  "79": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 치료(tPA·혈전제거)·혈관 영역·연수경색·반음영 = 뇌혈관질환(I)(황양하)"
+  },
+  "80": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 4,5번 → 수업 24"
+  },
+  "81": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 64,64,81,94번 → 수업 29"
+  },
+  "82": {
+   "lecture": "01",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 8번 → 수업 01"
+  },
+  "83": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 91,93번 → 수업 36"
+  },
+  "84": {
+   "lecture": "18",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 50번 → 수업 18"
+  },
+  "85": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 뇌경색 치료(tPA·혈전제거)·혈관 영역·연수경색·반음영 = 뇌혈관질환(I)(황양하)"
+  },
+  "86": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 34,43번 → 수업 24"
+  },
+  "87": {
+   "lecture": "19",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "시신경척수염·다발성경화증 = 탈수초성 질환"
+  },
+  "88": {
+   "lecture": "32",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 1번 → 수업 32"
+  }
+ }
+}

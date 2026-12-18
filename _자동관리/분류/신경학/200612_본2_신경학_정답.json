@@ -1,0 +1,768 @@
+{
+ "exam": {
+  "id": "200612_본2_신경학_정답",
+  "subject": "신경학",
+  "title": "200612 본2 임상신경과학",
+  "date": "2020-06-12",
+  "year": 2020,
+  "source": "_자동관리/원본/신경학/200612_본2_신경학_정답.pdf"
+ },
+ "questions": {
+  "1": {
+   "lecture": "62",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "척수손상 ASIA 분류·합병증 = 척수손상의 재활"
+  },
+  "2": {
+   "lecture": "62",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "척수손상 ASIA 분류·합병증 = 척수손상의 재활"
+  },
+  "3": {
+   "lecture": "67",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 90,89번 → 수업 67"
+  },
+  "4": {
+   "lecture": "67",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 90,89번 → 수업 67"
+  },
+  "5": {
+   "lecture": "61",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 82,81번 → 수업 61"
+  },
+  "6": {
+   "lecture": "61",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 82,81번 → 수업 61"
+  },
+  "7": {
+   "lecture": "48",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 143번 → 수업 48"
+  },
+  "8": {
+   "lecture": "43",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 16번 → 수업 43"
+  },
+  "9": {
+   "lecture": "64",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 27번 → 수업 64"
+  },
+  "10": {
+   "lecture": "64",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 7번 → 수업 64"
+  },
+  "11": {
+   "lecture": "54",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 1번 → 수업 54"
+  },
+  "12": {
+   "lecture": "54",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 10번 → 수업 54"
+  },
+  "13": {
+   "lecture": "10",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 16번 → 수업 10"
+  },
+  "14": {
+   "lecture": "10",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "선천안진 = Neuro-ophthalmology"
+  },
+  "15": {
+   "lecture": "44",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 85,53,54,56번 → 수업 44"
+  },
+  "16": {
+   "lecture": "46",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 86,67,68,69번 → 수업 46"
+  },
+  "17": {
+   "lecture": "37",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 83번 → 수업 37"
+  },
+  "18": {
+   "lecture": "37",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 40번 → 수업 37"
+  },
+  "19": {
+   "lecture": "46",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 86,67,68,69번 → 수업 46"
+  },
+  "20": {
+   "lecture": "46",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 86,67,68,69번 → 수업 46"
+  },
+  "21": {
+   "lecture": "46",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 86,67,68,69번 → 수업 46"
+  },
+  "22": {
+   "lecture": "47",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 70번 → 수업 47"
+  },
+  "23": {
+   "lecture": "51",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 91,92번 → 수업 51"
+  },
+  "24": {
+   "lecture": "51",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 91,92번 → 수업 51"
+  },
+  "25": {
+   "lecture": "51",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "파킨슨병 off 시기 구제약(영문 약리) = 항파킨슨병 약물"
+  },
+  "26": {
+   "lecture": "51",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "파킨슨병 off 시기 구제약(영문 약리) = 항파킨슨병 약물"
+  },
+  "27": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 66,65,63,64번 → 수업 38"
+  },
+  "28": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 66,65,63,64번 → 수업 38"
+  },
+  "29": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 66,65,63,64번 → 수업 38"
+  },
+  "30": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 66,65,63,64번 → 수업 38"
+  },
+  "31": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "WHO 2등급 별아교세포종·수막종 재발 인자·소뇌교각 종양 = 뇌종양"
+  },
+  "32": {
+   "lecture": "37",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "교모세포종 치료 계획(방사선·항암) = 중추신경계종양의 방사선치료"
+  },
+  "33": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "WHO 2등급 별아교세포종·수막종 재발 인자·소뇌교각 종양 = 뇌종양"
+  },
+  "34": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "WHO 2등급 별아교세포종·수막종 재발 인자·소뇌교각 종양 = 뇌종양"
+  },
+  "35": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251203 시험 35,26번 → 수업 66"
+  },
+  "36": {
+   "lecture": "52",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220610 시험 18번 → 수업 52"
+  },
+  "37": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220610 시험 44번 → 수업 66"
+  },
+  "38": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 50,52번 → 수업 66"
+  },
+  "39": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 251203 시험 35,26번 → 수업 66"
+  },
+  "40": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 50,52번 → 수업 66"
+  },
+  "41": {
+   "lecture": "12",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 5,6,9번 → 수업 12"
+  },
+  "42": {
+   "lecture": "12",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 5,6,9번 → 수업 12"
+  },
+  "43": {
+   "lecture": "13",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 7,8,10번 → 수업 13"
+  },
+  "44": {
+   "lecture": "13",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 7,8,10번 → 수업 13"
+  },
+  "45": {
+   "lecture": "12",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 5,6,9번 → 수업 12"
+  },
+  "46": {
+   "lecture": "13",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 7,8,10번 → 수업 13"
+  },
+  "47": {
+   "lecture": "03",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "정위수술·삼차신경통 수술 = 기능신경 외과학"
+  },
+  "48": {
+   "lecture": "48",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 두통 감별(지주막하출혈·저뇌압 두통) = CP 두통"
+  },
+  "49": {
+   "lecture": "48",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 두통 감별(지주막하출혈·저뇌압 두통) = CP 두통"
+  },
+  "50": {
+   "lecture": "03",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "정위수술·삼차신경통 수술 = 기능신경 외과학"
+  },
+  "51": {
+   "lecture": "43",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "편두통·군발두통 증례와 치료 = 두통 증례토의"
+  },
+  "52": {
+   "lecture": "03",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 71,72번 → 수업 03"
+  },
+  "53": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌수막염 진찰·크립토코쿠스 수막염 = 감염성질환"
+  },
+  "54": {
+   "lecture": "03",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 71,72번 → 수업 03"
+  },
+  "55": {
+   "lecture": "43",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "편두통·군발두통 증례와 치료 = 두통 증례토의"
+  },
+  "56": {
+   "lecture": "48",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 두통 감별(지주막하출혈·저뇌압 두통) = CP 두통"
+  },
+  "57": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 15번 → 수업 49"
+  },
+  "58": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌수막염 진찰·크립토코쿠스 수막염 = 감염성질환"
+  },
+  "59": {
+   "lecture": "50",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "삼투성 탈수초 증후군·실신 = 독성 및 대사성 질환, 실신"
+  },
+  "60": {
+   "lecture": "50",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 17,19번 → 수업 50"
+  },
+  "61": {
+   "lecture": "50",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 17,19번 → 수업 50"
+  },
+  "62": {
+   "lecture": "50",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "삼투성 탈수초 증후군·실신 = 독성 및 대사성 질환, 실신"
+  },
+  "63": {
+   "lecture": "06",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 33,34,33번 → 수업 06"
+  },
+  "64": {
+   "lecture": "21",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220610 시험 55번 → 수업 21"
+  },
+  "65": {
+   "lecture": "55",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 221223 시험 63번 → 수업 55"
+  },
+  "66": {
+   "lecture": "11",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "해마 병변 증상 = 행동신경학"
+  },
+  "67": {
+   "lecture": "06",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 33,34,33번 → 수업 06"
+  },
+  "68": {
+   "lecture": "06",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 33,34,33번 → 수업 06"
+  },
+  "69": {
+   "lecture": "55",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 32번 → 수업 55"
+  },
+  "70": {
+   "lecture": "56",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 31번 → 수업 56"
+  },
+  "71": {
+   "lecture": "08",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220610 시험 17번 → 수업 08"
+  },
+  "72": {
+   "lecture": "06",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "경도인지장애 증례 = 치매 증례토의 Ⅰ"
+  },
+  "73": {
+   "lecture": "35",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 66번 → 수업 35"
+  },
+  "74": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 20,63번 → 수업 30"
+  },
+  "75": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220527 시험 45번 → 수업 30"
+  },
+  "76": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 20,63번 → 수업 30"
+  },
+  "77": {
+   "lecture": "44",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 85,53,54,56번 → 수업 44"
+  },
+  "78": {
+   "lecture": "44",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 85,53,54,56번 → 수업 44"
+  },
+  "79": {
+   "lecture": "45",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 55,58번 → 수업 45"
+  },
+  "80": {
+   "lecture": "44",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 85,53,54,56번 → 수업 44"
+  },
+  "81": {
+   "lecture": "23",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 22번 → 수업 23"
+  },
+  "82": {
+   "lecture": "45",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 55,58번 → 수업 45"
+  },
+  "83": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 61,47,13,47번 → 수업 33"
+  },
+  "84": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 61,47,13,47번 → 수업 33"
+  },
+  "85": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "근생검 소견 = 말초신경 및 근육질환 병리"
+  },
+  "86": {
+   "lecture": "27",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "모양세포성 별아교세포종 병리 = 중추신경계 종양의 병리"
+  },
+  "87": {
+   "lecture": "34",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "아밀로이드 판·탈수초(PML)·신경세포 병리 = 퇴행성 및 탈수초성질환의 병리"
+  },
+  "88": {
+   "lecture": "28",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "면역저하자 진균 감염 병리 = 중추신경계 감염의 병리"
+  },
+  "89": {
+   "lecture": "34",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "아밀로이드 판·탈수초(PML)·신경세포 병리 = 퇴행성 및 탈수초성질환의 병리"
+  },
+  "90": {
+   "lecture": "34",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 40번 → 수업 34"
+  },
+  "91": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 61,47,13,47번 → 수업 33"
+  },
+  "92": {
+   "lecture": "34",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "아밀로이드 판·탈수초(PML)·신경세포 병리 = 퇴행성 및 탈수초성질환의 병리"
+  },
+  "93": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210521 시험 61,47,13,47번 → 수업 33"
+  },
+  "94": {
+   "lecture": "27",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 41번 → 수업 27"
+  },
+  "95": {
+   "lecture": "21",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 23,24,25,26번 → 수업 21"
+  },
+  "96": {
+   "lecture": "21",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 23,24,25,26번 → 수업 21"
+  },
+  "97": {
+   "lecture": "21",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 23,24,25,26번 → 수업 21"
+  },
+  "98": {
+   "lecture": "21",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 23,24,25,26번 → 수업 21"
+  },
+  "99": {
+   "lecture": "21",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "알코올성 소뇌변성 보행장애 = 인지기능장애 및 보행장애"
+  },
+  "100": {
+   "lecture": "39",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 241231 시험 122번 → 수업 39"
+  },
+  "101": {
+   "lecture": "41",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220610 시험 53,53,60번 → 수업 41"
+  },
+  "102": {
+   "lecture": "41",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220610 시험 53,53,60번 → 수업 41"
+  },
+  "103": {
+   "lecture": "41",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 220610 시험 53,53,60번 → 수업 41"
+  },
+  "104": {
+   "lecture": "41",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 210611 시험 29번 → 수업 41"
+  },
+  "105": {
+   "lecture": "39",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 53,53,53,53번 → 수업 39"
+  },
+  "106": {
+   "lecture": "39",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 53,53,53,53번 → 수업 39"
+  },
+  "107": {
+   "lecture": "39",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 53,53,53,53번 → 수업 39"
+  },
+  "108": {
+   "lecture": "39",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "같은(비슷한) 문제가 231130 시험 53,53,53,53번 → 수업 39"
+  }
+ }
+}
