@@ -1,0 +1,530 @@
+{
+ "exam": {
+  "id": "221223_본1_신경학_정답",
+  "subject": "신경학",
+  "title": "221223 본1 신경학",
+  "date": "2022-12-23",
+  "year": 2022,
+  "source": "_자동관리/원본/신경학/221223_본1_신경학_정답.pdf"
+ },
+ "questions": {
+  "1": {
+   "lecture": "42",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "군발두통 치료·긴장형 두통 예방 = 두통"
+  },
+  "2": {
+   "lecture": "65",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "척수종양 MRI·SINS = 척수종양"
+  },
+  "3": {
+   "lecture": "40",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "파킨슨병 증례·이상운동 동영상 = 운동장애 증례토의"
+  },
+  "4": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "근육 병리 사진(원인 감별·피부근염)"
+  },
+  "5": {
+   "lecture": "47",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "외상 CT·Battle sign·외상 후 동공 = 두부외상"
+  },
+  "6": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌종양 원인·NF2·GBM·수막종 = 뇌종양"
+  },
+  "7": {
+   "lecture": "64",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "청력도·청력 역치·소뇌교각 해부 = Neuro-otology"
+  },
+  "8": {
+   "lecture": "52",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "영아연축·신경섬유종증·Sturge-Weber = 선천성기형(발달기형)"
+  },
+  "9": {
+   "lecture": "61",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "전이암·수술 후 GBM·수막종 Simpson·뇌하수체 선종/졸중 = 뇌종양 증례토의(박기수)"
+  },
+  "10": {
+   "lecture": "21",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "정상압수두증 보행 = 인지기능장애 및 보행장애"
+  },
+  "11": {
+   "lecture": "67",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "GMFCS = 소아재활"
+  },
+  "12": {
+   "lecture": "44",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "모야모야·고혈압성 뇌출혈·비파열 동맥류 치료 = 뇌혈관질환(박재찬)"
+  },
+  "13": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "Ewald 법칙·급성 어지럼 감별 = CP 어지럼/현기증"
+  },
+  "14": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "진통제(마약성·NSAID) 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "15": {
+   "lecture": "53",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "불완전 척수손상·척추 손상 기전 = 척추외상"
+  },
+  "16": {
+   "lecture": "43",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "조짐편두통 예방 = 두통 증례토의"
+  },
+  "17": {
+   "lecture": "54",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "ATN 바이오마커 PET·도파민 운반체 영상 = 신경핵의학"
+  },
+  "18": {
+   "lecture": "48",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "갑작스러운 두통·SAH 수두증 = CP 두통"
+  },
+  "19": {
+   "lecture": "52",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "영아연축·신경섬유종증·Sturge-Weber = 선천성기형(발달기형)"
+  },
+  "20": {
+   "lecture": "48",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "갑작스러운 두통·SAH 수두증 = CP 두통"
+  },
+  "21": {
+   "lecture": "35",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "TCD·ICP = 신경집중치료"
+  },
+  "22": {
+   "lecture": "42",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "군발두통 치료·긴장형 두통 예방 = 두통"
+  },
+  "23": {
+   "lecture": "34",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "MS·ADEM 병리 = 퇴행성 및 탈수초성질환의 병리"
+  },
+  "24": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "진통제(마약성·NSAID) 약리 — 지금 수업 목록에 해당 수업 없음"
+  },
+  "25": {
+   "lecture": "06",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "알츠하이머 증례 = 치매 증례토의 I"
+  },
+  "26": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "Ewald 법칙·급성 어지럼 감별 = CP 어지럼/현기증"
+  },
+  "27": {
+   "lecture": "41",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "본태성 떨림·소뇌 떨림 = CP 떨림"
+  },
+  "28": {
+   "lecture": "37",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "DIPG·GBM 방사선치료 = 중추신경계종양의 방사선치료"
+  },
+  "29": {
+   "lecture": "53",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "불완전 척수손상·척추 손상 기전 = 척추외상"
+  },
+  "30": {
+   "lecture": "44",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "모야모야·고혈압성 뇌출혈·비파열 동맥류 치료 = 뇌혈관질환(박재찬)"
+  },
+  "31": {
+   "lecture": "47",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "외상 CT·Battle sign·외상 후 동공 = 두부외상"
+  },
+  "32": {
+   "lecture": "65",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "척수종양 MRI·SINS = 척수종양"
+  },
+  "33": {
+   "lecture": "54",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "ATN 바이오마커 PET·도파민 운반체 영상 = 신경핵의학"
+  },
+  "34": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌종양 원인·NF2·GBM·수막종 = 뇌종양"
+  },
+  "35": {
+   "lecture": "64",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "청력도·청력 역치·소뇌교각 해부 = Neuro-otology"
+  },
+  "36": {
+   "lecture": "37",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "DIPG·GBM 방사선치료 = 중추신경계종양의 방사선치료"
+  },
+  "37": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "소아 결신발작·발달 이정표·반사·소아 중증근무력증 = 소아신경학"
+  },
+  "38": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "IIH 치료 = 뇌압"
+  },
+  "39": {
+   "lecture": "13",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "요추관 협착증 증상"
+  },
+  "40": {
+   "lecture": "33",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "근육 병리 사진(원인 감별·피부근염)"
+  },
+  "41": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌종양 원인·NF2·GBM·수막종 = 뇌종양"
+  },
+  "42": {
+   "lecture": "51",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "도파민 작용제·레보도파 = 항파킨슨병 약물"
+  },
+  "43": {
+   "lecture": "55",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "전두측두치매·레비소체치매 = 치매 증례토의 II"
+  },
+  "44": {
+   "lecture": "46",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "통증 자극 자세 = CP 혼수"
+  },
+  "45": {
+   "lecture": "52",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "영아연축·신경섬유종증·Sturge-Weber = 선천성기형(발달기형)"
+  },
+  "46": {
+   "lecture": "45",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "악성 MCA 경색·SAH 원인·운동 중 두통 = 뇌혈관질환 증례토의"
+  },
+  "47": {
+   "lecture": "41",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "본태성 떨림·소뇌 떨림 = CP 떨림"
+  },
+  "48": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "HSV 뇌염·뇌농양 = 감염성질환"
+  },
+  "49": {
+   "lecture": "61",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "전이암·수술 후 GBM·수막종 Simpson·뇌하수체 선종/졸중 = 뇌종양 증례토의(박기수)"
+  },
+  "50": {
+   "lecture": "39",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "이상운동 동영상·흑색질 = 운동장애"
+  },
+  "51": {
+   "lecture": "47",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "외상 CT·Battle sign·외상 후 동공 = 두부외상"
+  },
+  "52": {
+   "lecture": "51",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "도파민 작용제·레보도파 = 항파킨슨병 약물"
+  },
+  "53": {
+   "lecture": "56",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "혈관성치매 감별 = CP 기억력저하"
+  },
+  "54": {
+   "lecture": "49",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "HSV 뇌염·뇌농양 = 감염성질환"
+  },
+  "55": {
+   "lecture": "12",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "경추 신경근병증 = 수핵탈출증"
+  },
+  "56": {
+   "lecture": "44",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "모야모야·고혈압성 뇌출혈·비파열 동맥류 치료 = 뇌혈관질환(박재찬)"
+  },
+  "57": {
+   "lecture": "34",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "MS·ADEM 병리 = 퇴행성 및 탈수초성질환의 병리"
+  },
+  "58": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "소아 결신발작·발달 이정표·반사·소아 중증근무력증 = 소아신경학"
+  },
+  "59": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "소아 결신발작·발달 이정표·반사·소아 중증근무력증 = 소아신경학"
+  },
+  "60": {
+   "lecture": "50",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "갑상선중독 주기마비·배뇨실신 = 독성 및 대사성 질환, 실신"
+  },
+  "61": {
+   "lecture": "45",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "악성 MCA 경색·SAH 원인·운동 중 두통 = 뇌혈관질환 증례토의"
+  },
+  "62": {
+   "lecture": "27",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "희소돌기아교종 병리(IDH·1p/19q) = 중추신경계 종양의 병리"
+  },
+  "63": {
+   "lecture": "55",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "전두측두치매·레비소체치매 = 치매 증례토의 II"
+  },
+  "64": {
+   "lecture": "40",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "파킨슨병 증례·이상운동 동영상 = 운동장애 증례토의"
+  },
+  "65": {
+   "lecture": "66",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "소아 결신발작·발달 이정표·반사·소아 중증근무력증 = 소아신경학"
+  },
+  "66": {
+   "lecture": "64",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "청력도·청력 역치·소뇌교각 해부 = Neuro-otology"
+  },
+  "67": {
+   "lecture": "39",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "이상운동 동영상·흑색질 = 운동장애"
+  },
+  "68": {
+   "lecture": "45",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "악성 MCA 경색·SAH 원인·운동 중 두통 = 뇌혈관질환 증례토의"
+  },
+  "69": {
+   "lecture": "11",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "의미변이 원발진행실어증 = 행동신경학"
+  },
+  "70": {
+   "lecture": "50",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "갑상선중독 주기마비·배뇨실신 = 독성 및 대사성 질환, 실신"
+  },
+  "71": {
+   "lecture": "61",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "전이암·수술 후 GBM·수막종 Simpson·뇌하수체 선종/졸중 = 뇌종양 증례토의(박기수)"
+  },
+  "72": {
+   "lecture": "61",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "전이암·수술 후 GBM·수막종 Simpson·뇌하수체 선종/졸중 = 뇌종양 증례토의(박기수)"
+  },
+  "73": {
+   "lecture": "31",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "청신경초종 치료 = 뇌종양"
+  },
+  "74": {
+   "lecture": "61",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "전이암·수술 후 GBM·수막종 Simpson·뇌하수체 선종/졸중 = 뇌종양 증례토의(박기수)"
+  }
+ }
+}

@@ -1,0 +1,628 @@
+{
+ "exam": {
+  "id": "221125_본1_신경학_정답",
+  "subject": "신경학",
+  "title": "221125 본1 신경학",
+  "date": "2022-11-25",
+  "year": 2022,
+  "source": "_자동관리/원본/신경학/221125_본1_신경학_정답.pdf"
+ },
+ "questions": {
+  "1": {
+   "lecture": "63",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "욕창 등급 = 뇌졸중의 재활(필기 욕창)"
+  },
+  "2": {
+   "lecture": "01",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "신경 경로·병변 위치 찾기 = 신경학 개요"
+  },
+  "3": {
+   "lecture": "14",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌전증 역학·약물"
+  },
+  "4": {
+   "lecture": "22",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "첫 발작 검사·동영상 발작 = CP 발작/뇌전증"
+  },
+  "5": {
+   "lecture": "22",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "첫 발작 검사·동영상 발작 = CP 발작/뇌전증"
+  },
+  "6": {
+   "lecture": "22",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "첫 발작 검사·동영상 발작 = CP 발작/뇌전증"
+  },
+  "7": {
+   "lecture": "64",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "BPPV 진찰 = Neuro-otology"
+  },
+  "8": {
+   "lecture": "38",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 지속성 어지럼 감별 = CP 어지럼/현기증"
+  },
+  "9": {
+   "lecture": "46",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "의식장애 응급처치 = CP 혼수"
+  },
+  "10": {
+   "lecture": "35",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌사 판정 = 신경집중치료"
+  },
+  "11": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌졸중 원인 분류·ASPECTS·급성기 치료 = 뇌혈관질환(I) 및 증례토의(김용원)"
+  },
+  "12": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "연수경색·경동맥내막절제술·tPA 금기·뇌졸중 역학 = 뇌혈관질환(I)(황양하)"
+  },
+  "13": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "연수경색·경동맥내막절제술·tPA 금기·뇌졸중 역학 = 뇌혈관질환(I)(황양하)"
+  },
+  "14": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "연수경색·경동맥내막절제술·tPA 금기·뇌졸중 역학 = 뇌혈관질환(I)(황양하)"
+  },
+  "15": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌졸중 원인 분류·ASPECTS·급성기 치료 = 뇌혈관질환(I) 및 증례토의(김용원)"
+  },
+  "16": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "연수경색·경동맥내막절제술·tPA 금기·뇌졸중 역학 = 뇌혈관질환(I)(황양하)"
+  },
+  "17": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "마취제(국소·전신) — 지금 신경학 수업 목록에 해당 수업 없음"
+  },
+  "18": {
+   "lecture": "99",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "마취제(국소·전신) — 지금 신경학 수업 목록에 해당 수업 없음"
+  },
+  "19": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "Miller-Fisher·요골신경마비·GBS 항체·CMT = 말초신경질환"
+  },
+  "20": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "근긴장디스트로피·봉입체근염·피부근염 = 근육병"
+  },
+  "21": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "근긴장디스트로피·봉입체근염·피부근염 = 근육병"
+  },
+  "22": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "Miller-Fisher·요골신경마비·GBS 항체·CMT = 말초신경질환"
+  },
+  "23": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "Miller-Fisher·요골신경마비·GBS 항체·CMT = 말초신경질환"
+  },
+  "24": {
+   "lecture": "01",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "신경 경로·병변 위치 찾기 = 신경학 개요"
+  },
+  "25": {
+   "lecture": "24",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "근긴장디스트로피·봉입체근염·피부근염 = 근육병"
+  },
+  "26": {
+   "lecture": "26",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "CIDP 치료 = 말초신경 및 근육병 증례토의"
+  },
+  "27": {
+   "lecture": "18",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "신경전도검사 대상 신경 = 신경생리검사 원리"
+  },
+  "28": {
+   "lecture": "25",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "Miller-Fisher·요골신경마비·GBS 항체·CMT = 말초신경질환"
+  },
+  "29": {
+   "lecture": "27",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "종양 병리 사진·분자경로"
+  },
+  "30": {
+   "lecture": "28",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "태아 뇌 감염·수막염·감염 경로 병리"
+  },
+  "31": {
+   "lecture": "28",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "태아 뇌 감염·수막염·감염 경로 병리"
+  },
+  "32": {
+   "lecture": "28",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "태아 뇌 감염·수막염·감염 경로 병리"
+  },
+  "33": {
+   "lecture": "27",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "종양 병리 사진·분자경로"
+  },
+  "34": {
+   "lecture": "27",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "종양 병리 사진·분자경로"
+  },
+  "35": {
+   "lecture": "04",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "조영증강·뇌종양 MRI·혈관 영상 = 신경영상진단"
+  },
+  "36": {
+   "lecture": "02",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "감마나이프"
+  },
+  "37": {
+   "lecture": "02",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "감마나이프"
+  },
+  "38": {
+   "lecture": "47",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "외상성 경막하/경막외 혈종 CT = 두부외상"
+  },
+  "39": {
+   "lecture": "03",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌심부자극술·반측성 안면연축·미세혈관감압술 = 기능신경외과"
+  },
+  "40": {
+   "lecture": "47",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "외상성 경막하/경막외 혈종 CT = 두부외상"
+  },
+  "41": {
+   "lecture": "04",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "조영증강·뇌종양 MRI·혈관 영상 = 신경영상진단"
+  },
+  "42": {
+   "lecture": "03",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌심부자극술·반측성 안면연축·미세혈관감압술 = 기능신경외과"
+  },
+  "43": {
+   "lecture": "03",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌심부자극술·반측성 안면연축·미세혈관감압술 = 기능신경외과"
+  },
+  "44": {
+   "lecture": "23",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "TFCA 혈관 해부 = 뇌혈관조영술"
+  },
+  "45": {
+   "lecture": "03",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌심부자극술·반측성 안면연축·미세혈관감압술 = 기능신경외과"
+  },
+  "46": {
+   "lecture": "04",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "조영증강·뇌종양 MRI·혈관 영상 = 신경영상진단"
+  },
+  "47": {
+   "lecture": "59",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "수두증 MRI·정상압수두증 = 노인신경외과학"
+  },
+  "48": {
+   "lecture": "59",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "수두증 MRI·정상압수두증 = 노인신경외과학"
+  },
+  "49": {
+   "lecture": "08",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "섬망·치매 원인 = 치매 및 퇴행성 뇌신경질환"
+  },
+  "50": {
+   "lecture": "08",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "섬망·치매 원인 = 치매 및 퇴행성 뇌신경질환"
+  },
+  "51": {
+   "lecture": "09",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "수면무호흡 = CP 수면장애"
+  },
+  "52": {
+   "lecture": "07",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "불면증·하지불안·기면증 = 수면장애"
+  },
+  "53": {
+   "lecture": "07",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "불면증·하지불안·기면증 = 수면장애"
+  },
+  "54": {
+   "lecture": "07",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "불면증·하지불안·기면증 = 수면장애"
+  },
+  "55": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "CPP·뇌탈출·mannitol = 뇌압"
+  },
+  "56": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "CPP·뇌탈출·mannitol = 뇌압"
+  },
+  "57": {
+   "lecture": "30",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "CPP·뇌탈출·mannitol = 뇌압"
+  },
+  "58": {
+   "lecture": "35",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌사 판정 = 신경집중치료"
+  },
+  "59": {
+   "lecture": "12",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "추간판 탈출증"
+  },
+  "60": {
+   "lecture": "12",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "추간판 탈출증"
+  },
+  "61": {
+   "lecture": "13",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "척추관 협착증"
+  },
+  "62": {
+   "lecture": "13",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "척추관 협착증"
+  },
+  "63": {
+   "lecture": "16",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "급성 하지마비 감별 증례 = CP 팔다리 근력약화/마비"
+  },
+  "64": {
+   "lecture": "62",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "자율신경 반사부전·ASIA = 척수손상의 재활"
+  },
+  "65": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌졸중 원인 분류·ASPECTS·급성기 치료 = 뇌혈관질환(I) 및 증례토의(김용원)"
+  },
+  "66": {
+   "lecture": "56",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "MMSE = CP 기억력저하"
+  },
+  "67": {
+   "lecture": "58",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "운동치료·도수근력검사 = 신경재활 총론"
+  },
+  "68": {
+   "lecture": "05",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌파 유발·전신성 뇌전증파 = 뇌파"
+  },
+  "69": {
+   "lecture": "20",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "NMOSD 증례(딸꾹질 MRI) = 탈수초성 질환 증례토의"
+  },
+  "70": {
+   "lecture": "10",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "동공·안진 = Neuro-ophthalmology"
+  },
+  "71": {
+   "lecture": "17",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "두개골조기유합증 = 소아신경외과"
+  },
+  "72": {
+   "lecture": "55",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "인지 선별도구 = 치매 증례토의 II"
+  },
+  "73": {
+   "lecture": "19",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "NMOSD·MS = 탈수초성 질환"
+  },
+  "74": {
+   "lecture": "58",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "운동치료·도수근력검사 = 신경재활 총론"
+  },
+  "75": {
+   "lecture": "52",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "Chiari 기형 = 선천성기형"
+  },
+  "76": {
+   "lecture": "10",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "동공·안진 = Neuro-ophthalmology"
+  },
+  "77": {
+   "lecture": "62",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "자율신경 반사부전·ASIA = 척수손상의 재활"
+  },
+  "78": {
+   "lecture": "05",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌파 유발·전신성 뇌전증파 = 뇌파"
+  },
+  "79": {
+   "lecture": "01",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "신경 경로·병변 위치 찾기 = 신경학 개요"
+  },
+  "80": {
+   "lecture": "36",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "연수경색·경동맥내막절제술·tPA 금기·뇌졸중 역학 = 뇌혈관질환(I)(황양하)"
+  },
+  "81": {
+   "lecture": "14",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌전증 역학·약물"
+  },
+  "82": {
+   "lecture": "11",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "Luria loop = 행동신경학"
+  },
+  "83": {
+   "lecture": "29",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "뇌졸중 원인 분류·ASPECTS·급성기 치료 = 뇌혈관질환(I) 및 증례토의(김용원)"
+  },
+  "84": {
+   "lecture": "01",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "신경 경로·병변 위치 찾기 = 신경학 개요"
+  },
+  "85": {
+   "lecture": "21",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "보행 변수 = 인지기능장애 및 보행장애"
+  },
+  "86": {
+   "lecture": "48",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "정맥동 혈전증 두통 = CP 두통"
+  },
+  "87": {
+   "lecture": "19",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "NMOSD·MS = 탈수초성 질환"
+  },
+  "88": {
+   "lecture": "15",
+   "by": "내용",
+   "author": null,
+   "candidates": [],
+   "note": "우울증 동반 뇌전증 약 선택 = 뇌전증 증례토의"
+  }
+ }
+}
