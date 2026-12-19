@@ -88,7 +88,7 @@ def page_doc(body):
             f'</head><body>{body}</body></html>')
 
 
-def verify(out, numbers, n_answers, work):
+def verify(out, numbers, n_answers, work, body=''):
     """fonts, every question number, and one 정답 box per question (+ previews in work/pv)."""
     import pymupdf
     d = pymupdf.open(out)
@@ -101,8 +101,10 @@ def verify(out, numbers, n_answers, work):
     fonts = sorted({f[3].split('+')[-1] for p in d for f in p.get_fonts()})
     found = {int(x) for x in re.findall(r'^(\d{1,3})\.\s', txt, re.M)}
     missing = sorted(set(numbers) - found)
-    # 정답 상자 머리줄('정답 ④' 등)만 센다 — 해설 본문이 '정답 4) …'로 시작해도 상자로 세지 않는다
-    boxes = len(re.findall(r'^정답 (?!\d+\))', txt, re.M))
+    boxes = len(re.findall(r'^정답 ', txt, re.M))
+    # 해설·오답노트 글이 '정답 4) …'처럼 「정답 」으로 시작하는 줄도 위에서 세어지므로, 그 수만큼 더 기대한다
+    extra = len(re.findall(r'(?:>|<br>)정답 ', body)) - body.count('<p class="al">정답 ')
+    n_answers += extra
     ok_f = B.FAMILY + '-Bold' in fonts and B.FAMILY + '-Regular' in fonts
     print(f"[{'OK' if ok_f else 'FAIL'}] text layer fonts: {fonts}")
     print(f"[{'OK' if not missing else 'FAIL'}] question numbers: {len(found)} (missing {missing})")
@@ -190,7 +192,7 @@ def main():
         out = os.path.join(outdir, name)
         print(f'\n== {name}  ({len(nums)}문항)')
         B.render_pdf(page_doc(body), work, out, f"{inf['name']} {BL.lname(L[lid])} 정답·해설")
-        ok &= verify(out, nums, len(nums), work); made.add(name)
+        ok &= verify(out, nums, len(nums), work, body); made.add(name)
 
     if not a.only:
         body = '\n'.join(f'<div class="lect">{b}</div>' for _, b, _ in sections)
@@ -198,7 +200,7 @@ def main():
         out = os.path.join(outdir, BL.all_name(inf, '_정답해설'))
         print(f'\n== {BL.all_name(inf, "_정답해설")}  ({total}문항)')
         B.render_pdf(page_doc(body), work, out, f"{inf['name']} 수업별 기출 정답·해설 전체")
-        ok &= verify(out, [], total, work)
+        ok &= verify(out, [], total, work, body)
         for f in glob.glob(os.path.join(outdir, '[0-9][0-9]_*_정답해설.pdf')):
             b = os.path.basename(f)
             if b != BL.all_name(inf, '_정답해설') and b not in made:
@@ -215,7 +217,7 @@ def main():
             out = os.path.join(outdir, '시험별', f"{title.replace(' ', '_')}_정답해설.pdf")
             print(f'\n== 시험별/{os.path.basename(out)}  ({len(B.P)}문항)')
             B.render_pdf(page_doc(body), work, out, f'{title} 정답·해설')
-            ok &= verify(out, [q['n'] for q in B.P], len(B.P), work)
+            ok &= verify(out, [q['n'] for q in B.P], len(B.P), work, body)
 
     import urllib.parse
     years = sorted({t[0]['year'] for v in groups.values() for t in v}, reverse=True)
