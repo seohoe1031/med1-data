@@ -524,7 +524,30 @@ def render_pdf(doc, work, out, title):
     buf = io.BytesIO(); w.write(buf)
     with open(out, 'wb') as f:
         f.write(_stable_font_tags(buf.getvalue()))
+    _shrink_if_huge(out)
     return total
+
+
+HUGE = 90 * 1024 * 1024   # GitHub 은 100MB 넘는 파일을 받지 않는다 (과목 전체 책이 그림이 많으면 넘음)
+
+
+def _shrink_if_huge(out):
+    """90MB가 넘는 PDF만 그림을 150dpi·JPEG 품질 75로 다시 저장한다 (글자·문항은 그대로).
+    작은 PDF는 손대지 않아 지금까지 만든 파일과 똑같이 나온다."""
+    size = os.path.getsize(out)
+    if size <= HUGE:
+        return
+    import pymupdf
+    d = pymupdf.open(out)
+    if hasattr(d, 'rewrite_images'):
+        d.rewrite_images(dpi_threshold=160, dpi_target=150, quality=75)
+    tmp = out + '.tmp'
+    d.save(tmp, garbage=4, deflate=True, no_new_id=True)
+    d.close()
+    os.replace(tmp, out)
+    new = os.path.getsize(out)
+    print(f"{'[OK]' if new < 100 * 1024 * 1024 else '[WARN]'} 용량 줄임: "
+          f"{size / 1048576:.1f}MB -> {new / 1048576:.1f}MB (그림 150dpi)")
 
 
 def _stable_font_tags(data):
