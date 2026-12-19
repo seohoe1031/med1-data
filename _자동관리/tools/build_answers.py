@@ -101,7 +101,8 @@ def verify(out, numbers, n_answers, work):
     fonts = sorted({f[3].split('+')[-1] for p in d for f in p.get_fonts()})
     found = {int(x) for x in re.findall(r'^(\d{1,3})\.\s', txt, re.M)}
     missing = sorted(set(numbers) - found)
-    boxes = len(re.findall(r'^정답 ', txt, re.M))
+    # 정답 상자 머리줄('정답 ④' 등)만 센다 — 해설 본문이 '정답 4) …'로 시작해도 상자로 세지 않는다
+    boxes = len(re.findall(r'^정답 (?!\d+\))', txt, re.M))
     ok_f = B.FAMILY + '-Bold' in fonts and B.FAMILY + '-Regular' in fonts
     print(f"[{'OK' if ok_f else 'FAIL'}] text layer fonts: {fonts}")
     print(f"[{'OK' if not missing else 'FAIL'}] question numbers: {len(found)} (missing {missing})")
