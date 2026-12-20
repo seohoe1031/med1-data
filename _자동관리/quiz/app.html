@@ -269,7 +269,7 @@ function fmtStem(q){
   return q;
 }
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='122015';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='122022';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 /* 색상 고르기: 헤더 「색상」 → 강조 색 5가지·화면(기기 설정/밝게/어둡게). 이 기기에만 저장, 모든 과목·화면에 같이 */
 function colUI(){const v=QCOL.get();
@@ -485,7 +485,7 @@ function renderQ(){
   if($('elimChk'))$('elimChk').onchange=e=>setElim(e.target.checked);
   if($('grade'))$('grade').onclick=()=>grade(it);
   if($('reveal'))$('reveal').onclick=()=>reveal(it);
-  bindMark(it);
+  bindMark(it);bindRpt(it);
   bindJump();
   if($('toNew'))$('toNew').onclick=()=>{qi=queue.findIndex(id=>!done(id));renderQ();window.scrollTo({top:0})};
   if(done(it.id))showDone(it);
@@ -494,12 +494,26 @@ function renderQ(){
   bindGen();
 }
 function markBox(it){const m=memoOf(it.id),on=scrapped(it.id);
-  return`<div class="mk"><button class="chip" id="star" aria-pressed="${on}">${on?'★ 스크랩됨':'☆ 스크랩'}</button><button class="chip" id="memoBtn" aria-expanded="${!!m}">${m?'메모 숨기기':'✎ 메모'}</button></div><div class="memo" id="memoBox"${m?'':' hidden'}><label for="memo">내 메모 (나만 보여요)</label><textarea id="memo" maxlength="2000" placeholder="헷갈린 점, 외울 포인트 등">${esc(m)}</textarea><p class="note" id="memoSt">${m?'저장됨':'쓰면 자동으로 저장됩니다'}</p></div>`}
+  return`<div class="mk"><button class="chip" id="star" aria-pressed="${on}">${on?'★ 스크랩됨':'☆ 스크랩'}</button><button class="chip" id="memoBtn" aria-expanded="${!!m}">${m?'메모 숨기기':'✎ 메모'}</button>${RPT()?'<button class="chip" id="rptBtn" aria-expanded="false">⚠ 오류 제보</button>':''}</div>${RPT()?rptBox():''}<div class="memo" id="memoBox"${m?'':' hidden'}><label for="memo">내 메모 (나만 보여요)</label><textarea id="memo" maxlength="2000" placeholder="헷갈린 점, 외울 포인트 등">${esc(m)}</textarea><p class="note" id="memoSt">${m?'저장됨':'쓰면 자동으로 저장됩니다'}</p></div>`}
 function bindMark(it){const st=$('star'),mb=$('memoBtn'),box=$('memoBox'),ta=$('memo');if(!st)return;
   st.onclick=()=>{const on=!scrapped(it.id);setMark(it.id,{s:on?1:0});st.setAttribute('aria-pressed',on);st.textContent=on?'★ 스크랩됨':'☆ 스크랩';toast(on?'스크랩했습니다':'스크랩을 뺐습니다')};
   mb.onclick=()=>{const open=box.hidden;box.hidden=!open;mb.setAttribute('aria-expanded',open);mb.textContent=open?'메모 숨기기':'✎ 메모';if(open)ta.focus()};
   ta.oninput=()=>{$('memoSt').textContent='저장 중…';clearTimeout(memoT);memoT=setTimeout(()=>{setMark(it.id,{m:ta.value});$('memoSt').textContent=ta.value.trim()?'저장됨':'메모를 지웠습니다'},600)};
   ta.onblur=()=>{if(memoT){clearTimeout(memoT);memoT=null;if(ta.value!==memoOf(it.id)){setMark(it.id,{m:ta.value});$('memoSt').textContent=ta.value.trim()?'저장됨':'메모를 지웠습니다'}}}}
+/* 오류 제보(공유 앱 계정): 문제 아래 「⚠ 오류 제보」 → 종류 고르고 내용 → 관리자(앱 링크 👥)에게 감. shell.js 의 APP.report */
+const RPT=()=>!!(window.APP&&APP.report);
+const RKIND=['수업 분류 오류','정답 오류','해설 오류','문제·보기 오류','기타'];
+function rptBox(){return`<div class="memo" id="rptBox" hidden><label>무엇이 잘못됐나요?</label><div class="sw" id="rptK" style="gap:6px;margin-bottom:8px">${RKIND.map((k,i)=>`<button type="button" class="chip" data-k="${i}" aria-pressed="false">${k}</button>`).join('')}</div><label for="rptT">자세히 (예: 이 문제는 ○○강 내용 같아요, 정답은 ③ 같아요)</label><textarea id="rptT" maxlength="1000"></textarea><div class="row" style="margin-top:8px"><button class="qb" id="rptGo" style="min-height:42px">보내기</button></div><p class="note" id="rptSt">관리자에게만 보여요.</p></div>`}
+function bindRpt(it){const b=$('rptBtn'),box=$('rptBox');if(!b)return;let kind=-1;
+  b.onclick=()=>{const o=box.hidden;box.hidden=!o;b.setAttribute('aria-expanded',o);if(o)$('rptT').focus()};
+  $('rptK').onclick=e=>{const x=e.target.closest('[data-k]');if(!x)return;kind=+x.dataset.k;$('rptK').querySelectorAll('[data-k]').forEach(y=>y.setAttribute('aria-pressed',y===x))};
+  $('rptGo').onclick=async()=>{const t=$('rptT').value.trim();if(kind<0){$('rptSt').textContent='종류를 하나 골라 주세요.';return}
+    if(kind===4&&!t){$('rptSt').textContent='내용을 적어 주세요.';return}
+    const g=$('rptGo');g.disabled=true;$('rptSt').textContent='보내는 중…';
+    const info=(it.k==='p'?`${exLabel(it)} 기출 ${it.n}번`:(it.px?'연습문제':'변형')+' '+it.id)+` · ${it.l}강 ${(LEC[it.l]||{}).t||it.lt||''}`;
+    try{await APP.report({kind:RKIND[kind],q:String(it.id),info:(SUBJ&&SUBJ.name?SUBJ.name+' · ':'')+info,body:t});
+      box.innerHTML='<p class="note" style="margin:0">보냈어요. 고맙습니다! 확인 후 고칠게요.</p>';b.disabled=true;b.textContent='✓ 제보함';toast('오류 제보를 보냈어요')}
+    catch(e){g.disabled=false;$('rptSt').textContent=/limit/.test(e.message||'')?'오늘은 더 보낼 수 없어요(하루 30건). 내일 다시 보내 주세요.':'보내지 못했어요. 인터넷 연결을 확인해 주세요.'}}}
 function flushMemo(){const ta=$('memo');if(ta&&memoT){ta.onblur()}}
 function setElim(on){opt.elim=!!on;saveLocal();const y=window.scrollY,pk=new Set(picked);renderQ();picked=pk;document.querySelectorAll('.opt').forEach(b=>{if(!b.disabled)b.setAttribute('aria-pressed',picked.has(+b.dataset.i))});window.scrollTo({top:y});toast(on?'오답 소거 켬':'오답 소거 끔')}
 function toggleCut(it,i){if(done(it.id))return;const cs=cutSet(it.id);cs.has(i)?cs.delete(i):cs.add(i);
