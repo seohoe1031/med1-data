@@ -269,7 +269,7 @@ function fmtStem(q){
   return q;
 }
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='121619';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='122015';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 /* 색상 고르기: 헤더 「색상」 → 강조 색 5가지·화면(기기 설정/밝게/어둡게). 이 기기에만 저장, 모든 과목·화면에 같이 */
 function colUI(){const v=QCOL.get();
@@ -350,7 +350,7 @@ function renderHome(){
   yrs.hidden=opt.mode!=='p';if(QOn('noyear')){opt.year='all';yrs.innerHTML='';yrs.hidden=true}
   $('examBox').hidden=opt.mode!=='p';
   {const vb=$('vn');vb.hidden=true;vb.innerHTML=''}   /* 변형 문제 수는 이제 수업을 누를 때 고른다(vPickBox) */
-  $('exam').innerHTML=EXAMS().filter(e=>{const c=curTerm();return c<0||!TT[c].x||String(e.x).endsWith(TT[c].x)}).map(({x:y,t:ttl})=>{const l=bank.items.filter(i=>i.k==='p'&&(i.x||i.y)===y),t=stat(l);return`<button class="ex" data-ey="${esc(y)}"><b>${esc(ttl)}</b><span>${t.ok+t.bad}/${t.n} 풀이${t.ok+t.bad?` · ${Math.round(t.ok/(t.ok+t.bad)*100)}%`:''}</span><span class="bar"><i class="g" style="width:${t.n?t.ok/t.n*100:0}%"></i><i class="r" style="width:${t.n?t.bad/t.n*100:0}%"></i></span></button>`}).join('');
+  $('exam').innerHTML=EXAMS().filter(e=>{const c=curTerm();return c<0||(TT[c].xs?TT[c].xs.includes(String(e.x)):!TT[c].x||String(e.x).endsWith(TT[c].x))}).map(({x:y,t:ttl})=>{const l=bank.items.filter(i=>i.k==='p'&&(i.x||i.y)===y),t=stat(l);return`<button class="ex" data-ey="${esc(y)}"><b>${esc(ttl)}</b><span>${t.ok+t.bad}/${t.n} 풀이${t.ok+t.bad?` · ${Math.round(t.ok/(t.ok+t.bad)*100)}%`:''}</span><span class="bar"><i class="g" style="width:${t.n?t.ok/t.n*100:0}%"></i><i class="r" style="width:${t.n?t.bad/t.n*100:0}%"></i></span></button>`}).join('');
   $('t-shuf').setAttribute('aria-pressed',opt.shuf);$('t-new').setAttribute('aria-pressed',opt.onlyNew);
   const A=all().filter(it=>!it.xo&&inTerm(it.l)),s=stat(A),past=A.filter(i=>i.k==='p').length,vars=A.length-past,wrong=A.filter(i=>prog[i.id]&&prog[i.id].c===0).length,nS=A.filter(i=>marked(i.id)).length;
   $('hero').innerHTML=`<div><b>${past}</b><span>기출</span></div><div><b>${vars}</b><span>변형${gen.length?` (AI ${gen.length})`:''}</span></div><div><b>${s.ok+s.bad}</b><span>푼 문제</span></div><div><b>${s.ok+s.bad?Math.round(s.ok/(s.ok+s.bad)*100):0}%</b><span>정답률</span></div><div><b>${wrong}</b><span>오답</span></div><div><b>${nS}</b><span>스크랩</span></div>`;
@@ -403,7 +403,7 @@ function swapMode(){if(!curLec||examY||!(opt.mode==='p'||opt.mode==='v'))return;
   QPOS[opt.mode+curLec]=queue[qi];const to=opt.mode==='p'?'v':'p';if(!pool(to,curLec).length)return;
   opt.mode=to;saveLocal();start(curLec);const k=queue.indexOf(QPOS[to+curLec]);if(k>0){qi=k;renderQ()}
   toast(to==='v'?'변형문제로 바꿨어요':'기출로 바꿨어요')}
-/* 시험 범위(1차·2차) — index.json 의 terms:[{t,to}] (to = 그 범위 마지막 수업 번호, 마지막 범위는 to 없음) */
+/* 시험 범위(1차·2차) — index.json 의 terms:[{t,to}] (to = 그 범위 마지막 수업 번호, 마지막 범위는 to 없음). 시험지 칸은 x(시험id 끝, 예 '-1') 또는 xs(시험id 목록)로 거름 */
 /* opt.tm: 'auto'(처음 — 다가오는 시험 범위, 다 끝났으면 전체) · 'all' · 범위 번호. 예전 opt.term 은 쓰지 않음(그때는 기본이 전체였음) */
 function curTerm(){const T=SUBJ&&SUBJ.terms||[];if(opt.tm==='auto'||opt.tm==null){const t=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);return T.findIndex(x=>x.d&&x.d>=t)}return opt.tm!=='all'&&T[+opt.tm]?+opt.tm:-1}
 function inTerm(l){const c=curTerm();return c<0||termOf(l)===c}

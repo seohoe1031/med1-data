@@ -6,11 +6,13 @@ import json, os, re, shutil, sys
 
 SHARES = [
     # path: knu1 안 공유 앱 주소 · subj: 과목 · lecs: 수업 번호 범위(그 수업 기출은 어느 시험이든 다)
-    # papers: 이 끝(예 '-2')의 시험지는 분류와 상관없이 통째로 넣어 「시험지 순서대로 풀기」 카드로만 보여 줌.
+    # papers: 이 끝(예 '-2')의 시험지(또는 시험id 목록)는 분류와 상관없이 통째로 넣어 「시험지 순서대로 풀기」 카드로만 보여 줌.
     #   범위 밖 수업으로 분류된 문항은 xo(시험지에만)·lt(수업 이름)를 붙여 수업별 목록·오답·스크랩에서는 빠짐
     # plain: 과목 목록(index.json)에서 시험 범위(terms)·미출제·올해 없는 수업 표시를 뺌
     {'path': 'share/psy1', 'subj': '정신건강의학', 'lecs': ('01', '31')},
     {'path': 'share/psy2', 'subj': '정신건강의학', 'lecs': ('32', '52'), 'papers': '-2', 'plain': True},
+    {'path': 'share/neuro1', 'subj': '신경학', 'lecs': ('01', '36'), 'plain': True,
+     'papers': ['200529', '210521', '220527', '221125', '231117', '241231', '251121']},
 ]
 
 src, dst = sys.argv[1], sys.argv[2]
@@ -30,7 +32,8 @@ for sh in SHARES:
     E = {i.get('x') or i.get('y') for i in items if i['k'] == 'p'}
     extra, cards = {}, None
     if sh.get('papers'):
-        cards = [e['x'] for e in bank.get('exams', []) if e['x'].endswith(sh['papers'])]
+        P = sh['papers']
+        cards = [e['x'] for e in bank.get('exams', []) if (e['x'] in P if isinstance(P, list) else e['x'].endswith(P))]
         names = {l['id']: l['t'] for l in bank['lectures']}
         for i in bank['items']:
             if i['k'] == 'p' and (i.get('x') or i.get('y')) in cards and not a <= i['l'] <= b:
