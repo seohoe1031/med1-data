@@ -856,7 +856,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26122023';
+  const APP_VER='26122108';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -3783,7 +3783,7 @@ window.APPX=(function(){
   const TOOL_HOST='https://seohoe1031.github.io';
   const TOOLS=[
     {id:'compress', name:'PDF 압축', src:TOOL_HOST+'/pdf-compress/', input:'#picker',
-     desc:'용량을 줄입니다. 글자는 그대로라 검색·복사가 계속 됩니다. 파일은 내 기기 안에서만 처리돼요.'},
+     desc:'용량을 줄입니다. 파워포인트·한글·사진은 PDF로 바꾼 뒤 줄여요. 글자는 그대로라 검색·복사가 계속 됩니다. 파일은 내 기기 안에서만 처리돼요.'},
   ];
   const toolsPanel=document.getElementById('panel-tools'), toolsTab=document.getElementById('ptab-tools');
   let curTool='compress';
@@ -3814,7 +3814,7 @@ window.APPX=(function(){
     if(!f&&create){
       const t=TOOLS.find(x=>x.id===id);
       f=document.createElement('iframe'); f.id='tl-f-'+id; f.className='tl-frame'; f.title=t.name; f.src=t.src;
-      f.setAttribute('allow','web-share; clipboard-write; fullscreen');
+      f.setAttribute('allow','web-share; clipboard-write; fullscreen; cross-origin-isolated');   // 파워포인트 변환 엔진은 격리된 화면이 필요
       document.getElementById('tl-frames').appendChild(f);
     }
     return f;
@@ -3837,16 +3837,24 @@ window.APPX=(function(){
     select('tools',true); showTool(id);
     const t=TOOLS.find(x=>x.id===id), f=frameOf(id,true);
     const file=new File([blob], name, {type:blob.type||'application/pdf'});
-    for(let i=0;i<120;i++){                       // 도구가 뜰 때까지 최대 30초
-      try{
-        const doc=f.contentDocument, inp=doc&&doc.querySelector(t.input);
-        if(inp&&doc.readyState==='complete'){
-          const dt=new (f.contentWindow.DataTransfer||DataTransfer)(); dt.items.add(file);
-          inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true})); return true;
-        }
-      }catch(e){ break; }                          // 다른 사이트(도메인 바꾼 뒤) → 넘기기 불가
-      await new Promise(r=>setTimeout(r,250));
-    }
+    // 파워포인트 변환 때문에 도구 화면이 「격리」되면(크롬·엣지) 안을 직접 만질 수 없어 메시지로 넘긴다 → 도구가 'pdfc-added' 로 답함
+    const mid=Date.now()+Math.random(); let acked=false;
+    const onAck=e=>{ if(e.origin===location.origin&&e.data&&e.data.type==='pdfc-added'&&e.data.id===mid) acked=true; };
+    window.addEventListener('message',onAck);
+    try{
+      for(let i=0;i<120;i++){                     // 도구가 뜰 때까지 최대 30초
+        let doc=null; try{ doc=f.contentDocument; }catch(e){}
+        if(doc){
+          const inp=doc.querySelector(t.input);
+          if(inp&&doc.readyState==='complete'){
+            const dt=new (f.contentWindow.DataTransfer||DataTransfer)(); dt.items.add(file);
+            inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true})); return true;
+          }
+        }else{ try{ f.contentWindow.postMessage({type:'pdfc-add', id:mid, files:[file]}, TOOL_HOST); }catch(e){} }
+        if(acked) return true;
+        await new Promise(r=>setTimeout(r,250));
+      }
+    }finally{ window.removeEventListener('message',onAck); }
     const w=sheet(t.name, `<p class="ax-msg">파일을 자동으로 넘기지 못했습니다. 아래 「저장」으로 받은 뒤 도구에서 직접 골라 주세요.</p>`,
       `<a class="ax-btn pri" href="${URL.createObjectURL(blob)}" download="${h(name)}">저장</a>`);
     return false;
