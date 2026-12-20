@@ -693,7 +693,7 @@ header.top{position:relative}
     <div class="tt-tools">
       <label class="visually-hidden" for="tt-search">과목, 교수님, 필야, 날짜 검색</label>
       <input id="tt-search" class="tt-search" type="search" autocomplete="off" enterkeyhint="search" placeholder="과목·교수님·필야·날짜 검색 (예: 심잡음, 정지웅, 10/5)">
-      <button class="btn-notes" id="notesBtn" type="button" hidden aria-haspopup="dialog">정리본 받기</button>
+      <button class="btn-notes" id="notesBtn" type="button" hidden aria-haspopup="dialog">정리본<span class="vs"> 받기</span></button>
       <button class="btn-notes btn-view" id="viewBtn" type="button" aria-pressed="false">주간<span class="vs"> 보기</span></button>
       <button class="btn-today" id="todayBtn" type="button">오늘</button>
     </div>
@@ -856,7 +856,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26122020';
+  const APP_VER='26122023';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -1534,7 +1534,7 @@ function onMemoChange(e){
   }
 }
 
-function tagPill(key,label){ return '<span class="session-tag" style="color:var(--tag-'+key+'-c);background:var(--tag-'+key+'-bg)">'+esc(label)+'</span>'; }
+function tagPill(key,label){ return '<span class="session-tag tag-'+key+'" style="color:var(--tag-'+key+'-c);background:var(--tag-'+key+'-bg)">'+esc(label)+'</span>'; }
 function linkTtProf(p,cid){ return esc(p).replace(/[가-힣]{2,4}/g, m=>{ const k=profKey(m,cid); return PROF[k] ? `<button type="button" class="pn" data-prof="${k}">${m}<span class="rc" data-rc="${k}"></span></button>` : m; }); }
 function buildSessionCard(row,day){
   const p1=row[0], p2=row[1], subject=row[2], prof=row[3]||'', duty=row[4]||'';
@@ -1708,14 +1708,15 @@ function buildWeekPanelHTML(day){
   const today=todayISO(), weekDays=weekDaysOf(day);   // 월~일 모두 (일요일 포함)
   let html='<div class="week-label">'+esc(day.wk)+'</div><div class="week-items">';
   weekDays.forEach(d=>{
-    const cls='week-item'+(d.d===day.d?' is-current':'')+(d.d===today?' is-today':'');
+    let cls='week-item'+(d.d===day.d?' is-current':'')+(d.d===today?' is-today':'');
     let preview, key;
     if(d.h){ preview=d.h; key='holiday'; }
     else if(d.a){ preview=d.a; key=/시험|종합평가/.test(d.a)?'exam':'jump'; }
     else if(d.s && d.s.length){
       const hasExam=d.s.some(r=>tagOf(r[2])==='exam');
       preview=d.s.length+'개 수업 · '+d.s[0][0]+'–'+d.s[d.s.length-1][1]+'교시'; key=hasExam?'exam':'lecture';
-    } else { preview='수업 없음'; key='lecture'; }
+    } else { preview='수업 없음'; key='lecture'; cls+=' is-off'; }
+    if(key!=='lecture') cls+=' is-'+key;
     html+='<button type="button" class="'+cls+'" data-jump="'+esc(d.d)+'"'+(d.d===day.d?' aria-current="date"':'')+'>';
     html+='<span class="week-item-dow">'+esc(d.w)+'</span><span class="week-item-date">'+esc(monthDay(d.d))+'</span>';
     html+='<span class="week-item-preview" style="color:var(--tag-'+key+'-c)">'+esc(truncate(preview,16))+'</span></button>';
@@ -5163,6 +5164,40 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
   .s1-head .crumb{display:none}
   .s1-head .subtitle{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; cursor:pointer}
   .s1-head .subtitle.open{display:block}
+}
+/* 휴대폰 시간표 간소화 (사용자 요청 2026-12-20): 주 이름·요일 칸 요약·「강의」 표시·「여러 개 올리기」는 숨기고,
+   문제지 ver. 은 새판(3일 안)만 점으로, 버튼은 작게 */
+@media (max-width:640px){
+  .semsw button{padding:3px 12px; min-height:30px; font-size:13.5px}
+  .tt{padding-top:6px}
+  .tt-tools{gap:6px}
+  .tt-search{font-size:16px; padding:7px 12px; min-height:40px}
+  .btn-notes,.btn-today{min-height:40px; padding:0 13px; font-size:13.5px}
+  .btn-notes .vs{display:none}
+  .tt-body{gap:10px; margin-top:10px}
+  .week-label{display:none}
+  .week-items{gap:4px; overflow:visible; padding-bottom:0}
+  .week-item{flex:1 1 0; min-width:0; padding:6px 0; border-radius:10px; gap:0}
+  .week-item-preview{display:none}
+  .week-item-dow{font-size:13px}
+  .week-item-date{font-size:11px}
+  .week-item.is-off{background:transparent}
+  .week-item.is-off .week-item-dow{color:var(--faint)}
+  .week-item.is-exam .week-item-date{color:var(--tag-exam-c); font-weight:700}
+  .week-item.is-holiday .week-item-date,.week-item.is-jump .week-item-date{color:var(--tag-holiday-c)}
+  .week-item.is-today::after{top:4px; right:4px}
+  .daynav{margin-bottom:10px}
+  .nav-btn{width:36px; height:36px; font-size:18px}
+  .date-heading{font-size:17px; gap:6px}
+  .tt-body:not(.is-week) .week-sub{display:none}
+  .session-top .tag-lecture{display:none}
+  .session-card{padding-block:11px}
+  .tt-docs{gap:5px; margin-top:6px}
+  .tt-docs .tt-doc{min-height:30px; padding:2px 10px; font-size:12.5px}
+  .tt-docs .tt-doc.tt-up{padding-inline:4px}
+  .tt-docs .tt-bulk{display:none}
+  .tt-docs .kver:not(.new){display:none}
+  .tt-docs .kver.new{font-size:0; width:7px; height:7px; padding:0; margin-left:5px; border:0; background:var(--teal,#1F7A6B); vertical-align:2px}
 }
 @media print{.mnav{display:none}}
 </style>
