@@ -81,6 +81,11 @@ h2.sec{font-size:15px;margin:18px 0 4px}
 .jpop{display:flex;gap:8px;align-items:center;padding:8px 0 10px;font-size:14px}.jpop[hidden]{display:none}.jpop label{white-space:nowrap;color:var(--mut)}
 .jpop input{flex:1;min-width:0;max-width:7em;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .jpop .qb{min-height:40px;padding:8px 14px}
+/* 기출을 다 풀었을 때 고르는 창(2026-12-21 사용자 요청) — 목록으로 / 변형문제로 */
+.endbg{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px}.endbg[hidden]{display:none}
+.endbox{background:var(--card);color:var(--ink);border-radius:16px;padding:20px 18px 16px;width:100%;max-width:360px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.endbox h3{margin:0 0 6px;font-size:18px}.endbox p{margin:0 0 16px;color:var(--mut);font-size:14px;line-height:1.5}
+.endbox .row{display:flex;gap:8px}.endbox .qb{flex:1;min-height:44px}
 .vpick{padding:10px 8px 14px;border-bottom:1px solid var(--line);background:var(--vis);border-radius:0 0 12px 12px}
 .vpick .vpt{font-size:14px;font-weight:600}.vpick .vpt .pr{font-weight:400;font-size:12px;color:var(--mut);margin-left:4px}
 .vpick .row{margin:8px 0 0}.vpick form{display:flex;gap:6px;align-items:center}
@@ -218,6 +223,8 @@ details.key summary{font-weight:600;cursor:pointer;color:var(--vi)}
   </div><div class="prog"><i id="qprog"></i></div>
   <div class="wrap"><form class="jpop" id="jpop" hidden autocomplete="off"><label for="jpN" id="jpL">몇 번으로 갈까요?</label><input id="jpN" type="text" inputmode="numeric" pattern="[0-9]*" enterkeyhint="go" maxlength="4"><button class="qb" id="jpGo" type="submit">이동</button><button class="qb ghost" id="jpX" type="button" aria-label="닫기">✕</button></form></div></div>
   <div class="wrap"><div class="dlg" id="qresetDlg"><span id="qresetTxt"></span><div class="row"><button class="qb" id="qresetYes" style="background:var(--sa)">초기화</button><button class="qb ghost" id="qresetNo">취소</button></div></div></div>
+  <div class="endbg" id="endDlg" hidden role="dialog" aria-modal="true" aria-labelledby="endH"><div class="endbox"><h3 id="endH">기출을 다 풀었어요</h3><p id="endTxt"></p>
+    <div class="row"><button class="qb ghost" id="endList">목록으로</button><button class="qb" id="endVar">변형문제 풀기</button></div></div></div>
   <main class="wrap qwrap" id="qmain"></main>
   <div class="nav"><div class="wrap nsl" id="nsl" hidden>
     <input type="range" id="nS" min="1" max="1" value="1" aria-label="문제 넘기기 슬라이더">
@@ -269,7 +276,7 @@ function fmtStem(q){
   return q;
 }
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='122022';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
+const VER='122109';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
 $('qver').textContent='ver. '+VER;
 /* 색상 고르기: 헤더 「색상」 → 강조 색 5가지·화면(기기 설정/밝게/어둡게). 이 기기에만 저장, 모든 과목·화면에 같이 */
 function colUI(){const v=QCOL.get();
@@ -461,7 +468,7 @@ function renderQ(){
   {const on=!!qAgain&&(!!examY||(opt.mode!=='w'&&opt.mode!=='s'));$('qnew').hidden=!on;$('qnew').setAttribute('aria-pressed',!!opt.onlyNew)}
   $('qix').textContent=n?(examY?`${byId(queue[qi]).n}번 / ${examN||n}`:`${Math.min(qi+1,n)} / ${n}`):'';$('qprog').style.width=n?((qi+1)/n*100)+'%':'0';
   navSync();
-  $('prev').disabled=qi<=0;$('next').textContent=qi>=n-1?(opt.mode==='p'&&pool('v',curLec).length?'변형문제로 →':'목록으로'):'다음';
+  $('prev').disabled=qi<=0;$('next').textContent=qi>=n-1?(opt.mode==='p'&&pool('v',curLec).length?'다 풀었어요':'목록으로'):'다음';
   const jx=QOn('jump')&&n>1,
     jbox=`<div class="jump"><label for="jumpN">번호로 이동</label><input id="jumpN" type="number" inputmode="numeric" min="1" max="${n}" placeholder="1–${n}"><button class="qb ghost" id="jumpGo" style="min-height:42px;padding:8px 14px">이동</button></div>`,
     slide=jx?`<div class="jump"><input id="jumpS" type="range" min="1" max="${n}" value="${Math.min(qi+1,n)}" style="flex:1;min-width:0" aria-label="문제 위치(1번부터 끝까지)"><span id="jumpL" style="white-space:nowrap">${Math.min(qi+1,n)} / ${n}</span></div>`:'';
@@ -687,11 +694,15 @@ ${vars||'(없음)'}
 
 function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)}
 function go(d){flushMemo();const n=queue.length;
-  if(d>0&&qi>=n-1){if(opt.mode==='p'&&pool('v',curLec).length){const t=stat(queue.map(byId).filter(Boolean));const lec=curLec;
-      opt.mode='v';saveLocal();start(lec);toast(`기출 ${t.n}문항 중 ${t.ok}개 정답 — 이제 변형문제예요`);return}
+  if(d>0&&qi>=n-1){if(opt.mode==='p'&&pool('v',curLec).length){const t=stat(queue.map(byId).filter(Boolean));openEnd(t,curLec);return}   /* 바로 변형으로 넘어가지 않고 고르는 창(2026-12-21 사용자 요청) */
     if(vMore){const t=stat(queue.map(byId).filter(Boolean)),L=vLeft();back();toast(`${t.n}문제 중 ${t.ok}개 정답${L?` — 다시 누르면 다음 ${Math.min(vMore.n||L,L)}문제`:''}`);return}   /* 세트를 다 풀면 목록으로(2026-12-15 사용자 요청) — 다음 세트는 수업을 다시 누르면 */
     back();return}qi=Math.max(0,Math.min(n-1,qi+d));renderQ();window.scrollTo({top:0})}
-function showHome(){flushMemo();savePos(null);$('qresetDlg').classList.remove('on');$('quiz').hidden=true;$('home').hidden=false;renderHome()}
+function openEnd(t,lec){$('endTxt').textContent=`${t.n}문항 중 ${t.ok}개 정답이에요. 목록으로 돌아갈까요, 이 수업 변형문제를 바로 풀까요?`;
+  $('endVar').onclick=()=>{closeEnd();opt.mode='v';saveLocal();start(lec);toast('이제 변형문제예요')};$('endDlg').hidden=false;$('endVar').focus()}
+function closeEnd(){$('endDlg').hidden=true}
+$('endList').onclick=()=>{closeEnd();back()};
+$('endDlg').onclick=e=>{if(e.target===$('endDlg'))closeEnd()};
+function showHome(){flushMemo();closeEnd();savePos(null);$('qresetDlg').classList.remove('on');$('quiz').hidden=true;$('home').hidden=false;renderHome()}
 /* 주소: 문제 화면은 #과목/수업, 홈은 #과목. 앱 안에서 문제를 열면 기록을 하나 쌓아(pushState) 브라우저 뒤로가기도 홈으로 온다.
    링크(#과목/01)로 바로 들어온 경우는 기록을 쌓지 않고, 나갈 때 주소에서 수업 번호만 지운다 — 새로고침하면 홈 */
 function qURL(lec){return location.pathname+location.search+'#'+encodeURIComponent(SUBJ.key)+(lec?'/'+lec+'/'+encodeURIComponent(MD[opt.mode]):'')}
@@ -743,6 +754,7 @@ $('reset').onclick=()=>$('resetDlg').classList.add('on');$('resetNo').onclick=()
 $('resetYes').onclick=()=>{const now=Date.now();for(const k in prog)prog[k]={t:now};persist();$('resetDlg').classList.remove('on');renderHome();toast('기록을 지웠습니다')};
 document.addEventListener('keydown',e=>{if($('quiz').hidden||e.target.tagName==='SELECT'||e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA'||e.metaKey||e.ctrlKey||e.altKey)return;
   if($('lb').classList.contains('on')){if(e.key==='Escape')$('lb').classList.remove('on');return}
+  if(!$('endDlg').hidden){if(e.key==='Escape'){e.preventDefault();closeEnd()}return}   /* 고르는 창이 열려 있으면 Enter·Esc 는 창 안에서만(Enter = 포커스된 버튼) */
   const c=e.code||'',dg=/^(Digit|Numpad)([1-9])$/.exec(c),num=dg?+dg[2]:(/^[1-9]$/.test(e.key)?+e.key:0);
   const it=queue.length?byId(queue[qi]):null,click=id=>{const b=$(id);if(b&&!b.disabled){b.click();return true}};
   let hit=true;
