@@ -97,6 +97,8 @@ jobs:
       - name: 검사하고 저장
         id: save
         if: always() && steps.need.outputs.n != '0' && steps.claude.outcome != 'skipped'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -111,8 +113,12 @@ jobs:
           if git diff --cached --quiet; then echo "저장할 것 없음"; exit 1; fi
           git commit -q -m "변형문제 50문제까지 자동 채움:$names"
           git checkout -q -- . && git clean -fdq 학습자료
-          git pull -q --rebase origin main
-          git push origin HEAD:main
+          # claude-code-action 이 끝나면서 origin 의 로그인을 지우므로, 이 워크플로 토큰으로 직접 받고 올린다
+          url="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          g() { git -c http.https://github.com/.extraheader= "$@"; }
+          g fetch -q "$url" main
+          git rebase -q FETCH_HEAD
+          g push -q "$url" HEAD:main
           echo "saved=1" >> "$GITHUB_OUTPUT"
           [ "$bad" = 0 ]
 
