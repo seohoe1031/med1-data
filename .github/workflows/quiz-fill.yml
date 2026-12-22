@@ -1,0 +1,136 @@
+# 정리본이 만들어지면 그 수업 변형문제를 앱에 50문제가 될 때까지 자동으로 채운다 (사용자 요청 2026-12-22).
+#   얼마나 모자란지: _자동관리/tools/quiz_fill.py (대상 과목은 quiz/index.json 의 "fill": 50, 시험이 끝난 범위는 뺌)
+#   정리본을 만든 Claude 가 같은 자리에서 50문제까지 채우는 것이 기본(pilgi-study 스킬 4단계)이고, 이 워크플로는 빠졌을 때 채우는 안전망이다.
+#   Claude 는 3_연습문제.json 만 고치고, 검사(quiz_fill.py check)와 커밋은 이 워크플로가 한다.
+#   끝나면 「변형문제 PDF 만들기」·「앱 현황 갱신」이 이어서 돌아 앱에 들어간다.
+name: 변형문제 자동 채우기
+
+on:
+  workflow_dispatch:
+  # 사용량 한도로 멈췄거나 놓친 것이 있으면 3시간마다 다시 본다. 모자란 수업이 없으면 바로 끝남(사용량 안 씀).
+  schedule:
+    - cron: '27 */3 * * *'
+  workflow_run:
+    workflows: ["Claude (@claude)"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - '학습자료/**/1_설명.md'
+
+jobs:
+  # claude-code-action 은 push·workflow_run 에서 돌지 않으므로 workflow_dispatch 로 다시 불러 준다 (gichul-auto.yml 과 같은 방식)
+  relay:
+    if: (github.event_name == 'push' || github.event_name == 'workflow_run') && github.actor == github.repository_owner
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: write
+    steps:
+      - name: 자동 채우기 시작
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run quiz-fill.yml -R "$GITHUB_REPOSITORY" --ref main
+
+  fill:
+    if: >-
+      (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule') &&
+      (github.actor == github.repository_owner || github.actor == 'github-actions[bot]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    concurrency:
+      group: quiz-fill
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      id-token: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: 모자란 수업이 있나
+        id: need
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 _자동관리/tools/quiz_fill.py
+          python3 _자동관리/tools/quiz_fill.py --json > /tmp/need.json
+          n=$(jq length /tmp/need.json)
+          # 연속 8번 실패했으면 자동 재시도는 멈춘다(고장이면 사람이 봐야 함). 손으로 돌리거나 새 정리본이 올라오면 다시 한다.
+          if [ "$n" != 0 ] && [ "${{ github.event_name }}" = schedule ]; then
+            fails=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/quiz-fill.yml/runs?per_page=50" \
+              -q '[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.event=="workflow_dispatch" or .event=="schedule")
+                   | select(.conclusion=="success" or .conclusion=="failure") | .conclusion] | (index("success") // length)')
+            if [ "$fails" -ge 8 ]; then echo "연속 실패 ${fails}번 → 자동 재시도 멈춤"; n=0; fi
+          fi
+          # 한 번에 4수업까지. 남으면 아래 마지막 단계가 한 번 더 부른다.
+          jq -c '.[0:4]' /tmp/need.json > /tmp/now.json
+          echo "n=$n" >> "$GITHUB_OUTPUT"
+          { echo 'list<<EOF'; jq -r '.[] | "- \(.key) \(.lec) \(.title): \(.need)문제 더 → `\(.dir)/3_연습문제.json`"' /tmp/now.json; echo EOF; } >> "$GITHUB_OUTPUT"
+
+      - uses: anthropics/claude-code-action@v1
+        id: claude
+        if: steps.need.outputs.n != '0'
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          allowed_bots: '*'   # relay·이어 돌리기는 github-actions 봇이 시작한다 (잡 if 에서 주인·봇만 통과)
+          prompt: |
+            아래 수업의 퀴즈 앱 변형문제가 50문제보다 적다. 수업마다 모자란 수만큼 새 문제를 써서 그 파일의 배열 **끝에** 더하라.
+            ${{ steps.need.outputs.list }}
+
+            `.claude/skills/pilgi-study/SKILL.md` 의 「4. 3부 쓰기」(「50문제까지 채우기」 포함)를 따른다. 수업마다:
+            1) `python3 _자동관리/tools/quiz_fill.py show <과목> <수업>` 으로 이미 있는 기출·변형문제를 모두 읽는다.
+            2) 같은 폴더의 `1_설명.md` 를 처음부터 끝까지 읽는다. 문제와 정답의 근거는 이 정리본이다.
+            3) 새 문제를 `3_연습문제.json` 끝에 더한다. 이미 있는 문항은 순서도 내용도 바꾸지 않는다. 파일이 없으면 새로 만든다.
+            4) `python3 _자동관리/tools/quiz_fill.py check <과목> <수업>` 이 `[OK]` 가 될 때까지 고친다.
+            5) 새로 쓴 문항을 하나씩 다시 풀어 정답이 하나뿐인지, 해설이 정답 번호·정리본과 맞는지 확인하고 틀리면 고친다.
+            다른 파일은 고치지 않는다. 커밋·푸시는 하지 않는다 — 이 워크플로가 검사한 뒤 한다.
+            자동 실행이라 대화를 끝내면 모든 것이 꺼진다. 위 수업을 모두 끝낸 뒤에만 마친다.
+          claude_args: |
+            --model claude-opus-5-5
+            --max-turns 150
+            --allowedTools "Read,Write,Edit,Glob,Grep,TodoWrite,Bash(python3 _자동관리/tools/quiz_fill.py:*)"
+            --disallowedTools "Agent,Task,WebFetch,WebSearch"
+
+      # Claude 가 중간에 멈췄어도 다 채워서 검사를 통과한 수업은 저장한다. 통과 못 한 수업은 버리고 다음에 다시 한다.
+      - name: 검사하고 저장
+        id: save
+        if: always() && steps.need.outputs.n != '0' && steps.claude.outcome != 'skipped'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bad=0; names=""
+          while IFS=$'\t' read -r key lec dir; do
+            if python3 _자동관리/tools/quiz_fill.py check "$key" "$lec"; then
+              git add "$dir/3_연습문제.json"; names="$names $key $lec"
+            else
+              bad=1
+            fi
+          done < <(jq -r '.[] | [.key, .lec, .dir] | @tsv' /tmp/now.json)
+          if git diff --cached --quiet; then echo "저장할 것 없음"; exit 1; fi
+          git commit -q -m "변형문제 50문제까지 자동 채움:$names"
+          git checkout -q -- . && git clean -fdq 학습자료
+          git pull -q --rebase origin main
+          git push origin HEAD:main
+          echo "saved=1" >> "$GITHUB_OUTPUT"
+          [ "$bad" = 0 ]
+
+      - name: 멈춘 이유 알리기
+        if: failure()
+        env:
+          STEP_OUTCOME: failure
+        run: |
+          python3 _자동관리/tools/why_failed.py "${{ steps.claude.outputs.execution_file }}" > /tmp/why.txt || true
+          title=$(sed -n 's/^title=//p' /tmp/why.txt); detail=$(sed -n 's/^detail=//p' /tmp/why.txt)
+          echo "::error title=변형문제 자동 채우기 멈춤: ${title}::${detail} 3시간마다 자동으로 다시 시도해요."
+          { echo "## ⚠️ ${title}"; echo; echo "${detail}"; echo; echo "3시간마다 자동으로 다시 시도해요(연속 8번 실패하면 멈춤)."; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 남은 수업 이어서
+        if: steps.save.outputs.saved == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          left=$(python3 _자동관리/tools/quiz_fill.py --json | jq length)
+          echo "남은 수업: $left"
+          [ "$left" = 0 ] || gh workflow run quiz-fill.yml -R "$GITHUB_REPOSITORY" --ref main

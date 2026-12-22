@@ -6,7 +6,7 @@ name: 변형문제 PDF 만들기
 
 on:
   workflow_run:
-    workflows: ["Claude (@claude)"]
+    workflows: ["Claude (@claude)", "변형문제 자동 채우기"]
     types: [completed]
   workflow_dispatch:
     inputs:
