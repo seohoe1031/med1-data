@@ -156,13 +156,14 @@ def main():
     for i in todo:
         data = get(f"https://raw.githubusercontent.com/{REPO}/main/{urllib.parse.quote(i['path'])}", raw=True)
         os.makedirs(os.path.dirname(i['dst']), exist_ok=True)
-        if os.path.exists(i['dst']):
+        was = re.sub(r'\.pdf$', '_학습자료(수업 후).pdf', i['dst'])       # 2026-12-22 전 정리본 이름
+        for cur in [p for p in dict.fromkeys((i['dst'], was)) if os.path.exists(p)]:
             old = os.path.join(os.path.dirname(i['dst']), '이전판'); os.makedirs(old, exist_ok=True)
-            stem, ext = os.path.splitext(os.path.basename(i['dst'])); k = 1
+            stem, ext = os.path.splitext(os.path.basename(cur)); k = 1
             to = os.path.join(old, stem + ext)
             while os.path.exists(to):
                 k += 1; to = os.path.join(old, f'{stem} ({k}){ext}')
-            shutil.move(i['dst'], to)
+            shutil.move(cur, to)
         with open(i['dst'], 'wb') as f:
             f.write(data)
         state[i['path']] = i['sha']; done += 1
