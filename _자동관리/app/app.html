@@ -856,7 +856,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26122223';
+  const APP_VER='26122308';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -1163,7 +1163,7 @@ const DATA = [
 {d:'2026-12-19',w:'토',wk:'12월 13주',c:'정신건강의학, 사례바탕의료인문1',s:[]},
 {d:'2026-12-21',w:'월',wk:'12월 14주',c:'신경학, 사례바탕의료인문1',s:[[1,1,'신경학개요','조대철'],[2,2,'신경방사선수술','박성현'],[3,3,'기능신경외과학','박성현'],[4,4,'기능신경외과학','박성현'],[6,6,'신경영상진단','윤성원'],[7,7,'신경영상진단','윤성원'],[8,8,'뇌파','전지예'],[9,9,'치매 및 기타 퇴행성 질환 증례토의','강경훈 · 301호 이론 강의']]},
 {d:'2026-12-22',w:'화',wk:'12월 14주',c:'신경학, 사례바탕의료인문1',s:[[1,1,'치매 및 퇴행성 뇌신경질환','이호원'],[2,2,'치매 및 퇴행성 뇌신경질환','이호원'],[3,3,'CP(수면장애)','전지예'],[4,4,'CP(수면장애)','전지예'],[6,6,'Neuro ophthalmology','전보영'],[7,7,'행동신경학','고판우'],[8,8,'수핵탈출증','조대철'],[9,9,'척수강협착증','조대철']]},
-{d:'2026-12-23',w:'수',wk:'12월 14주',c:'신경학, 사례바탕의료인문1',s:[[1,2,'뇌전증','서종근'],[3,3,'CP(팔다리 근력약화/마비)','은미연'],[4,4,'CP(팔다리 근력약화/마비)','은미연'],[6,6,'신경생리검사의 기본 원리','박진성'],[7,7,'탈수초성 질환','석흥열'],[8,8,'탈수초성 질환 및 신경생리검사 증례토의','석흥열'],[9,9,'인지기능장애 및 보행장애','강경훈']]},
+{d:'2026-12-23',w:'수',wk:'12월 14주',c:'신경학, 사례바탕의료인문1',s:[[1,1,'뇌전증 1','서종근'],[2,2,'뇌전증 2','서종근'],[3,3,'CP(팔다리 근력약화/마비)','은미연'],[4,4,'CP(팔다리 근력약화/마비)','은미연'],[6,6,'신경생리검사의 기본 원리','박진성'],[7,7,'탈수초성 질환','석흥열'],[8,8,'탈수초성 질환 및 신경생리검사 증례토의','석흥열'],[9,9,'인지기능장애 및 보행장애','강경훈']]},
 {d:'2026-12-24',w:'목',wk:'12월 14주',c:'신경학, 사례바탕의료인문1',s:[[1,1,'CP(발작/뇌전증)','전지예'],[2,2,'CP(발작/뇌전증)','전지예'],[3,3,'뇌혈관조영술 및 중재술','김명수'],[4,4,'뇌혈관조영술 및 중재술','김명수'],[6,8,'사례바탕의료인문1 - 공중보건 (자원 분배) -','김종연']]},
 {d:'2026-12-25',w:'금',wk:'12월 14주',c:'신경학, 사례바탕의료인문1',h:'성탄절',s:[]},
 {d:'2026-12-26',w:'토',wk:'12월 14주',c:'신경학, 사례바탕의료인문1',s:[]},
@@ -3954,6 +3954,7 @@ window.S3=(function(){
     [/^소아청소년 정신의학3·4$/, 'psych','49'],   // 2026-12-15 8·9교시 매뉴얼 하나(Ch27 총론·선택적 함구증·아동학대) — 소아청소년 정신의학3·4 는 49 로 합침
     [/^성격장애$/, 'psych','51'],   // 2026-12-15 시간표 한 칸 — 성격장애1·2 는 51 로 합침(2026-12-13)
     [/^폐암, 종격동, 흉벽질환의 영상소견/, 'resp','33'],
+    [/^뇌전증 1$/, 'neuro','14'], [/^뇌전증 2$/, 'neuro','15'],   // 2026-12-23 1·2교시 매뉴얼 2개 — 증례토의(15) 시간이 뇌전증 2 이론 강의로 바뀜
   ];
   const lecById=(cid,id)=>{ const s=SUBJ.find(x=>x.cid===cid); return s&&s.lectures.find(l=>l.id===id)||null; };
   /* 제목 한 조각 → 수업: 이름 같음 → 앞부분 같음 → 한쪽이 다른 쪽을 품음 (가장 가까운 것) */
@@ -4005,13 +4006,13 @@ window.S3=(function(){
     Object.entries(fields).map(([k,v])=>'&'+k+'='+encodeURIComponent(v)).join('');
   const STAGE_OPT={pre:'수업 전 — 작년 필기 + 기출 (1부 설명 · 2부 기출)', post:'수업 후 — 올해 필기로 보충 + 연습문제(변형문제)'};
   function defStage(){ return 'post'; }               // 수업 전판은 더 만들지 않음 (2026-12-01)
-  const studyURL=(s,l)=>issueURL('study.yml',`@claude 학습자료(${defStage(l)==='pre'?'수업 전':'수업 후'}): ${s.subject} ${l.id} ${l.name}`,{subject:s.subject, lecture:`${l.id} ${l.name}`, stage:STAGE_OPT[defStage(l)]});
+  const studyURL=(s,l)=>issueURL('study.yml',`@claude 학습자료(${defStage(l)==='pre'?'수업 전':'수업 후'}): ${s.subject} ${l.id} ${l.show||l.name}`,{subject:s.subject, lecture:`${l.id} ${l.show||l.name}`, stage:STAGE_OPT[defStage(l)]});
   const gichulURL=s=>issueURL('gichul.yml',`@claude 기출 정리: ${s.subject}`,{subject:s.subject});
   /* 누른 사람의 Claude Code 를 이 저장소 + 요청 문장으로 열기 (보내기는 사람이 누름) */
   const codeURL=q=>'https://claude.ai/code/new?q='+encodeURIComponent(q)+'&repo='+encodeURIComponent(IDX.repo)+'&branch=main';
   const studyPrompt=(s,l)=>defStage(l)==='pre'
-    ? `${s.subject} ${l.id} ${l.name} 작년 필기본이야. 수업 전 학습자료(작년 필기 + 기출) 만들어줘. 필기본은 첨부했어.`
-    : `${s.subject} ${l.id} ${l.name} 올해 필기본이야. 수업 후 학습자료 만들어줘${l.stage==='pre'?' — 수업 전판을 올해 필기로 보충하고 연습문제 붙여서':''}. 필기본은 첨부했어.`;
+    ? `${s.subject} ${l.id} ${l.show||l.name} 작년 필기본이야. 수업 전 학습자료(작년 필기 + 기출) 만들어줘. 필기본은 첨부했어.`
+    : `${s.subject} ${l.id} ${l.show||l.name} 올해 필기본이야. 수업 후 학습자료 만들어줘${l.stage==='pre'?' — 수업 전판을 올해 필기로 보충하고 연습문제 붙여서':''}. 필기본은 첨부했어.`;
   const gichulPrompt=s=>`${s.subject} 기출 정리해줘. 기출 PDF는 첨부했어.`;
   const txPrompt=s=>`${s.subject} 강의 녹음 전사본 정리해줘. 전사본(.srt)은 올리기/전사본/ 에 있어. 어느 수업인지 내용으로 찾아서, 그 수업 필기본과 학습자료를 근거로 의학 용어를 교정하고 정리해줘.`;
   const a=(href,label,cls,path)=>`<a class="${cls||'g-link'}" href="${h(href)}" target="_blank" rel="noopener"${path?` data-path="${h(path)}"`:''}>${label}</a>`;
@@ -4031,7 +4032,7 @@ window.S3=(function(){
     return safe.replace(re,'<mark>$1</mark>');
   }
   const hit=t=>!query||String(t||'').toLowerCase().includes(query.toLowerCase());
-  const lecHit=(s,l)=>hit(l.name)||hit(l.id)||hit(l.cat)||hit(s.name)||hit(s.tab);
+  const lecHit=(s,l)=>hit(l.name)||hit(l.show)||hit(l.id)||hit(l.cat)||hit(s.name)||hit(s.tab);
   const main=l=>l.total>0||l.q||l.s||(l.mine&&l.mine.length);       // 기출이나 자료가 있는 수업
   /* 자료실 파일 이름 → 짧은 이름 ("33·34_BLS_Shock_정리.pdf" → "BLS Shock 정리") */
   const mineLabel=p=>p.split('/').pop().replace(/\.pdf$/i,'').replace(/^\d{1,2}(\s*[·,~-]\s*\d{1,2})*_/,'').replace(/_/g,' ');
@@ -4070,7 +4071,7 @@ window.S3=(function(){
     const syl=COURSES.some(c=>c.id===s.cid)&&COURSES.find(c=>c.id===s.cid).rows.some(r=>r.n===l.name);
     const nav=(syl||nx)?`<p class="g-nav">${syl?`<button type="button" class="clink" data-syl="${s.cid}" data-row="${h(l.name)}">강의계획서</button>`:''}${nx?`<button type="button" class="clink" data-tt="${nx.iso}">시간표 ${h(monthDay(nx.iso))} (${h(nx.w)})${nx.iso===today?' · 오늘':nx.iso>today?'':' · 지난 수업'}</button>`:''}${ds.length>1?`<span class="g-nn">수업 ${ds.length}번</span>`:''}</p>`:'';
     return `<article class="prof g-lec" id="g-${s.cid}-${h(l.id)}">
-      <div class="part-head"><h5><span class="g-id">${hl(l.id)}</span>${hl(l.name)}${l.exam===false?' <span class="pending">실습</span>':''}${stageChip(l)}${KVER.tag(lecFiles(l),'이 수업 자료 중 가장 최근')}</h5>
+      <div class="part-head"><h5><span class="g-id">${hl(l.id)}</span>${hl(l.show||l.name)}${l.exam===false?' <span class="pending">실습</span>':''}${stageChip(l)}${KVER.tag(lecFiles(l),'이 수업 자료 중 가장 최근')}</h5>
         <div class="hours">${w?`<span class="bar" style="width:${w}px"></span>`:''}<span class="n">${l.total?`기출 ${l.total}문항`:'기출 없음'}</span></div></div>
       ${done?'':yearsLine(s,l)}
       ${done?'':nav}
@@ -4142,7 +4143,7 @@ window.S3=(function(){
   }
   const hasDoc=l=>!!(l.s||l.one||(l.mine&&l.mine.length));
   function lecLinks(s, cls){
-    return s.lectures.filter(l=>lecHit(s,l)&&inT(s,l)).map(l=>`<a class="${cls}" href="#g-${s.cid}-${h(l.id)}"><span class="g-lid">${h(l.id)}</span><span class="g-lnm">${hl(l.name)}</span>${l.total?`<span class="g-lct">${l.total}</span>`:''}${l.s?(l.stage==='pre'?'<span class="rl-dot pre" title="수업 전판" aria-label="수업 전판"></span>':'<span class="rl-dot" title="수업 후 완료" aria-label="수업 후 완료"></span>'):hasDoc(l)?'<span class="rl-dot other" title="자료 있음" aria-label="자료 있음"></span>':''}</a>`);
+    return s.lectures.filter(l=>lecHit(s,l)&&inT(s,l)).map(l=>`<a class="${cls}" href="#g-${s.cid}-${h(l.id)}"><span class="g-lid">${h(l.id)}</span><span class="g-lnm">${hl(l.show||l.name)}</span>${l.total?`<span class="g-lct">${l.total}</span>`:''}${l.s?(l.stage==='pre'?'<span class="rl-dot pre" title="수업 전판" aria-label="수업 전판"></span>':'<span class="rl-dot" title="수업 후 완료" aria-label="수업 후 완료"></span>'):hasDoc(l)?'<span class="rl-dot other" title="자료 있음" aria-label="자료 있음"></span>':''}</a>`);
   }
   function renderRail(){
     $('#g-rail').innerHTML=`<li><button type="button" class="rl-subj${subj==='all'?' on':''}" data-rs="all">전체 과목</button></li>`+
@@ -4262,7 +4263,7 @@ window.S3=(function(){
     const g=kind==='q'?l.q:l.a, v=kind==='q'?l.pq:l.pa;
     if(!g&&!v) return '';
     const t=kind==='q'?'문제지':'정답·해설';
-    return `<button type="button" class="${cls}" data-pick="${kind}" data-g="${h(g||'')}" data-v="${h(v||'')}" data-gn="${l.total||0}" data-vn="${l.pn||0}" data-name="${h(l.name)}" aria-haspopup="menu" aria-expanded="false">${t}${KVER.tag([g,v],t+' (기출·변형문제 중 가장 최근)')}<span class="pk-car" aria-hidden="true">▾</span></button>`;
+    return `<button type="button" class="${cls}" data-pick="${kind}" data-g="${h(g||'')}" data-v="${h(v||'')}" data-gn="${l.total||0}" data-vn="${l.pn||0}" data-name="${h(l.show||l.name)}" aria-haspopup="menu" aria-expanded="false">${t}${KVER.tag([g,v],t+' (기출·변형문제 중 가장 최근)')}<span class="pk-car" aria-hidden="true">▾</span></button>`;
   }
   const PK=document.createElement('div'); PK.className='pk-menu'; PK.setAttribute('role','menu'); PK.hidden=true; document.body.appendChild(PK);
   let pkFrom=null;
@@ -4310,7 +4311,7 @@ window.S3=(function(){
       const tx=s&&(l.tx||[]).length ? `<button type="button" class="tt-doc tt-tx" data-tx-subj="${h(s.subject)}" data-tx-lid="${h(l.id)}">전사본</button>` : '';   // 전사본 탭의 그 수업으로
       const bulk=up ? `<button type="button" class="tt-doc tt-up tt-bulk" data-bulk="${OWNER()?'now':'mine'}" data-subj="${h(s.subject)}" data-lid="${h(l.id)}">여러 개 올리기</button>` : '';
       if(!items.length && !picks && !up && !qu && !tx) return '';
-      return `<div class="tt-docs">${many?`<span class="tt-lec">${h(l.name)}</span>`:''}${items.map(([t,p,c])=>`<a class="${c}" href="${h(blob(p))}" target="_blank" rel="noopener" data-path="${h(p)}">${h(t)}${KVER.tag(p)}</a>`).join('')}${picks}${tx}${qu}${up}${bulk}</div>`;
+      return `<div class="tt-docs">${many?`<span class="tt-lec">${h(l.show||l.name)}</span>`:''}${items.map(([t,p,c])=>`<a class="${c}" href="${h(blob(p))}" target="_blank" rel="noopener" data-path="${h(p)}">${h(t)}${KVER.tag(p)}</a>`).join('')}${picks}${tx}${qu}${up}${bulk}</div>`;
     }).join('');
     return html;
   }
@@ -4321,9 +4322,9 @@ window.S3=(function(){
     const out=[];
     ls.forEach(l=>{
       const pre=ls.length>1?(l.id+' '):'';
-      if(l.s) out.push(`<a class="tt-doc wk-act wk-study" href="${h(blob(l.s))}" target="_blank" rel="noopener" data-path="${h(l.s)}" data-label="${h(l.name+' '+studyLabel(l))}" title="${h(l.name)} 학습자료">${h(pre)}자료</a>`);
+      if(l.s) out.push(`<a class="tt-doc wk-act wk-study" href="${h(blob(l.s))}" target="_blank" rel="noopener" data-path="${h(l.s)}" data-label="${h((l.show||l.name)+' '+studyLabel(l))}" title="${h((l.show||l.name))} 학습자료">${h(pre)}자료</a>`);
       const s=SUBJ.find(x=>x.cid===l.cid);
-      if(s&&(l.tx||[]).length) out.push(`<button type="button" class="wk-act" data-tx-subj="${h(s.subject)}" data-tx-lid="${h(l.id)}" title="${h(l.name)} 전사본">${h(pre)}전사본</button>`);
+      if(s&&(l.tx||[]).length) out.push(`<button type="button" class="wk-act" data-tx-subj="${h(s.subject)}" data-tx-lid="${h(l.id)}" title="${h(l.show||l.name)} 전사본">${h(pre)}전사본</button>`);
     });
     return out.length?`<div class="wk-acts">${out.join('')}</div>`:'';
   }
@@ -5475,7 +5476,7 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
   const lecPrompt=(s,l)=>{
     const ps=l.tx||[];
     const where=ps.length>1?ps[0].replace(/\/[^/]*$/,'')+' 폴더의 전사본들':(ps[0]||'');
-    return `${s.name||s.subject} ${l.id}강 ${l.name} 전사본 정리해줘. 전사본은 ${where} 에 있어. `
+    return `${s.name||s.subject} ${l.id}강 ${l.show||l.name} 전사본 정리해줘. 전사본은 ${where} 에 있어. `
       +`필기본과 학습자료를 근거로 의학 용어를 교정하고, 교수님이 강조한 부분을 정리해줘.`;
   };
 
