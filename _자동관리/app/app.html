@@ -856,7 +856,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26122718';
+  const APP_VER='26122808';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -4108,6 +4108,7 @@ window.S3=(function(){
           s.exams.length&&a(tree(sDir(s,'문제지')),'문제지 폴더'),
           (s.lectures.some(l=>l.s))&&a(tree(sDir(s,'학습자료')),'학습자료 폴더'),
           ...(s.mine_all||[]).map(p=>a(blob(p),'<span class="g-tag">내 자료</span>'+h(mineLabel(p))+KVER.tag(p,'정리본'),'g-link g-mine',p)),
+          ...(s.links||[]).map(x=>a(x.url,'<span class="g-tag">연습</span>'+h(x.title),'g-link g-mine')),   // 자료실/<과목>/링크.json (아티팩트 등)
           a(tree(s.jaryo||('자료실/'+s.subject)),'자료실 폴더'),          // 누구나 열어 보고, 정리본은 거기서 Upload files
           (APPM&&!GUEST)&&`<button type="button" class="g-make g-now" data-bulk="${OWNER()?'now':'mine'}" data-subj="${h(s.subject)}">필기본 여러 개 올리기</button>`,
           GUEST?'':APPM?(OWNER()&&upBtn('gichul','now',s,null,'기출 정리 바로 맡기기','g-make g-now')):(CAN&&a(gichulURL(s),'기출 정리 바로 맡기기','g-make g-now')),

@@ -54,6 +54,14 @@ def jaryo_dir(subj, info):
             return f'자료실/{x}'
     return f'자료실/{SJ.folder(subj)}'
 
+def jaryo_links(jdir):
+    """자료실/<과목>/링크.json — 파일이 아닌 웹 자료(아티팩트 등). [{"title","url"}] → 앱 과목 맨 위에 링크로 나옴"""
+    f = f'{jdir}/링크.json'
+    if not os.path.isfile(f):
+        return []
+    return [{'title': x['title'], 'url': x['url']} for x in json.load(open(f, encoding='utf8')) if x['url'].startswith('https://')]
+
+
 def ls(d):
     return sorted(os.listdir(d)) if os.path.isdir(d) else []
 
@@ -142,7 +150,7 @@ for f in sorted(glob.glob('_자동관리/과목정보/*.json')):
     mine, mine_all = {}, []
     jdir = jaryo_dir(subj, info)
     for x in ls(jdir):
-        if x.startswith('.') or x.lower() == 'readme.md' or os.path.isdir(f'{jdir}/{x}'):
+        if x.startswith('.') or x.lower() == 'readme.md' or x == '링크.json' or os.path.isdir(f'{jdir}/{x}'):
             continue
         mm = re.match(r'^(\d{1,2}(?:\s*[·,~-]\s*\d{1,2})*)_', x)
         ids = [i.zfill(2) for i in re.findall(r'\d{1,2}', mm.group(1))] if mm else []
@@ -190,6 +198,7 @@ for f in sorted(glob.glob('_자동관리/과목정보/*.json')):
         'exams': exams, 'etc': extra, 'lectures': lectures,
         'mine_all': mine_all,
         'jaryo': jdir,
+        **({'links': lk} if (lk := jaryo_links(jdir)) else {}),
         'updir': f'올리기/{SF}',
         'sem': SJ.semester(subj) or 2,
         'whole_q': f'문제지/{SF}/{whole_q}' if whole_q else None,
