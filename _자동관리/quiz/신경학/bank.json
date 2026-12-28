@@ -53865,6 +53865,462 @@
 2
 ],
 "pt": "primary CNS lymphoma"
+},
+{
+"id": "x28-01",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "급성 림프모구백혈병으로 항암치료 중인 40세 남자가 부비동염 뒤 갑자기 반신마비가 왔다. 뇌 병변의 혈관벽에서 격벽이 있고 예각으로 갈라지는 가는 균사가 보였다. 원인균은?",
+"e": "격벽과 예각 분지는 Aspergillus의 특징이다. 혈관을 침범해 혈전과 출혈성 경색을 만든다.",
+"o": [
+"Mucor",
+"Candida",
+"Aspergillus",
+"Cryptococcus",
+"Histoplasma"
+],
+"a": [
+3
+],
+"pt": "Aspergillus의 형태"
+},
+{
+"id": "x28-02",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "Mucor 균사의 형태로 옳은 것은?",
+"e": "Aspergillus는 가늘고 격벽이 있으며 예각으로 갈라진다. Mucor는 미역처럼 넓고 흐물거리며 격벽이 거의 없다.",
+"o": [
+"폭이 넓고 격벽이 거의 없으며 직각에 가깝게 갈라진다.",
+"가늘고 격벽이 있으며 예각으로 갈라진다.",
+"두꺼운 점액 피막을 가진 효모이다.",
+"효모와 가성균사가 함께 보인다.",
+"세포 안에 모여 있는 작은 효모이다."
+],
+"a": [
+1
+],
+"pt": "Mucor와 Aspergillus의 비교"
+},
+{
+"id": "x28-03",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "중추신경계 진균 감염에서 혈관을 직접 침범해 혈전과 경색을 일으키는 균으로 짝지은 것은?",
+"e": "혈관염 무늬는 mucormycosis와 aspergillosis이고, Candida와 Cryptococcus는 실질을 침범해 육아종이나 농양을 만든다.",
+"o": [
+"Candida, Cryptococcus",
+"Cryptococcus, Mucor",
+"Candida, Aspergillus",
+"Cryptococcus, Histoplasma",
+"Mucor, Aspergillus"
+],
+"a": [
+5
+],
+"pt": "진균 감염의 세 무늬"
+},
+{
+"id": "x28-04",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "HIV 환자의 부검에서 basal ganglia에 비누 거품 모양의 작은 낭이 많고 염증세포는 거의 없었다. Mucin 염색에서 또렷이 보이는 것은?",
+"e": "Cryptococcus neoformans이다. 피막의 mucin이 염색되고 narrow-based budding이 보인다.",
+"o": [
+"격벽이 있는 균사의 벽",
+"효모를 둘러싼 점액 피막",
+"세포질 안의 Negri body",
+"낭미충의 두절",
+"가성균사의 마디"
+],
+"a": [
+2
+],
+"pt": "cryptococcosis"
+},
+{
+"id": "x28-05",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "뇌 단면에 점상 출혈이 여러 개 있고 현미경에서 미세농양이 보인다. Silver 염색에서 효모와 가성균사가 관찰되었다. 원인균은?",
+"e": "Candida는 앞·중대뇌동맥 영역의 microabscess와 petechial hemorrhage를 만든다.",
+"o": [
+"Aspergillus",
+"Cryptococcus",
+"Mucor",
+"Candida",
+"Toxoplasma gondii"
+],
+"a": [
+4
+],
+"pt": "candidiasis"
+},
+{
+"id": "x28-06",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "중추신경계 감염 경로와 예를 바르게 짝지은 것은?",
+"e": "척추 골수염과 감염된 치아는 local extension, 선천 기형은 direct implantation, 광견병은 말초신경을 따른 이동이다.",
+"o": [
+"Hematogenous spread - 척추 골수염",
+"Direct implantation - 감염된 치아",
+"말초신경을 따른 이동 - herpes zoster",
+"Local extension - 선천 척수수막류",
+"Retrograde venous spread - 광견병"
+],
+"a": [
+3
+],
+"pt": "감염 경로"
+},
+{
+"id": "x28-07",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "Meningoencephalitis의 정의로 옳은 것은?",
+"e": "Leptomeninges와 CSF의 염증은 meningitis이다. 뇌 실질까지 염증이 있으면 meningoencephalitis라고 한다.",
+"o": [
+"Meningitis에 뇌 실질의 염증이 더해진 상태",
+"Leptomeninges와 CSF에 국한된 염증",
+"Dura mater에만 국한된 염증",
+"뇌실과 맥락총에 국한된 염증",
+"경막하 공간에 고름이 고인 상태"
+],
+"a": [
+1
+],
+"pt": "용어의 구별"
+},
+{
+"id": "x28-08",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "급성 세균성 수막염 환자의 부검에서 뇌실 벽이 하얗게 칠해진 듯 보였다. 현미경에서 예상되는 소견은?",
+"e": "Acute suppurative ventriculitis이다. 염증이 뇌실 벽에서 실질로 스며든다.",
+"o": [
+"점액 피막을 가진 효모의 군집",
+"Ependymal cell의 핵 속 큰 봉입체",
+"뇌실 둘레의 석회화와 거대세포",
+"치즈 모양 괴사와 Langhans giant cell",
+"Ependymal cell이 사라지고 화농성 염증세포가 침윤"
+],
+"a": [
+5
+],
+"pt": "화농성 뇌실염"
+},
+{
+"id": "x28-09",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "급성 세균성 수막염에서 뇌경색이 생기는 과정으로 가장 알맞은 것은?",
+"e": "혈관 안팎의 염증으로 혈전이 생겨 혈관이 막힌다. 수두증도 주요 합병증이다.",
+"o": [
+"심장 판막의 종양 색전",
+"염증이 혈관을 침범하여 생긴 vasculitis와 thrombosis",
+"뇌실 둘레 석회화에 의한 압박",
+"세포질 inclusion에 따른 뉴런 소실",
+"봉입체를 가진 oligodendrocyte의 소실"
+],
+"a": [
+2
+],
+"pt": "세균성 수막염의 합병증"
+},
+{
+"id": "x28-10",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "Brain abscess의 조직 소견을 안쪽에서 바깥쪽으로 바르게 늘어놓은 것은?",
+"e": "가운데 괴사와 염증을 granulation tissue에서 변한 섬유 피막이 둘러싸고, 그 둘레에 gliosis와 부종이 있다.",
+"o": [
+"Gliosis와 부종, 섬유 피막, 중심 괴사",
+"섬유 피막, 중심 괴사, gliosis와 부종",
+"중심 괴사, gliosis와 부종, 섬유 피막",
+"중심 괴사, 섬유 피막, gliosis와 부종",
+"석회화, 육아종, 섬유 피막"
+],
+"a": [
+4
+],
+"pt": "brain abscess의 구조"
+},
+{
+"id": "x28-11",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "만성 중이염과 유양돌기염을 앓던 환자의 측두엽에 피막으로 둘러싸인 고름집이 생겼다. 감염 경로와 가장 흔한 원인균 무리로 옳은 것은?",
+"e": "유양돌기염과 부비동염은 local extension의 예이다. Brain abscess의 주 원인균은 streptococci와 staphylococci이다.",
+"o": [
+"혈행성 전파, Mycobacterium",
+"직접 파종, Aspergillus",
+"국소 확장, Streptococci",
+"말초신경 이동, Herpesvirus",
+"혈행성 전파, Treponema"
+],
+"a": [
+3
+],
+"pt": "brain abscess의 발생"
+},
+{
+"id": "x28-12",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "척추 골수염 환자가 등 통증 뒤 두 다리 위약과 배뇨장애를 보였다. Extradural abscess가 확인되었다. 신경학적 응급인 까닭은?",
+"e": "Extradural abscess는 골수염과 관련되고 척수를 압박한다. Bridging vein의 혈전정맥염은 subdural empyema의 합병증이다.",
+"o": [
+"척수가 압박되기 때문",
+"Bridging vein이 파열되기 때문",
+"거미막 섬유화로 수두증이 오기 때문",
+"뇌실 둘레가 석회화되기 때문",
+"말초신경이 탈수초되기 때문"
+],
+"a": [
+1
+],
+"pt": "extradural abscess"
+},
+{
+"id": "x28-13",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "결핵성 수막염에서 뇌경색을 일으키는 특징적 혈관 병변은?",
+"e": "혈관 속이 좁아져 막히면서 경색이 온다. 거미막 섬유화는 수두증을 일으킨다.",
+"o": [
+"Fibrinoid necrosis만 있는 괴사성 혈관염",
+"Microvascular proliferation",
+"균사의 혈관벽 침범",
+"Amyloid angiopathy",
+"Obliterative endarteritis"
+],
+"a": [
+5
+],
+"pt": "결핵성 수막염의 합병증"
+},
+{
+"id": "x28-14",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "뇌 실질의 경계가 뚜렷한 종괴를 절제하였다. 가운데에 치즈 모양 괴사가 있고 둘레에 giant cell을 동반한 육아종이 있다. 진단은?",
+"e": "Tuberculoma는 영상에서 뇌종양과 감별해야 한다. Caseous necrosis가 있는 육아종이 특징이다.",
+"o": [
+"Glioblastoma",
+"Tuberculoma",
+"Cerebral toxoplasmosis",
+"Metastatic carcinoma",
+"Neurosyphilis"
+],
+"a": [
+2
+],
+"pt": "tuberculoma"
+},
+{
+"id": "x28-15",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "Neurosyphilis에 대한 설명으로 옳은 것은?",
+"e": "Treponema pallidum이 원인이며 만성 수막뇌염의 형태이다.",
+"o": [
+"1기 매독의 대표 증상이다.",
+"치료하지 않은 감염의 대부분에서 생긴다.",
+"Taenia solium이 원인이다.",
+"3기 매독의 표현으로 치료하지 않은 감염의 약 10%에서 생긴다.",
+"핵 속 봉입체로 진단한다."
+],
+"a": [
+4
+],
+"pt": "neurosyphilis"
+},
+{
+"id": "x28-16",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "바이러스와 잘 침범하는 세포 또는 자리를 바르게 짝지은 것은?",
+"e": "Poliovirus는 운동뉴런, JC virus는 oligodendrocyte, rabies는 hippocampus와 소뇌의 뉴런, HSV-1은 limbic system이다.",
+"o": [
+"Poliovirus - 백질의 oligodendrocyte",
+"JC virus - 척수 앞뿔의 운동뉴런",
+"HIV - microglia와 macrophage",
+"Rabies virus - ependymal cell",
+"HSV-1 - 척수 뒤뿔의 뉴런"
+],
+"a": [
+3
+],
+"pt": "viral tropism"
+},
+{
+"id": "x28-17",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "바이러스 뇌염의 일반적 조직 소견으로 보기 어려운 것은?",
+"e": "섬유 피막에 싸인 화농성 병변은 세균에 의한 brain abscess이다.",
+"o": [
+"두꺼운 섬유 피막에 싸인 화농성 병변",
+"Microglial nodule",
+"Neuronophagia",
+"핵 또는 세포질의 inclusion body",
+"Perivascular cuffing"
+],
+"a": [
+1
+],
+"pt": "바이러스 뇌염의 공통 소견"
+},
+{
+"id": "x28-18",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "22세 남자가 발열과 이상 행동, 경련으로 와서 사망하였다. 부검에서 측두엽 아래·안쪽과 전두엽 orbital gyri에 출혈성 괴사가 있었다. 조직에서 예상되는 소견은?",
+"e": "Limbic 구조의 출혈성 괴사는 HSV-1 encephalitis의 특징이다.",
+"o": [
+"세포질 안의 Negri body",
+"피막 있는 효모",
+"치즈 모양 괴사",
+"Bradyzoite cyst",
+"Cowdry A 핵 속 봉입체"
+],
+"a": [
+5
+],
+"pt": "HSV-1 encephalitis"
+},
+{
+"id": "x28-19",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "생후 10일 신생아가 경련과 의식 저하로 사망하였다. 산모에게 성기 물집이 있었고 뇌는 광범위하게 괴사되었다. 가장 가능성 높은 원인은?",
+"e": "HSV-2는 감염된 산모에게서 분만할 때 옮아 신생아에게 급성 출혈성 괴사성 뇌염을 일으킨다.",
+"o": [
+"HSV-1",
+"HSV-2",
+"Poliovirus",
+"JC virus",
+"Rabies virus"
+],
+"a": [
+2
+],
+"pt": "HSV-2 encephalitis"
+},
+{
+"id": "x28-20",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "AIDS 환자의 뇌실 벽에서 괴사와 함께 크기가 커진 세포가 보이고 핵 속에 큰 보라색 봉입체가 있다. 이 감염이 잘 침범하는 자리는?",
+"e": "CMV encephalitis이다. 괴사성 뇌실뇌염과 맥락총염을 일으키고 아래쪽 척수와 신경뿌리도 침범한다.",
+"o": [
+"대뇌피질 3층과 5층",
+"소뇌 Purkinje cell",
+"척수 앞뿔",
+"뇌실 둘레의 subependymal 부위",
+"뇌 바닥의 dura mater"
+],
+"a": [
+4
+],
+"pt": "CMV encephalitis"
+},
+{
+"id": "x28-21",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "소아기에 poliomyelitis를 앓은 60세 환자의 척수에서 예상되는 만성 변화는?",
+"e": "급성기에는 육안으로 대부분 정상이다. 만성기에는 anterior spinal nerve root와 골격근이 위축된다.",
+"o": [
+"뒤기둥의 탈수초",
+"중심관 둘레의 석회화",
+"앞뿔의 뉴런 소실과 gliosis, 앞뿌리 위축",
+"뒤뿌리신경절의 핵 속 봉입체",
+"옆기둥의 다발성 농양"
+],
+"a": [
+3
+],
+"pt": "poliomyelitis"
+},
+{
+"id": "x28-22",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "잠복하던 Toxoplasma gondii가 면역저하 환자에서 뇌 병변을 만드는 과정으로 옳은 것은?",
+"e": "뉴런 안 cyst의 bradyzoite가 재활성화되어 tachyzoite가 되고 세포를 파괴해 여러 개의 농양을 만든다.",
+"o": [
+"Bradyzoite가 tachyzoite로 바뀌어 빠르게 증식한다.",
+"Oocyst가 뇌혈관을 직접 막는다.",
+"Tachyzoite가 oocyst로 바뀌어 뇌에서 배출된다.",
+"유충이 낭을 만들고 석회화된다.",
+"균사가 혈관벽을 침범한다."
+],
+"a": [
+1
+],
+"pt": "toxoplasmosis의 발생"
+},
+{
+"id": "x28-23",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "AIDS 환자의 뇌에 여러 개의 ring-enhancing lesion이 있다. Primary CNS lymphoma보다 toxoplasmosis를 확실히 지지하는 소견은?",
+"e": "Ring enhancement는 특이적이지 않다. CD20과 EBER 양성은 lymphoma를 뜻한다.",
+"o": [
+"MRI의 고리 모양 조영증강",
+"심부 회백질 침범",
+"CD20 양성 large B cell",
+"EBER 양성 세포",
+"면역염색에서 괴사 가장자리의 tachyzoite"
+],
+"a": [
+5
+],
+"pt": "ring-enhancing lesion의 감별"
+},
+{
+"id": "x28-24",
+"k": "v",
+"px": 1,
+"l": "28",
+"q": "경련으로 온 환자의 뇌에 얇고 반투명한 막을 가진 낭이 여러 개 있고 벽은 cuticular, cellular, reticular의 세 층이었다. 감염된 까닭으로 옳은 것은?",
+"e": "Neurocysticercosis이다. 알에서 나온 유충이 뇌에 낭을 만든다.",
+"o": [
+"고양이 배설물의 oocyst를 먹음",
+"Taenia solium의 알을 먹음",
+"모기에 물림",
+"개에게 물림",
+"오염된 흙의 포자를 흡입함"
+],
+"a": [
+2
+],
+"pt": "neurocysticercosis"
 }
 ]
 }
