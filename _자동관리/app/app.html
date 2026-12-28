@@ -856,7 +856,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26122813';
+  const APP_VER='26122814';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -5408,6 +5408,11 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
 .kn-p+.kn-p{margin-top:4px}
 .kn-ph{display:flex;align-items:center;gap:8px;margin-bottom:2px}
 .kn-t{font-size:12.5px;font-weight:700;color:var(--muted);padding:1px 8px;border-radius:999px;background:var(--soft)}
+.kn-pg{flex:none;font-size:13px;font-weight:700;color:var(--sheet);background:var(--kn);border-radius:6px;padding:1px 7px}
+.kn-pg.no{color:var(--muted);background:var(--soft);font-weight:600}
+.kn-pt{min-width:0;font-size:15px;font-weight:700;color:var(--ink);line-height:1.4;overflow-wrap:anywhere}
+.kn-pt~.kn-t{flex:none;margin-left:auto}
+.kn-pt~.kn-hl-tag{flex:none}
 .kn-hl-tag{font-size:11.5px;font-weight:700;color:var(--amber)}
 .kn-p p{margin:4px 0 0;font-size:16px;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere}
 .kn-em{background:var(--today-bg);color:var(--today-ink);border-radius:3px;padding:0 2px;font-weight:700}
@@ -5451,8 +5456,9 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
   const codeURL=q=>`https://claude.ai/code/new?q=${encodeURIComponent(q)}&repo=${encodeURIComponent(REPO())}&branch=main`;
   const LS={get:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},set:(k,v)=>{try{localStorage.setItem(k,v);}catch(e){}}};
 
-  /* srt → 문단(40–75초) 묶음. 문장(cue)마다 강조 표시한 HTML을 미리 만들어 둔다 */
-  function srtToParas(text){
+  /* srt → 문단(40–75초) 묶음. 문장(cue)마다 강조 표시한 HTML을 미리 만들어 둔다.
+     pages(전사본_<날짜>.페이지.json)가 있으면 시간 대신 매뉴얼 쪽마다 한 묶음으로 나눈다 */
+  function srtToParas(text,pages){
     const cues=[];
     String(text).replace(/\r/g,'').trim().split(/\n\n+/).forEach(b=>{
       const L=b.split('\n'), k=L.findIndex(x=>x.includes('-->'));
@@ -5463,13 +5469,22 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
       if(t) cues.push({s:sec(m[1]),e:sec(m[2]),t,h:esc(t).replace(EMPH,m=>`<span class="kn-em">${m}</span>`)});
     });
     const out=[]; let cur=null;
-    cues.forEach(c=>{
+    if(pages&&pages.length){
+      let k=-1, br=0;
+      cues.forEach(c=>{
+        let j=Math.max(k,0); while(j+1<pages.length&&pages[j+1].s<=c.s+0.05) j++;
+        if(j!==k||!cur){ k=j; cur={t:c.s,e:c.e,x:c.t,c:[c],pg:pages[j]}; br=c.s; out.push(cur); return; }
+        if(c.s-br>=40&&/[.?!다요죠까]\s*$/.test(cur.x)){ c.br=true; br=c.s; }   /* 긴 쪽은 읽기 쉽게 줄만 띄운다 */
+        cur.x+=' '+c.t; cur.e=c.e; cur.c.push(c);
+      });
+      cur=null;
+    } else cues.forEach(c=>{
       if(!cur) cur={t:c.s,e:c.e,x:c.t,c:[c]}; else { cur.x+=' '+c.t; cur.e=c.e; cur.c.push(c); }
       const d=cur.e-cur.t;
       if((d>=40&&/[.?!다요죠까]\s*$/.test(cur.x))||d>=75){ out.push(cur); cur=null; }
     });
     if(cur) out.push(cur);
-    out.forEach(p=>{ p.low=p.x.toLowerCase(); p.em=EM1.test(p.x); });
+    out.forEach(p=>{ p.low=((p.pg?p.pg.t+' ':'')+p.x).toLowerCase(); p.em=EM1.test(p.x); });
     out.end=cues.length?cues[cues.length-1].e:0;
     return out;
   }
@@ -5766,9 +5781,11 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
     const body=$('#kn-body');
     try{
       if(!state.cache[path]){
-        const r=await fetch(`https://raw.githubusercontent.com/${REPO()}/main/${enc(path)}?v=${VER()}`);
+        const raw=p=>fetch(`https://raw.githubusercontent.com/${REPO()}/main/${enc(p)}?v=${VER()}`);
+        const [r,pg]=await Promise.all([raw(path),
+          (l.pg||[]).includes(path)?raw(path.replace(/\.srt$/,'.페이지.json')).then(x=>x.ok?x.json():null).catch(()=>null):null]);
         if(!r.ok) throw new Error(r.status);
-        state.cache[path]=srtToParas(await r.text());
+        state.cache[path]=srtToParas(await r.text(),pg&&pg.pages);
       }
       if(curPath()===path) draw();
     }catch(e){
@@ -5787,7 +5804,7 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
     const qre=q?new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'):null;
     const mk=h=>qre?h.replace(/(<[^>]*>)|([^<]+)/g,(m,tag,txt)=>tag||txt.replace(qre,'<mark>$1</mark>')):h;
     body.innerHTML=rows.map(p=>
-      `<div class="kn-p${p.em?' hl':''}"><div class="kn-ph"><span class="kn-t" data-s="${p.t}" title="이 문단부터 듣기">${fmt(p.t)}</span>${p.em?'<span class="kn-hl-tag">★ 교수님 강조</span>':''}</div><p>${p.c.map(c=>`<span class="kn-c" data-s="${c.s}">${mk(c.h)}</span>`).join(' ')}</p></div>`
+      `<div class="kn-p${p.em?' hl':''}"><div class="kn-ph">${p.pg?(p.pg.p?`<b class="kn-pg">p.${esc(p.pg.p)}</b>`:'<b class="kn-pg no">매뉴얼에 없음</b>')+`<b class="kn-pt">${mk(esc(p.pg.t))}</b>`:''}<span class="kn-t" data-s="${p.t}" title="이 ${p.pg?'페이지':'문단'}부터 듣기">${fmt(p.t)}${p.pg?'–'+fmt(p.e):''}</span>${p.em?'<span class="kn-hl-tag">★ 교수님 강조</span>':''}</div><p>${p.c.map(c=>`${c.br?'</p><p>':''}<span class="kn-c" data-s="${c.s}">${mk(c.h)}</span>`).join(' ')}</p></div>`
     ).join('');
     cueEls=[...body.querySelectorAll('.kn-c')]; cueT=cueEls.map(e=>+e.dataset.s);
     if(q){ const f=body.querySelector('mark'); if(f) f.scrollIntoView({block:'nearest'}); }

@@ -78,12 +78,17 @@ def stage_of(d):
 def tx_files(d):
     """올라와 있는 강의 녹음 전사본 (전사본/*.srt 등)"""
     return [f'{d}/전사본/{x}' for x in ls(f'{d}/전사본')
-            if x.lower().endswith(('.srt', '.vtt', '.txt', '.json')) and not x.endswith('.음성.json')]
+            if x.lower().endswith(('.srt', '.vtt', '.txt', '.json')) and not x.endswith(('.음성.json', '.페이지.json'))]
 
 
 def tx_audio(d):
     """GitHub 릴리스 녹음과 연결된 전사본 (전사본_<날짜>.음성.json 이 옆에 있는 것)"""
     return [f'{d}/전사본/{x[:-len(".음성.json")]}.srt' for x in ls(f'{d}/전사본') if x.endswith('.음성.json')]
+
+
+def tx_pages(d):
+    """매뉴얼 쪽별로 나눠 보여 줄 전사본 (전사본_<날짜>.페이지.json 이 옆에 있는 것)"""
+    return [f'{d}/전사본/{x[:-len(".페이지.json")]}.srt' for x in ls(f'{d}/전사본') if x.endswith('.페이지.json')]
 
 
 def n_practice(d):
@@ -188,6 +193,7 @@ for f in sorted(glob.glob('_자동관리/과목정보/*.json')):
             'nf': note_files(f'학습자료/{SF}/{sdir}') if sdir else [],
             'tx': tx_files(f'학습자료/{SF}/{sdir}') if sdir else [],
             'au': tx_audio(f'학습자료/{SF}/{sdir}') if sdir else [],
+            **({'pg': pg} if sdir and (pg := tx_pages(f'학습자료/{SF}/{sdir}')) else {}),
             **({'mg': L['merged_into']} if L.get('merged_into') else {}),   # 앞 수업과 합친 수업 — 전사본 탭이 「없음」 대신 앞 수업 줄에 묶어 보여 준다
         })
     extra = counts.get('99', {})
