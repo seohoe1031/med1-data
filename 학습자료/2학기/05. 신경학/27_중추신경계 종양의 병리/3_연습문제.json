@@ -1,0 +1,362 @@
+[
+ {
+  "stem": "58세 남자가 심정지 후 약 15분 만에 순환이 회복되었으나 의식이 돌아오지 않고 24시간 뒤 사망하였다. 부검한 해마에서 가장 기대되는 소견은?",
+  "choices": [
+   "둥글게 부푼 세포체와 가장자리로 밀린 핵",
+   "세포질 안의 Negri body",
+   "쪼그라든 세포체, 진한 핵, 붉은 세포질",
+   "신경세포 소실과 뚜렷한 섬유성 gliosis만 관찰됨",
+   "연막 아래 동심원 모양의 PAS 양성 구조물"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "비가역 허혈 손상 6~12시간 뒤 red neuron이 보인다. 섬유성 gliosis는 훨씬 뒤에 나타난다.",
+  "point": "급성 뉴런 손상"
+ },
+ {
+  "stem": "급성 뉴런 손상과 만성 뉴런 손상을 비교한 것으로 옳은 것은?",
+  "choices": [
+   "만성 손상에서는 신경세포 소실과 gliosis가 나타난다.",
+   "만성 손상의 대표 소견은 red neuron이다.",
+   "급성 손상은 apoptosis가 주된 경로이다.",
+   "급성 손상은 여러 해에 걸친 퇴행성 질환에서 나타난다.",
+   "만성 손상은 심한 저혈당 6시간 뒤에 뚜렷해진다."
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "급성은 시간 단위의 허혈·저혈당으로 괴사가 일어나 red neuron이 되고, 만성은 synaptic loss와 apoptosis를 거쳐 신경세포 소실과 gliosis가 남는다.",
+  "point": "급성·만성 비교"
+ },
+ {
+  "stem": "운동신경의 축삭이 절단된 뒤 척수 앞뿔세포에서 세포체가 둥글게 부풀고 핵이 가장자리로 밀려 있었다. 이 변화의 의미로 옳은 것은?",
+  "choices": [
+   "비가역적 허혈 괴사",
+   "바이러스 감염에 따른 봉입체 형성",
+   "노화에 따른 지질 축적",
+   "잘못 접힌 단백질의 축적",
+   "축삭을 재생하려고 단백질 합성을 늘린 반응"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Central chromatolysis이다. 죽는 모습이 아니라 재생하려는 모습이라는 점이 red neuron과 다르다.",
+  "point": "central chromatolysis"
+ },
+ {
+  "stem": "전체 뇌 허혈에 가장 먼저 손상되는 세포를 모아 놓은 것은?",
+  "choices": [
+   "해마 CA3 과립세포, 소뇌 과립세포, 피질 1층 세포",
+   "해마 CA1 추체세포, 소뇌 Purkinje 세포, 피질 3·5층 추체세포",
+   "해마 CA1 추체세포, 소뇌 분자층 세포, 피질 2·4층 세포",
+   "흑색질 도파민 세포, 청색반점 세포, 피질 1층 세포",
+   "척수 앞뿔세포, 뒤뿌리신경절 세포, 소뇌 과립세포"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "같은 손상에도 특정 뉴런이 먼저 죽는 성질을 selective vulnerability라고 한다.",
+  "point": "selective vulnerability"
+ },
+ {
+  "stem": "밀폐된 방에서 일산화탄소에 중독된 환자에서 허혈에 약한 부위에 더해 양쪽으로 괴사가 잘 생기는 곳은?",
+  "choices": [
+   "Mammillary body",
+   "Substantia nigra",
+   "Red nucleus",
+   "Globus pallidus",
+   "Pineal gland"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "일산화탄소 중독은 양쪽 globus pallidus 괴사가 특징이다. Substantia nigra는 Parkinson disease에서 신경세포가 사라지는 곳이다.",
+  "point": "손상에 따라 다른 취약 부위"
+ },
+ {
+  "stem": "Gliosis에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "허혈 손상에서만 나타난다.",
+   "희소돌기아교세포가 비대해진 것이다.",
+   "별아교세포의 비대와 증식으로 GFAP 발현이 늘어난다.",
+   "손상 원인을 구별하는 데 가장 유용하다.",
+   "말이집 소실을 뜻하며 Luxol fast blue로 확인한다."
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "모든 CNS 손상에서 나타나는 가장 중요한 표지이지만 원인을 알려 주지는 않는다.",
+  "point": "gliosis"
+ },
+ {
+  "stem": "뇌 조직에서 희소돌기아교세포의 핵 안에 봉입체가 보였다. 가장 먼저 생각할 질환은?",
+  "choices": [
+   "진행성 다초점 백질뇌병증(PML)",
+   "Parkinson disease",
+   "다계통위축(MSA)",
+   "Alzheimer disease",
+   "광견병"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "핵 속 봉입체는 PML, 세포질 속 α-synuclein 봉입체는 MSA이다.",
+  "point": "희소돌기아교세포 봉입체"
+ },
+ {
+  "stem": "85세 환자의 부검에서 연막 바로 아래와 혈관 둘레에 둥글고 동심원 층을 이룬 PAS 양성 구조물이 많이 보였다. 이 구조물은?",
+  "choices": [
+   "Rosenthal fiber",
+   "Psammoma body",
+   "Lewy body",
+   "Negri body",
+   "Corpora amylacea"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "노화에 따라 별아교세포 돌기에 쌓이는 구조물이다. Psammoma body는 수막종의 층진 석회화이다.",
+  "point": "corpora amylacea"
+ },
+ {
+  "stem": "Luxol fast blue 염색에서 백질 일부가 파랗게 염색되지 않았다. 해석으로 옳은 것은?",
+  "choices": [
+   "신경세포체가 소실되었다.",
+   "말이집이 소실되었다.",
+   "별아교세포가 증식하였다.",
+   "미세아교세포 결절이 생겼다.",
+   "뇌실막이 벗겨졌다."
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "LFB는 말이집을 파랗게 물들인다. 탈색된 곳이 탈수초 부위이다.",
+  "point": "특수염색"
+ },
+ {
+  "stem": "뇌 생검에서 작은 괴사 부위에 길쭉한 핵의 세포가 모여 결절을 이루고, 죽어 가는 신경세포를 둘러싸고 있었다. 이 세포와 떠올릴 상황으로 옳은 것은?",
+  "choices": [
+   "Ependymal cell, 수두증",
+   "Astrocyte, 고암모니아혈증",
+   "Oligodendrocyte, 탈수초 질환",
+   "Microglia, 바이러스 뇌염",
+   "Schwann cell, 축삭 절단"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "Microglial nodule과 neuronophagia이다. 바이러스 뇌염을 떠올리게 하는 소견이다.",
+  "point": "microglia의 반응"
+ },
+ {
+  "stem": "IDH1 돌연변이가 신경교종을 일으키는 과정으로 옳은 것은?",
+  "choices": [
+   "효소 기능이 완전히 없어져 ATP가 고갈된다.",
+   "MAP kinase 경로가 계속 활성화된다.",
+   "새 기능을 얻은 효소가 2-HG를 만들어 메틸화 조절이 흐트러지고 분화가 막힌다.",
+   "Merlin 단백질이 없어진다.",
+   "p16이 없어져 세포주기가 멈추지 않는다."
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Gain-of-function 변이로 oncometabolite인 2-hydroxyglutarate가 쌓인다. 신경교종 발생의 가장 이른 사건이다.",
+  "point": "IDH mutation의 기전"
+ },
+ {
+  "stem": "38세 여자의 이마엽 종양이다. 침윤하는 각진 핵의 별아교세포 종양으로 분열과 괴사, 미세혈관 증식이 없다. IDH1 R132H 양성, ATRX 소실, 1p/19q 유지, CDKN2A 결손 없음. 통합 진단은?",
+  "choices": [
+   "Astrocytoma, IDH-mutant, grade 2",
+   "Oligodendroglioma, grade 2",
+   "Glioblastoma, IDH-wildtype, grade 4",
+   "Astrocytoma, IDH-mutant, grade 4",
+   "Pilocytic astrocytoma, grade 1"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "IDH 변이와 ATRX 소실이면 astrocytoma이고, 분열·괴사·MVP·CDKN2A 결손이 모두 없으므로 grade 2이다.",
+  "point": "integrated diagnosis"
+ },
+ {
+  "stem": "41세 남자의 IDH-mutant astrocytoma이다. 분열은 드물고 괴사와 미세혈관 증식도 없지만 CDKN2A homozygous deletion이 확인되었다. CNS WHO grade는?",
+  "choices": [
+   "Grade 1",
+   "Grade 2",
+   "Grade 3",
+   "등급을 매길 수 없음",
+   "Grade 4"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "IDH-mutant astrocytoma에서 CDKN2A homozygous deletion은 조직 모양과 관계없이 grade 4이다.",
+  "point": "분자가 바꾸는 등급"
+ },
+ {
+  "stem": "45세 남자의 대뇌 종양에서 미세혈관 증식과 괴사가 보였다. IDH1 R132H 염색 양성, ATRX 소실, 1p/19q는 유지되었다. 진단은?",
+  "choices": [
+   "Glioblastoma, IDH-wildtype, grade 4",
+   "Astrocytoma, IDH-mutant, grade 4",
+   "Astrocytoma, IDH-mutant, grade 3",
+   "Oligodendroglioma, grade 3",
+   "Diffuse midline glioma, grade 4"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "IDH 변이가 있으면 grade 4 소견을 보여도 glioblastoma라고 부르지 않는다.",
+  "point": "분류의 변화"
+ },
+ {
+  "stem": "IDH-mutant astrocytoma의 grade 2와 grade 3을 가르는 가장 중요한 조직 소견은?",
+  "choices": [
+   "석회화",
+   "미세낭 변화",
+   "괴사",
+   "유사분열 증가와 뚜렷한 핵 이형성",
+   "미세혈관 증식"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "Grade 3에서는 분열이 쉽게 보이고 이형성이 뚜렷하다. 괴사나 미세혈관 증식이 있으면 grade 4이다.",
+  "point": "astrocytoma의 grade"
+ },
+ {
+  "stem": "성인의 IDH-wildtype diffuse astrocytoma에서 괴사와 미세혈관 증식이 없을 때, 하나만 있어도 glioblastoma로 진단할 수 있는 변화가 아닌 것은?",
+  "choices": [
+   "TERT promoter mutation",
+   "EGFR amplification",
+   "MGMT promoter methylation",
+   "7번 염색체 gain과 10번 loss",
+   "EGFR amplification과 TERT promoter mutation의 동시 존재"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "MGMT promoter methylation은 알킬화제 반응을 예측하는 표지이지 진단 기준이 아니다.",
+  "point": "glioblastoma의 분자 진단 기준"
+ },
+ {
+  "stem": "Glioblastoma에서 미세혈관 증식(MVP)이 생기는 과정으로 옳은 것은?",
+  "choices": [
+   "빠른 성장으로 저산소에 놓인 세포가 VEGF를 분비한다.",
+   "EBV에 감염된 B세포가 혈관을 침범한다.",
+   "Merlin 소실로 수막세포가 증식한다.",
+   "2-HG가 혈관 내피를 직접 괴사시킨다.",
+   "석회화가 혈관 벽을 두껍게 만든다."
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "빠른 성장, 저산소, 괴사와 VEGF 증가, MVP로 이어진다. 혈관 벽 세포가 겹겹이 늘어 사구체처럼 보인다.",
+  "point": "MVP의 기전"
+ },
+ {
+  "stem": "63세 환자의 조영증강 MRI에서 고리 모양 조영증강이 보였고 glioblastoma로 진단되었다. 고리의 가운데가 어둡게 보이는 까닭은?",
+  "choices": [
+   "석회화가 있기 때문",
+   "뇌척수액이 정상적으로 고여 있기 때문",
+   "정상 백질이 남아 있기 때문",
+   "지방 조직이 들어 있기 때문",
+   "종양 가운데가 괴사되었기 때문"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "혈액뇌장벽이 무너진 살아 있는 가장자리만 조영증강되고 가운데는 괴사이다.",
+  "point": "영상과 병리의 연결"
+ },
+ {
+  "stem": "Oligodendroglioma와 IDH-mutant astrocytoma를 구별하는 검사 결과로 oligodendroglioma에 맞는 것은?",
+  "choices": [
+   "ATRX 소실, 1p/19q 유지",
+   "ATRX 유지, 1p/19q codeletion",
+   "IDH-wildtype, EGFR amplification",
+   "p53 과발현, ATRX 소실",
+   "KIAA1549::BRAF fusion"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "두 종양 모두 IDH 변이가 있다. ATRX와 1p/19q로 가른다.",
+  "point": "oligodendroglioma 확진"
+ },
+ {
+  "stem": "8세 여아의 소뇌에서 낭종과 벽결절을 보이는 종양이 있고 Rosenthal fiber가 관찰되었다. 일부에서 미세혈관 증식도 보였다. 옳은 설명은?",
+  "choices": [
+   "미세혈관 증식이 있으므로 grade 4이다.",
+   "IDH 돌연변이가 가장 흔하다.",
+   "뇌척수액으로 흔히 퍼져 방사선치료가 꼭 필요하다.",
+   "절제만으로 치료되는 경우가 많고 BRAF fusion이 흔하다.",
+   "Homer Wright rosette가 진단에 필수이다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "Pilocytic astrocytoma는 grade 1이며 MVP나 괴사가 있어도 나쁜 예후를 뜻하지 않는다.",
+  "point": "pilocytic astrocytoma"
+ },
+ {
+  "stem": "넷째뇌실 종양의 현미경 소견에서 가운데가 빈 관을 종양세포가 둘러싼 구조와, 혈관 둘레에 핵이 없는 분홍색 띠를 두고 종양세포가 둘러싼 구조가 함께 보였다. 진단은?",
+  "choices": [
+   "Medulloblastoma",
+   "Meningioma",
+   "Ependymoma",
+   "Pilocytic astrocytoma",
+   "Oligodendroglioma"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "True rosette와 perivascular pseudorosette이다. Homer Wright rosette는 가운데가 neuropil이다.",
+  "point": "rosette 비교"
+ },
+ {
+  "stem": "Meningioma를 atypical meningioma(grade 2)로 진단하는 근거가 되는 것은?",
+  "choices": [
+   "뇌 실질 침범",
+   "많은 psammoma body",
+   "EMA 양성",
+   "두개골 침범",
+   "Dura mater 부착"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "뇌 침범이나 10 고배율 시야에서 분열 4개 이상이면 grade 2이다. 뼈 침범은 기준에 들어가지 않는다.",
+  "point": "atypical meningioma"
+ },
+ {
+  "stem": "Medulloblastoma의 분자 아형에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "아형에 따라 WHO grade가 1에서 4까지 나뉜다.",
+   "WNT 활성형은 전이가 잦고 예후가 가장 나쁘다.",
+   "Group 3은 5년 생존율이 거의 100%이다.",
+   "Group 4는 가장 드문 군이다.",
+   "SHH 활성형은 TP53 돌연변이가 있으면 예후가 나쁘다."
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "모두 grade 4이지만 예후는 다르다. WNT형이 가장 좋고 group 3이 나쁘며 group 4가 가장 흔하다.",
+  "point": "medulloblastoma 분자 아형"
+ },
+ {
+  "stem": "66세 환자의 대뇌 심부 종괴 생검에서 큰 비정형 림프구가 혈관 둘레에 모여 있고 CD20 양성이었다. 면역저하 환자에서 이 종양과 관련된 바이러스는?",
+  "choices": [
+   "HPV",
+   "EBV",
+   "HTLV-1",
+   "CMV",
+   "JC virus"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Primary CNS lymphoma는 대부분 diffuse large B-cell lymphoma이며 면역저하 환자에서는 EBER 양성이다.",
+  "point": "primary CNS lymphoma"
+ }
+]
