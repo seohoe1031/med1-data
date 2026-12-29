@@ -154,7 +154,7 @@ jobs:
     needs: [plan, part]
     if: ${{ inputs.test_seconds == '0' || inputs.test_seconds == '' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 40   # 저장소가 커서 내려받기만 7분 걸릴 때가 있다(2026-12-29 9교시가 10분 제한에 걸림)
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
