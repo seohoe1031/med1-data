@@ -856,7 +856,7 @@ window.KVER=(function(){
   const tag=(ps,what)=>{ const v=newest(ps); return v?`<span class="kver${fresh(v)?' new':''}" title="${esc((what?what+' · ':'')+when(v)+' (한국 시간)에 마지막으로 바뀐 판')}">ver. ${show(v)}</span>`:''; };
   const label=ps=>{ const v=newest(ps); return v?'ver. '+show(v):''; };
   /* 앱 본체 버전 — app.html 을 고치면 반영 시각(한국 시간 YYMMDDHH)으로 바꾼다(기출 풀이 앱의 VER 와 같은 규칙) */
-  const APP_VER='26122910';
+  const APP_VER='26122918';
   const all=o=>Object.values(o||{});
   const D={sem1:''};      /* 1학기 자료 목록 갱신 시각 (sem1d 가 넣어 줌) */
   let cur='';
@@ -5515,11 +5515,35 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
     au.url=URL.createObjectURL(file); au.name=file.name; au.parts=null; au.k=-1; au.path=curPath();
     audio.src=au.url; audio.playbackRate=au.rate;
   }
-  function loadPart(k,off,play,src){
-    au.k=k; au.off=off; au.alt=!!src; audio.preload='metadata'; audio.src=src||au.parts[k].url;
-    audio.addEventListener('loadedmetadata',()=>{ audio.playbackRate=au.rate; if(off>0) audio.currentTime=off; },{once:true});
-    if(play) audio.play().catch(()=>{});   /* 누른 순간에 play (휴대폰은 누른 순간에만 재생 허락) */
+  /* 녹음 서버가 오류도 없이 멈춰 있을 때가 있다(2026-12-29): 7초 안에 소리가 안 나오면 다시 요청 → 릴리스 주소 순으로 바꿔 받는다 */
+  const say=x=>{ const h=$('#kn-hint'); if(h) h.textContent=x; };
+  let wt=0, tries=0;
+  const calm=()=>{ clearTimeout(wt); wt=0; };
+  function watch(play){
+    calm(); const k=au.k, path=au.path;
+    wt=setTimeout(()=>{ if(!au.parts||au.k!==k||au.path!==path||audio.readyState>=3) return;
+      retry(play); },7000);
   }
+  function retry(play){
+    const p=au.parts&&au.parts[au.k]; if(!p) return;
+    const at=audio.readyState>=1&&audio.currentTime>0?audio.currentTime:(au.off||0);
+    tries++;
+    if(tries===1){ say('녹음 연결이 느려 다시 받는 중…'); loadPart(au.k,at,play,p.url+'?r='+Date.now(),true); }
+    else if(tries===2&&p.alt){ say('다른 주소로 녹음을 받는 중…'); loadPart(au.k,at,play,p.alt,true); }
+    else { calm(); say(navigator.onLine===false?'인터넷 연결이 끊겼어요. 연결 후 다시 눌러 주세요.':'녹음을 받지 못했어요. 문장을 다시 눌러 주세요.'); au.k=-1; tries=0; }
+  }
+  const go=()=>audio.play().catch(e=>{ if(e&&e.name==='NotAllowedError') say('브라우저가 재생을 막았어요. ▶ 를 한 번 더 눌러 주세요.'); });
+  function loadPart(k,off,play,src,again){
+    if(!again) tries=0;
+    au.k=k; au.off=off; audio.preload='metadata'; audio.src=src||au.parts[k].url;
+    if(!again&&play) say('녹음 불러오는 중…');
+    const s=audio.src;
+    audio.addEventListener('loadedmetadata',()=>{ if(audio.src!==s) return; audio.playbackRate=au.rate; if(off>0) audio.currentTime=off; },{once:true});
+    if(play){ go(); watch(true); }   /* 누른 순간에 play (휴대폰은 누른 순간에만 재생 허락) */
+  }
+  audio.addEventListener('playing',()=>{ calm(); tries=0; if(au.parts) say('🎧 수업 녹음'); });
+  audio.addEventListener('waiting',()=>{ if(au.parts&&au.k>=0&&!audio.paused) watch(true); });
+  audio.addEventListener('pause',()=>{ if(audio.readyState>=1) calm(); });
   function flash(){ const b=$('.kn-au'); if(b){ b.classList.remove('flash'); void b.offsetWidth; b.classList.add('flash'); b.scrollIntoView({block:'nearest'}); } }
   function seek(t,play=true){
     if(!ready()){ flash(); return; }
@@ -5527,7 +5551,8 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
     if(au.parts){
       let k=0; au.parts.forEach((p,j)=>{ if(p.start<=t) k=j; });
       if(k!==au.k) loadPart(k,t-au.parts[k].start,play);
-      else { audio.currentTime=t-au.parts[k].start; if(play) audio.play().catch(()=>{}); }
+      else if(audio.readyState<1) loadPart(k,t-au.parts[k].start,play);   /* 아직 못 받은 채 다시 누르면 새로 요청 */
+      else { audio.currentTime=t-au.parts[k].start; if(play) go(); }
     } else { audio.currentTime=t; if(play) audio.play().catch(()=>{}); }
   }
   const skip=d=>{ if(ready()) seek(absT()+d,!audio.paused); };
@@ -5562,9 +5587,9 @@ header.top h1,.rvw .s1-title,.date-heading,.rvw .subject-head h2{font-family:var
   audio.addEventListener('pause',()=>{ const b=$('#kn-play'); if(b) b.textContent='▶'; if(ready()) LS.set('kn-pos:'+au.path,String(Math.floor(absT()))); });
   audio.addEventListener('error',()=>{
     if(!au.parts||!audio.getAttribute('src')) return;
-    const p=au.parts[au.k];
-    if(p&&p.alt&&!au.alt){ loadPart(au.k,au.off||0,true,p.alt); return; }   /* Pages 에 아직 없으면 릴리스 주소로 한 번 더 */
-    const h=$('#kn-hint'); if(h) h.textContent=navigator.onLine===false?'인터넷 연결이 끊겼어요. 연결 후 다시 눌러 주세요.':'이 기기에서 녹음을 재생하지 못했어요. 잠시 뒤 다시 시도해 주세요.';
+    if(au.k<0) return;
+    if(!tries) tries=1;   /* 오류가 분명하면(Pages 에 아직 없음) 바로 릴리스 주소로 */
+    retry(true);
   });
 
   /* 휴대폰 잠금화면·이어폰 버튼 */
