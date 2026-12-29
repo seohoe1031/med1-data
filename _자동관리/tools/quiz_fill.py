@@ -44,7 +44,7 @@ def study_dirs(key):
     out = []
     for d in sorted(glob.glob(os.path.join(ROOT, '학습자료', '*', '*', '*', ''))):
         d = d.rstrip('/')
-        m = re.match(r'(\d+[a-z]?)_', os.path.basename(d))
+        m = re.match(r'(\d+)_', os.path.basename(d))
         if m and subjects.key(os.path.basename(os.path.dirname(d))) == key:
             out.append((m.group(1).zfill(2), d))
     return out
@@ -145,7 +145,7 @@ def check(key, lec):
         if qs[:len(before)] != before:
             warn.append(f'{os.path.basename(d)}: 이미 올라간 앞 {len(before)}문항이 바뀌었다 — 일부러 고친 게 아니면 되돌릴 것')
         for n, q in enumerate(qs, 1):
-            tag = f'{os.path.basename(d).split('_')[0]}-{n}'
+            tag = f'{os.path.basename(d)[:2]}-{n}'
             if QP.item(q, lec, 'x') is None:
                 bad.append(f'{tag}: 정답 번호가 보기와 안 맞음')
                 continue

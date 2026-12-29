@@ -8,8 +8,8 @@
 """
 import glob, os, re
 
-OLD = re.compile(r'^(\d{2}[a-z]?_.*)_학습자료(\(수업 [전후]\))?\.pdf$')     # 예전 이름
-NEW = re.compile(r'^\d{2}[a-z]?_[^_]+\.pdf$')                               # 번호_수업명.pdf
+OLD = re.compile(r'^(\d{2}_.*)_학습자료(\(수업 [전후]\))?\.pdf$')     # 예전 이름
+NEW = re.compile(r'^\d{2}_[^_]+\.pdf$')                               # 번호_수업명.pdf
 
 
 def is_study(x):
@@ -31,7 +31,7 @@ def main():
         by_lid = {}
         for x in sorted(os.listdir(sdir)):
             if is_study(x) and os.path.isfile(sdir + x):
-                by_lid.setdefault(x.split('_')[0], []).append(x)
+                by_lid.setdefault(x[:2], []).append(x)
         for files in by_lid.values():
             if len(files) > 1:                                  # 수업 후판이 있으면 수업 전판은 필요 없음
                 st = {x: stage(sdir + x) for x in files}

@@ -60,7 +60,7 @@ def main():
     found = {}                                  # 과목키 → [(폴더번호, 수업명, 문항들)]
     for f in sorted(glob.glob(os.path.join(ROOT, '학습자료', '*', '*', '*', '3_연습문제.json'))):
         lecdir, subjdir = os.path.basename(os.path.dirname(f)), os.path.basename(os.path.dirname(os.path.dirname(f)))
-        m = re.match(r'(\d+[a-z]?)_(.+)', lecdir)
+        m = re.match(r'(\d+)_(.+)', lecdir)
         if not m:
             continue
         try:
