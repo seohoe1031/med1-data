@@ -143,6 +143,12 @@ def title_part(name):
     return s.strip(' _-')
 
 
+def no_writer(name):
+    """공개 저장소·기록에 남길 이름에서 필기한 사람 이름(끝의 `_이름`)을 뺀다. '…(박성현pf)_홍길동.pdf' → '…(박성현pf).pdf'"""
+    s = unicodedata.normalize('NFC', name)
+    return re.sub(r'(\([^()]*(?:pf|교수)[^()]*\))\s*_\s*[^_/()]*?(?=(?:\.pdf)?$)', r'\1', s, flags=re.I)
+
+
 def find_lectures(key, name, tt, all_table, sub_table):
     """→ ([(과목키, id, 수업명)], 어떻게 찾았는지)"""
     parsed = T.parse_folder(name)
@@ -198,7 +204,7 @@ def run_subject(key, conf, dry=False, test=0, folder_override=None):
         targets = [T.lec_target(h)[0] for h in hits]
         targets = [t for i, t in enumerate(targets) if t not in targets[:i]]
         where = ', '.join(t.name for t in targets) or f'자료실/{SJ.folder(key)}'
-        log(f'- {f["path"]}  →  {where}  ({how})')
+        log(f'- {no_writer(f["path"])}  →  {where}  ({how})')
         if dry:
             continue
         work = Path(tempfile.mkdtemp(prefix='pilya_'))
@@ -206,9 +212,9 @@ def run_subject(key, conf, dry=False, test=0, folder_override=None):
             src = work / 'src.pdf'
             size = download(f['id'], src)
             b, a, st = CP.compress(str(src))
-            log('  ' + CP.report(f['name'], (b, a, st)))
+            log('  ' + CP.report(no_writer(f['name']), (b, a, st)))
             if test:
-                SUMMARY.append(f'| {f["name"]} | {where} | {b/1048576:.1f}MB → {a/1048576:.1f}MB |')
+                SUMMARY.append(f'| {no_writer(f["name"])} | {where} | {b/1048576:.1f}MB → {a/1048576:.1f}MB |')
                 continue
             paths = []
             if targets:
@@ -219,20 +225,20 @@ def run_subject(key, conf, dry=False, test=0, folder_override=None):
             else:
                 jd = ROOT / '자료실' / SJ.folder(key)
                 jd.mkdir(parents=True, exist_ok=True)
-                dst = jd / re.sub(r'[\\/:*?"<>|]', '_', f['name'])
+                dst = jd / re.sub(r'[\\/:*?"<>|]', '_', no_writer(f['name']))
                 if dst.exists():
                     dst = dst.with_name(dst.stem + f'_{f["id"][:6]}.pdf')
                 shutil.copyfile(src, dst)
                 paths.append(str(dst.relative_to(ROOT)))
-            done[f['id']] = {'name': f['name'], 'drive_path': f['path'], 'size': size,
+            done[f['id']] = {'name': no_writer(f['name']), 'drive_path': no_writer(f['path']), 'size': size,
                              'saved': paths, 'how': how,
                              'at': datetime.now(KST).strftime('%Y-%m-%d %H:%M')}
-            added.append((f['name'], paths, b, a))
-            SUMMARY.append(f'| {f["name"]} | {", ".join(paths)} | {b/1048576:.1f}MB → {a/1048576:.1f}MB |')
+            added.append((no_writer(f['name']), paths, b, a))
+            SUMMARY.append(f'| {no_writer(f["name"])} | {", ".join(paths)} | {b/1048576:.1f}MB → {a/1048576:.1f}MB |')
         except Exception as e:      # noqa: BLE001 — 한 파일이 막혀도 나머지는 계속
             log(f'  [CHECK] 건너뜀(다음 번에 다시): {e}')
             nfail += 1
-            SUMMARY.append(f'| {f["name"]} | 실패: {e} | |')
+            SUMMARY.append(f'| {no_writer(f["name"])} | 실패: {e} | |')
         finally:
             shutil.rmtree(work, ignore_errors=True)
     if added and not dry and not test:
