@@ -136,7 +136,7 @@ def main():
         Ls = {x['id']: x for x in inf['lectures']}
         want = ST.find_lecture(inf, a.lecture)['id'] if a.lecture else None
         for src in sorted(glob.glob(os.path.join(ROOT, '학습자료', SJ.folder(subj), '*', '3_연습문제.json'))):
-            lid = os.path.basename(os.path.dirname(src))[:2]
+            lid = os.path.basename(os.path.dirname(src)).split('_')[0]
             if lid not in Ls or (want and lid != want):
                 continue
             seen.add(os.path.relpath(src, ROOT))

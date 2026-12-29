@@ -32,7 +32,7 @@ def target(path):
         return None
     top, sem, subj, rest = a[0], a[1], a[2], a[3:]
     name = rest[-1]
-    lec = (re.match(r'^(\d\d)_', name) or re.match(r'^(\d\d)_', rest[0]) or [None, None])[1]
+    lec = (re.match(r'^(\d\d[a-z]?)_', name) or re.match(r'^(\d\d[a-z]?)_', rest[0]) or [None, None])[1]
     base = f'{SEM[sem]}/{subj}'
     if top in ('문제지', '해설지'):
         folder = '02. 기출 문제지' if top == '문제지' else '03. 기출 정답·해설'
@@ -84,7 +84,7 @@ def parse_lecs(s):
         if '-' in part:
             x, y = part.split('-'); out |= {f'{i:02d}' for i in range(int(x), int(y) + 1)}
         elif part.strip():
-            out.add(f'{int(part):02d}')
+            out.add(re.sub(r'^\d(?=[a-z]?$)', lambda m: m.group().zfill(2), part.strip()))
     return out
 
 
@@ -122,7 +122,7 @@ def main():
     if o.subject or o.lectures or o.kind:
         lecs, kinds = parse_lecs(o.lectures), set((o.kind or '').split(',')) - {''}
         items = [i for i in items if (not o.subject or o.subject.replace(' ', '') in i['subj'].replace(' ', ''))
-                 and (lecs is None or i['lec'] in lecs or i['lec'] is None) and (not kinds or i['kind'] in kinds)]
+                 and (lecs is None or i['lec'] is None or i['lec'] in lecs or i['lec'][:2] in lecs) and (not kinds or i['kind'] in kinds)]
     if not items:
         print('새로 올릴 파일이 없습니다. (드라이브가 GitHub 와 같습니다)'); return
 
