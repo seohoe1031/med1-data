@@ -1,6 +1,6 @@
 [
  {
-  "stem": "만성 진행성 외안근마비(CPEO)에 대한 설명으로 옳은 것은?",
+  "stem": "CPEO에 대한 설명으로 옳은 것은?",
   "choices": [
    "동공 이상이 흔히 동반된다",
    "갑자기 생기며 심한 안구통이 있다",
@@ -17,11 +17,11 @@
  {
   "stem": "CPEO 환자의 근육생검에서 보이는 특징적인 소견은?",
   "choices": [
-   "ragged red fiber",
+   "Ragged red fiber",
    "신경근접합부의 IgG 침착",
-   "근섬유 다발 주위의 위축",
+   "Perifascicular atrophy",
    "근섬유의 지방 치환",
-   "혈관벽의 섬유소양 괴사"
+   "혈관벽의 fibrinoid necrosis"
   ],
   "answer": [
    1
@@ -41,22 +41,22 @@
   "answer": [
    4
   ],
-  "explanation": "외안근은 단위 면적당 ATP를 가장 많이 쓰는 근육이라 에너지 생산이 떨어지면 먼저 증상이 난다. GQ1b는 밀러피셔 증후군과 관련된다.",
+  "explanation": "외안근은 단위 면적당 ATP를 가장 많이 쓰는 근육이라 에너지 생산이 떨어지면 먼저 증상이 난다. GQ1b는 Miller Fisher syndrome과 관련된다.",
   "point": "CPEO의 원인"
  },
  {
   "stem": "미토콘드리아 DNA의 변이가 세 배엽 모두로 분포하여 외안근뿐 아니라 심장과 뇌까지 침범하는 질환은?",
   "choices": [
-   "Miller Fisher 증후군",
-   "Kearns-Sayre 증후군",
-   "Horner 증후군",
-   "Lambert-Eaton 근무력증후군",
-   "Holmes-Adie 증후군"
+   "Miller Fisher syndrome",
+   "Kearns-Sayre syndrome",
+   "Horner's syndrome",
+   "Lambert-Eaton syndrome",
+   "Holmes-Adie syndrome"
   ],
   "answer": [
    2
   ],
-  "explanation": "같은 변이라도 근육에만 머물면 CPEO, 세 배엽 모두로 가면 Kearns-Sayre 증후군이 된다.",
+  "explanation": "같은 변이라도 근육에만 머물면 CPEO, 세 배엽 모두로 가면 Kearns-Sayre syndrome이 된다.",
   "point": "CPEO와 Kearns-Sayre 증후군"
  },
  {
@@ -75,7 +75,7 @@
   "point": "CPEO의 안저 소견"
  },
  {
-  "stem": "밀러피셔 증후군의 세 징후로 옳은 것은?",
+  "stem": "Miller Fisher syndrome의 세 징후로 옳은 것은?",
   "choices": [
    "축동, 안검하수, 무한증",
    "안진, 머리 끄덕임, 고개 기울임",
@@ -90,7 +90,7 @@
   "point": "밀러피셔 증후군"
  },
  {
-  "stem": "밀러피셔 증후군에서 시력이 대개 보존되는 까닭은?",
+  "stem": "Miller Fisher syndrome에서 시력이 대개 보존되는 까닭은?",
   "choices": [
    "시신경은 혈액뇌장벽의 보호를 받기 때문",
    "항체가 아세틸콜린 수용체에만 붙기 때문",
@@ -101,14 +101,14 @@
   "answer": [
    1
   ],
-  "explanation": "anti-GQ1b 항체는 3·4·6번 뇌신경을 공격한다. 시신경은 혈액뇌장벽이 보호해 시력이 떨어지지 않는다. 동공은 약 50%에서 침범된다.",
+  "explanation": "anti-GQ1b antibody는 3·4·6번 뇌신경을 공격한다. 시신경은 혈액뇌장벽이 보호해 시력이 떨어지지 않는다. 동공은 약 50%에서 침범된다.",
   "point": "밀러피셔 증후군의 기전"
  },
  {
-  "stem": "밀러피셔 증후군으로 진단한 환자에서 뇌척수액 검사와 뇌 MRI를 추가로 고려할 상황이 아닌 것은?",
+  "stem": "Miller Fisher syndrome으로 진단한 환자에서 뇌척수액 검사와 뇌 MRI를 추가로 고려할 상황이 아닌 것은?",
   "choices": [
    "비전형적인 증상이 있다",
-   "anti-GQ1b 항체가 음성이다",
+   "anti-GQ1b antibody가 음성이다",
    "증상이 2주 넘게 진행한다",
    "1개월이 지나도 호전이 없다",
    "발병 1주 전에 설사를 앓았다"
@@ -122,8 +122,8 @@
  {
   "stem": "뇌경색 환자가 왼쪽을 볼 때 오른눈이 안쪽으로 움직이지 못하고 왼눈에는 안진이 보인다. 오른쪽을 볼 때는 정상이다. 병변의 위치는?",
   "choices": [
-   "왼쪽 내측세로다발",
-   "오른쪽 내측세로다발",
+   "왼쪽 medial longitudinal fasciculus",
+   "오른쪽 medial longitudinal fasciculus",
    "왼쪽 외전신경핵",
    "오른쪽 외전신경핵",
    "오른쪽 활차신경핵"
@@ -135,7 +135,7 @@
   "point": "INO의 병변 위치"
  },
  {
-  "stem": "핵간안근마비에서 외전하는 눈에 안진이 생기는 것을 설명하는 법칙은?",
+  "stem": "Internuclear ophthalmoplegia에서 외전하는 눈에 안진이 생기는 것을 설명하는 법칙은?",
   "choices": [
    "Listing 법칙",
    "Sherrington 법칙",
@@ -150,22 +150,22 @@
   "point": "INO의 기전"
  },
  {
-  "stem": "젊은 여자에서 양쪽 핵간안근마비가 발견되었다. 가장 먼저 의심할 질환은?",
+  "stem": "젊은 여자에서 양쪽 Internuclear ophthalmoplegia가 발견되었다. 가장 먼저 의심할 질환은?",
   "choices": [
    "뇌경색",
-   "중증근무력증",
-   "다발경화증",
-   "신경매독",
+   "Myasthenia gravis",
+   "Multiple sclerosis",
+   "Neurosyphilis",
    "CPEO"
   ],
   "answer": [
    3
   ],
-  "explanation": "한쪽 INO는 뇌경색, 양쪽 INO는 다발경화증을 먼저 생각한다.",
+  "explanation": "한쪽 INO는 뇌경색, 양쪽 INO는 multiple sclerosis를 먼저 생각한다.",
   "point": "INO의 원인"
  },
  {
-  "stem": "중증근무력증 환자에서 반드시 확인해야 하는 장기는?",
+  "stem": "Myasthenia gravis 환자에서 반드시 확인해야 하는 장기는?",
   "choices": [
    "흉선",
    "갑상선",
@@ -191,7 +191,7 @@
   "answer": [
    5
   ],
-  "explanation": "중증근무력증은 수의근의 병이라 동공을 침범하지 않는다. 강의에서 '절대'라고 강조했다.",
+  "explanation": "Myasthenia gravis는 수의근의 병이라 동공을 침범하지 않는다. 강의에서 '절대'라고 강조했다.",
   "point": "중증근무력증의 눈 증상"
  },
  {
@@ -201,7 +201,7 @@
    "큰 동공이 비정상이며 수축에 문제가 있다",
    "생리적 동공 부등으로 확정할 수 있다",
    "두 눈의 시력 차이가 원인이다",
-   "호너 증후군의 전형적인 소견이다"
+   "Horner's syndrome의 전형적인 소견이다"
   ],
   "answer": [
    2
@@ -225,7 +225,7 @@
   "point": "생리적 동공 부등"
  },
  {
-  "stem": "호너 증후군의 안검하수에 대한 설명으로 옳은 것은?",
+  "stem": "Horner's syndrome의 안검하수에 대한 설명으로 옳은 것은?",
   "choices": [
    "동안신경 마비로 생긴다",
    "눈꺼풀이 동공을 완전히 가린다",
@@ -240,7 +240,7 @@
   "point": "호너 증후군의 안검하수"
  },
  {
-  "stem": "선천 호너 증후군을 후천 호너 증후군과 구별하게 해 주는 소견은?",
+  "stem": "선천 Horner's syndrome을 후천 Horner's syndrome과 구별하게 해 주는 소견은?",
   "choices": [
    "병든 쪽 홍채의 색이 옅다",
    "어두운 곳에서 동공 확장이 늦다",
@@ -255,13 +255,13 @@
   "point": "선천 호너 증후군"
  },
  {
-  "stem": "Adie 긴장성 동공에서 손상되는 구조물은?",
+  "stem": "Adie's pupil에서 손상되는 구조물은?",
   "choices": [
    "에딩거-베스트팔핵",
    "위목신경절",
    "섬모체신경절",
    "외측슬상체",
-   "내측세로다발"
+   "Medial longitudinal fasciculus"
   ],
   "answer": [
    3
@@ -270,33 +270,33 @@
   "point": "Adie 동공의 병태생리"
  },
  {
-  "stem": "Adie 긴장성 동공이 의심되는 환자에게 0.125% pilocarpine을 점안했다. 옳은 설명은?",
+  "stem": "Adie's pupil이 의심되는 환자에게 0.125% pilocarpine을 점안했다. 옳은 설명은?",
   "choices": [
    "정상 동공만 강하게 줄어든다",
    "두 동공이 모두 천천히 커진다",
    "발병한 첫날부터 양성으로 나온다",
-   "반응이 없으면 신경매독으로 진단한다",
+   "반응이 없으면 neurosyphilis로 진단한다",
    "과민성 때문에 병든 동공이 줄어든다"
   ],
   "answer": [
    5
   ],
-  "explanation": "정상 동공은 묽은 농도에 반응하지 않고 Adie 동공은 과민성 때문에 줄어든다. 급성기에는 과민성이 아직 없을 수 있다.",
+  "explanation": "정상 동공은 묽은 농도에 반응하지 않고 Adie's pupil은 과민성 때문에 줄어든다. 급성기에는 과민성이 아직 없을 수 있다.",
   "point": "Adie 동공의 약물검사"
  },
  {
   "stem": "여행 중 귀밑에 멀미 패치를 붙인 학생의 한쪽 동공이 크게 열렸다. 안구운동과 의식은 정상이고 동공수축제를 넣어도 줄어들지 않는다. 가장 가능성 있는 원인은?",
   "choices": [
-   "Argyll Robertson 동공",
+   "Argyll Robertson pupil",
    "약물성 산동",
-   "호너 증후군",
+   "Horner's syndrome",
    "뇌동맥류에 의한 동안신경마비",
-   "Adie 긴장성 동공"
+   "Adie's pupil"
   ],
   "answer": [
    2
   ],
-  "explanation": "패치의 scopolamine이 손을 거쳐 눈에 들어간 것이다. Adie 동공은 묽은 pilocarpine에도 줄어들지만 약물성 산동은 줄어들지 않는다.",
+  "explanation": "패치의 scopolamine이 손을 거쳐 눈에 들어간 것이다. Adie's pupil은 묽은 pilocarpine에도 줄어들지만 약물성 산동은 줄어들지 않는다.",
   "point": "약물성 산동"
  },
  {
@@ -305,7 +305,7 @@
    "시소안진 - 제3뇌실",
    "하방안진 - 두개경추 접합부",
    "수렴후퇴안진 - 소뇌",
-   "상방안진 - 베르니케 뇌병증",
+   "상방안진 - Wernicke encephalopathy",
    "반동안진 - 소뇌"
   ],
   "answer": [
@@ -332,31 +332,31 @@
  {
   "stem": "다음 중 동공 이상이 나타날 수 있는 병은?",
   "choices": [
-   "만성 진행성 외안근마비",
-   "중증근무력증",
-   "핵간안근마비",
-   "밀러피셔 증후군",
+   "CPEO",
+   "Myasthenia gravis",
+   "Internuclear ophthalmoplegia",
+   "Miller Fisher syndrome",
    "외전신경마비"
   ],
   "answer": 4,
-  "explanation": "밀러피셔 증후군은 약 50%에서 동공마비가 있다. 만성 진행성 외안근마비, 중증근무력증, 핵간안근마비, 외전신경마비는 모두 동공이 정상이다.",
+  "explanation": "Miller Fisher syndrome은 약 50%에서 동공마비가 있다. CPEO, Myasthenia gravis, Internuclear ophthalmoplegia, 외전신경마비는 모두 동공이 정상이다.",
   "point": "3. 기출 포인트: 동공 이상이 있는 병"
  },
  {
-  "stem": "한쪽 핵간안근마비와 양쪽 핵간안근마비에서 먼저 생각할 원인의 짝으로 옳은 것은?",
+  "stem": "한쪽 Internuclear ophthalmoplegia와 양쪽 Internuclear ophthalmoplegia에서 먼저 생각할 원인의 짝으로 옳은 것은?",
   "choices": [
-   "한쪽 - 다발경화증, 양쪽 - 뇌경색",
-   "한쪽 - 뇌경색, 양쪽 - 다발경화증",
-   "한쪽 - 중증근무력증, 양쪽 - 뇌경색",
-   "한쪽 - 뇌경색, 양쪽 - 신경매독",
-   "한쪽 - 뇌동맥류, 양쪽 - 다발경화증"
+   "한쪽 - multiple sclerosis, 양쪽 - 뇌경색",
+   "한쪽 - 뇌경색, 양쪽 - multiple sclerosis",
+   "한쪽 - Myasthenia gravis, 양쪽 - 뇌경색",
+   "한쪽 - 뇌경색, 양쪽 - neurosyphilis",
+   "한쪽 - 뇌동맥류, 양쪽 - multiple sclerosis"
   ],
   "answer": 2,
-  "explanation": "한쪽이면 뇌경색, 양쪽이면 다발경화증을 먼저 생각한다. 수업의 다섯 줄 요약에 들어 있다.",
+  "explanation": "한쪽이면 뇌경색, 양쪽이면 multiple sclerosis를 먼저 생각한다. 수업의 다섯 줄 요약에 들어 있다.",
   "point": "4. 핵간안근마비의 원인"
  },
  {
-  "stem": "Adie 동공과 Argyll Robertson 동공에 공통으로 나타나는 소견은?",
+  "stem": "Adie's pupil과 Argyll Robertson pupil에 공통으로 나타나는 소견은?",
   "choices": [
    "동공이 한쪽만 커져 있다",
    "동공이 양쪽 모두 작다",
@@ -378,11 +378,11 @@
    "외전신경"
   ],
   "answer": 4,
-  "explanation": "작은 동공이 확장되지 않아 어두운 곳에서 차이가 커지고 확장 지연이 있으면 호너 증후군이다. 교감신경이 손상되어 부교감 신호만 남은 상태다.",
+  "explanation": "작은 동공이 확장되지 않아 어두운 곳에서 차이가 커지고 확장 지연이 있으면 Horner's syndrome이다. 교감신경이 손상되어 부교감 신호만 남은 상태다.",
   "point": "6. 호너 증후군"
  },
  {
-  "stem": "호너 증후군에 대한 설명으로 옳지 않은 것은?",
+  "stem": "Horner's syndrome에 대한 설명으로 옳지 않은 것은?",
   "choices": [
    "어두운 곳에서 동공 차이가 커진다",
    "병든 쪽 동공이 늦게 커진다",
@@ -391,7 +391,7 @@
    "위눈꺼풀이 1~2 mm 처진다"
   ],
   "answer": 4,
-  "explanation": "호너 증후군은 외안근이 멀쩡해 복시가 없다. 기출에서 「호너 - 안검하수, 복시」가 잘못된 연결로 나왔다.",
+  "explanation": "Horner's syndrome은 외안근이 멀쩡해 복시가 없다. 기출에서 「호너 - 안검하수, 복시」가 잘못된 연결로 나왔다.",
   "point": "6. 기출 포인트: 호너와 복시"
  },
  {
@@ -460,7 +460,7 @@
   "point": "1. 뇌신경 마비"
  },
  {
-  "stem": "만성 진행성 외안근마비와 중증근무력증을 구별하는 데 도움이 되는 소견은?",
+  "stem": "CPEO와 Myasthenia gravis를 구별하는 데 도움이 되는 소견은?",
   "choices": [
    "눈꺼풀이 처진다",
    "눈을 잘 움직이지 못한다",
@@ -469,20 +469,20 @@
    "증상이 하루 중에 변한다"
   ],
   "answer": 5,
-  "explanation": "중증근무력증은 쉽게 지쳐 하루 중에도 증상이 변한다. 만성 진행성 외안근마비는 양쪽이 대칭적으로 서서히 진행한다. 처짐, 안구운동장애, 정상 동공은 공통이다.",
+  "explanation": "Myasthenia gravis는 쉽게 지쳐 하루 중에도 증상이 변한다. CPEO는 양쪽이 대칭적으로 서서히 진행한다. 처짐, 안구운동장애, 정상 동공은 공통이다.",
   "point": "2·5. CPEO와 중증근무력증"
  },
  {
   "stem": "30세 여자가 2주 전 설사를 앓은 뒤 갑자기 물체가 둘로 보이고 걸을 때 비틀거린다. 무릎반사가 나오지 않는다. 진단을 확인하는 검사로 가장 적절한 것은?",
   "choices": [
    "아세틸콜린 수용체 항체",
-   "anti-GQ1b 항체",
+   "anti-GQ1b antibody",
    "매독 혈청검사",
    "근육생검 trichrome 염색",
-   "edrophonium 정맥주사"
+   "Edrophonium 정맥주사"
   ],
   "answer": 2,
-  "explanation": "감염 1~2주 뒤 생긴 급성 안근마비, 실조, 무반사는 밀러피셔 증후군이다. anti-GQ1b 항체는 발병 초기에 가장 높다.",
+  "explanation": "감염 1~2주 뒤 생긴 급성 안근마비, 실조, 무반사는 Miller Fisher syndrome이다. anti-GQ1b antibody는 발병 초기에 가장 높다.",
   "point": "3. 밀러피셔 증후군의 진단"
  },
  {
@@ -495,7 +495,7 @@
    "양쪽 동공의 심한 축동"
   ],
   "answer": 3,
-  "explanation": "섬모체신경절이 손상된 Adie 긴장성 동공이다. 세극등에서 홍채 일부만 꿈틀거리고 심부건반사가 줄어 있을 수 있다.",
+  "explanation": "섬모체신경절이 손상된 Adie's pupil이다. 세극등에서 홍채 일부만 꿈틀거리고 심부건반사가 줄어 있을 수 있다.",
   "point": "6. Adie 긴장성 동공"
  },
  {
@@ -518,7 +518,7 @@
   "point": "8. 기출 포인트: 선천안진"
  },
  {
-  "stem": "중증근무력증이 의심되는 환자에서 진단을 다시 생각하게 하는 소견은?",
+  "stem": "Myasthenia gravis가 의심되는 환자에서 진단을 다시 생각하게 하는 소견은?",
   "choices": [
    "한쪽 동공이 커져 있다",
    "저녁에 눈꺼풀이 더 처진다",
@@ -527,7 +527,7 @@
    "흉선이 커져 있다"
   ],
   "answer": 1,
-  "explanation": "중증근무력증은 동공을 절대 침범하지 않는다. 동공이 커져 있으면 동안신경마비 같은 다른 병을 생각한다.",
+  "explanation": "Myasthenia gravis는 동공을 절대 침범하지 않는다. 동공이 커져 있으면 동안신경마비 같은 다른 병을 생각한다.",
   "point": "5. 동공은 절대 침범하지 않는다"
  }
 ]

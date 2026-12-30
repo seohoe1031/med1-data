@@ -2,80 +2,80 @@
  {
   "stem": "앞쪽 순환과 뒤쪽 순환을 이어 주는 혈관은?",
   "choices": [
-   "전교통동맥(ACom)",
-   "전맥락동맥(AChA)",
-   "후교통동맥(PCom)",
-   "상소뇌동맥(SCA)",
-   "안동맥(ophthalmic artery)"
+   "Anterior communicating artery",
+   "Anterior choroidal artery",
+   "Posterior communicating artery",
+   "Superior cerebellar artery",
+   "Ophthalmic artery"
   ],
   "answer": [
    3
   ],
-  "explanation": "후교통동맥은 내경동맥과 후대뇌동맥을 잇는다. 전교통동맥은 좌우 전대뇌동맥을 잇는다.",
+  "explanation": "posterior communicating artery는 internal carotid artery와 posterior cerebral artery를 잇는다. anterior communicating artery는 좌우 anterior cerebral artery를 잇는다.",
   "point": "서클 오브 윌리스의 연결"
  },
  {
-  "stem": "양쪽 척추동맥이 합쳐져 만드는 혈관은?",
+  "stem": "양쪽 vertebral artery가 합쳐져 만드는 혈관은?",
   "choices": [
-   "기저동맥",
-   "후대뇌동맥",
-   "전척수동맥",
-   "내경동맥",
-   "후하소뇌동맥"
+   "Basilar artery",
+   "Posterior cerebral artery",
+   "Anterior spinal artery",
+   "Internal carotid artery",
+   "Posterior inferior cerebellar artery"
   ],
   "answer": [
    1
   ],
-  "explanation": "두 척추동맥이 합쳐 기저동맥이 되고, 그 끝에서 두 후대뇌동맥으로 갈라진다.",
+  "explanation": "두 vertebral artery가 합쳐 basilar artery가 되고, 그 끝에서 두 posterior cerebral artery로 갈라진다.",
   "point": "뒤쪽 순환의 구성"
  },
  {
   "stem": "TFCA와 DSA에 대한 설명으로 옳은 것은?",
   "choices": [
-   "TFCA는 요추를 천자해 조영제를 넣는 검사이다.",
+   "TFCA는 요추를 천자해 contrast media를 넣는 검사이다.",
    "DSA는 뼈를 더 뚜렷하게 보이도록 하는 기법이다.",
-   "동맥류 진단에는 CT 혈관조영보다 정확도가 낮다.",
+   "Aneurysm 진단에는 CT 혈관조영보다 정확도가 낮다.",
    "두 검사는 서로 다른 혈관을 보는 검사이다.",
    "DSA는 조영 전 영상을 빼 혈관만 남긴다."
   ],
   "answer": [
    5
   ],
-  "explanation": "TFCA는 대퇴동맥을 천자한다는 부위에서, DSA는 촬영 기법에서 온 이름이다. 동맥류를 가장 정확히 보는 검사이다.",
+  "explanation": "TFCA는 femoral artery를 천자한다는 부위에서, DSA는 촬영 기법에서 온 이름이다. aneurysm을 가장 정확히 보는 검사이다.",
   "point": "TFCA와 DSA"
  },
  {
-  "stem": "대퇴동맥으로 넣은 카테터가 내경동맥에 이르는 순서로 옳은 것은?",
+  "stem": "Femoral artery로 넣은 카테터가 internal carotid artery에 이르는 순서로 옳은 것은?",
   "choices": [
-   "대동맥, 폐동맥, 총경동맥, 내경동맥",
-   "대동맥, 대동맥활, 총경동맥, 내경동맥",
-   "하대정맥, 우심방, 총경동맥, 내경동맥",
-   "대동맥활, 척추동맥, 기저동맥, 내경동맥",
-   "대동맥, 외경동맥, 총경동맥, 내경동맥"
+   "Aorta, pulmonary artery, common carotid artery, internal carotid artery",
+   "Aorta, aortic arch, common carotid artery, internal carotid artery",
+   "Inferior vena cava, right atrium, common carotid artery, internal carotid artery",
+   "Aortic arch, vertebral artery, basilar artery, internal carotid artery",
+   "Aorta, external carotid artery, common carotid artery, internal carotid artery"
   ],
   "answer": [
    2
   ],
-  "explanation": "대퇴동맥에서 대동맥을 거슬러 올라가 대동맥활을 지나 총경동맥, 내경동맥으로 들어간다.",
+  "explanation": "femoral artery에서 aorta를 거슬러 올라가 aortic arch를 지나 common carotid artery, internal carotid artery로 들어간다.",
   "point": "카테터의 경로"
  },
  {
-  "stem": "목 부위 혈관조영에서 내경동맥(ICA)의 일반적인 위치는?",
+  "stem": "목 부위 혈관조영에서 internal carotid artery의 일반적인 위치는?",
   "choices": [
-   "정면에서 외경동맥의 안쪽, 옆에서 앞쪽",
-   "정면에서 외경동맥의 안쪽, 옆에서 뒤쪽",
-   "정면에서 외경동맥의 바깥쪽, 옆에서 앞쪽",
-   "정면에서 외경동맥의 바깥쪽, 옆에서 뒤쪽",
+   "정면에서 external carotid artery의 안쪽, 옆에서 앞쪽",
+   "정면에서 external carotid artery의 안쪽, 옆에서 뒤쪽",
+   "정면에서 external carotid artery의 바깥쪽, 옆에서 앞쪽",
+   "정면에서 external carotid artery의 바깥쪽, 옆에서 뒤쪽",
    "두 혈관은 늘 완전히 겹쳐 보인다"
   ],
   "answer": [
    4
   ],
-  "explanation": "외경동맥은 정면에서 안쪽, 옆에서 앞쪽에 있다. 다만 환자마다 변형이 있다.",
+  "explanation": "external carotid artery는 정면에서 안쪽, 옆에서 앞쪽에 있다. 다만 환자마다 변형이 있다.",
   "point": "ICA와 ECA의 위치"
  },
  {
-  "stem": "내경동맥의 분절 가운데 후교통동맥과 전맥락동맥이 나오는 곳은?",
+  "stem": "Internal carotid artery의 분절 가운데 posterior communicating artery와 anterior choroidal artery가 나오는 곳은?",
   "choices": [
    "petrous segment",
    "cavernous segment",
@@ -86,86 +86,86 @@
   "answer": [
    3
   ],
-  "explanation": "C7인 communicating segment는 후교통동맥이 나가는 곳부터 내경동맥이 갈라지는 곳까지이다.",
+  "explanation": "C7인 communicating segment는 posterior communicating artery가 나가는 곳부터 internal carotid artery가 갈라지는 곳까지이다.",
   "point": "ICA 7분절"
  },
  {
-  "stem": "내경동맥의 cervical segment에 생긴 동맥류가 터져도 지주막하출혈이 잘 생기지 않는 이유는?",
+  "stem": "Internal carotid artery의 cervical segment에 생긴 aneurysm이 터져도 지주막하출혈이 잘 생기지 않는 이유는?",
   "choices": [
-   "경막 바깥에 있어서",
+   "Dura mater 바깥에 있어서",
    "이 부위의 혈압이 낮아서",
-   "내탄력층이 없어서",
+   "Internal elastic lamina가 없어서",
    "정맥으로 둘러싸여 있어서",
    "혈전이 생기지 않아서"
   ],
   "answer": [
    1
   ],
-  "explanation": "내경동맥은 C5~C6 부근부터 경막 안으로 들어온다. 그보다 아래에서 터진 피는 지주막하 공간으로 바로 퍼지지 않는다.",
+  "explanation": "internal carotid artery는 C5~C6 부근부터 dura mater 안으로 들어온다. 그보다 아래에서 터진 피는 subarachnoid space로 바로 퍼지지 않는다.",
   "point": "경막 안쪽과 바깥쪽 ICA"
  },
  {
-  "stem": "내경동맥 측면 혈관조영에서 후교통동맥과 전맥락동맥을 구별하는 특징은?",
+  "stem": "Internal carotid artery 측면 혈관조영에서 posterior communicating artery와 anterior choroidal artery를 구별하는 특징은?",
   "choices": [
-   "전맥락동맥이 더 굵고 아래로 달린다.",
-   "후교통동맥이 앞쪽으로 나가 안와로 들어간다.",
-   "두 혈관은 모두 기저동맥의 끝에서 나온다.",
-   "후교통동맥은 전맥락동맥보다 위에서 나온다.",
-   "전맥락동맥이 가늘게 위로 달린다."
+   "Anterior choroidal artery가 더 굵고 아래로 달린다.",
+   "Posterior communicating artery가 앞쪽으로 나가 안와로 들어간다.",
+   "두 혈관은 모두 basilar artery의 끝에서 나온다.",
+   "Posterior communicating artery는 anterior choroidal artery보다 위에서 나온다.",
+   "Anterior choroidal artery가 가늘게 위로 달린다."
   ],
   "answer": [
    5
   ],
-  "explanation": "후교통동맥은 굵고 뒤쪽 아래로, 전맥락동맥은 가늘고 S자로 위를 향한다. 앞으로 나가는 가지는 안동맥이다.",
+  "explanation": "posterior communicating artery는 굵고 뒤쪽 아래로, anterior choroidal artery는 가늘고 S자로 위를 향한다. 앞으로 나가는 가지는 ophthalmic artery이다.",
   "point": "전맥락동맥 찾기"
  },
  {
-  "stem": "전맥락동맥 동맥류를 결찰한 뒤 반대쪽 편마비, 편측 감각소실, 동측반맹이 생겼다. 허혈이 온 부위는?",
+  "stem": "Anterior choroidal artery aneurysm을 clipping한 뒤 반대쪽 편마비, 편측 감각소실, 동측반맹이 생겼다. 허혈이 온 부위는?",
   "choices": [
-   "전두엽 안쪽면",
-   "내포 뒷다리",
-   "소뇌 반구",
-   "뇌량",
-   "연수 가쪽"
+   "Medial frontal lobe",
+   "Internal capsule posterior limb",
+   "Cerebellar hemisphere",
+   "Corpus callosum",
+   "Lateral medulla"
   ],
   "answer": [
    2
   ],
-  "explanation": "전맥락동맥은 내포 뒷다리, 시각로, 가쪽무릎체 등에 피를 보낸다. 피질척수로가 내포를 지나므로 편마비가 생긴다.",
+  "explanation": "anterior choroidal artery는 internal capsule posterior limb, optic tract, 가쪽무릎체 등에 피를 보낸다. 피질척수로가 내포를 지나므로 편마비가 생긴다.",
   "point": "전맥락동맥 경색"
  },
  {
-  "stem": "뇌동맥류가 생길 때 주로 손상되는 혈관벽 층은?",
+  "stem": "Cerebral aneurysm이 생길 때 주로 손상되는 혈관벽 층은?",
   "choices": [
-   "내피와 외막",
-   "외막만",
-   "내피만",
-   "내탄력층과 중막",
-   "외막과 연막"
+   "Endothelium과 adventitia",
+   "Adventitia만",
+   "Endothelium만",
+   "Internal elastic lamina와 media",
+   "Adventitia와 pia mater"
   ],
   "answer": [
    4
   ],
-  "explanation": "혈역학적 스트레스와 동맥경화성 변화로 내탄력층과 중막이 손상되어 벽이 풍선처럼 부푼다.",
+  "explanation": "혈역학적 스트레스와 동맥경화성 변화로 internal elastic lamina와 media가 손상되어 벽이 풍선처럼 부푼다.",
   "point": "동맥류의 발생"
  },
  {
-  "stem": "동맥벽의 층 구조를 갖지 않고 혈전으로만 둘러싸인, 외상이나 감염 뒤에 생기는 동맥류는?",
+  "stem": "Arterial wall의 층 구조를 갖지 않고 혈전으로만 둘러싸인, 외상이나 감염 뒤에 생기는 aneurysm은?",
   "choices": [
-   "방추형 동맥류",
-   "낭상 동맥류",
-   "가성 동맥류",
-   "진성 동맥류",
-   "거대 동맥류"
+   "Fusiform aneurysm",
+   "Saccular aneurysm",
+   "Pseudoaneurysm",
+   "True aneurysm",
+   "Giant aneurysm"
   ],
   "answer": [
    3
   ],
-  "explanation": "진성 동맥류는 벽 구조를 유지한다. 낭상과 방추형은 모양, 거대 동맥류는 크기(25 mm 이상)로 붙인 이름이다.",
+  "explanation": "true aneurysm은 벽 구조를 유지한다. 낭상과 방추형은 모양, giant aneurysm은 크기(25 mm 이상)로 붙인 이름이다.",
   "point": "진성과 가성 동맥류"
  },
  {
-  "stem": "크기가 비슷한 미파열 뇌동맥류 가운데 파열 위험이 가장 큰 모양은?",
+  "stem": "크기가 비슷한 unruptured aneurysm 가운데 파열 위험이 가장 큰 모양은?",
   "choices": [
    "작은 혹이 달린 것",
    "목이 좁은 것",
@@ -180,88 +180,88 @@
   "point": "파열 위험과 모양"
  },
  {
-  "stem": "코일색전술과 비교한 동맥류 결찰술(clipping)의 특징은?",
+  "stem": "Coil embolization과 비교한 aneurysm clipping의 특징은?",
   "choices": [
-   "대퇴동맥을 천자해 시행한다.",
-   "동맥류 안을 백금 실로 채운다.",
+   "Femoral artery를 천자해 시행한다.",
+   "Aneurysm 안을 백금 실로 채운다.",
    "재발이 잦아 반복 시술이 필요하다.",
-   "개두술이 필요 없다.",
-   "바깥에서 동맥류의 목을 막는다."
+   "Craniotomy가 필요 없다.",
+   "바깥에서 aneurysm의 목을 막는다."
   ],
   "answer": [
    5
   ],
-  "explanation": "나머지는 코일색전술의 설명이거나 사실과 다르다. 코일색전술은 덜 침습적이지만 혈류가 입구를 계속 때려 재발할 수 있다.",
+  "explanation": "나머지는 coil embolization의 설명이거나 사실과 다르다. coil embolization은 덜 침습적이지만 혈류가 입구를 계속 때려 재발할 수 있다.",
   "point": "클리핑과 코일링 비교"
  },
  {
-  "stem": "동맥류를 코일로 빽빽하게 채워도 실제 채워지는 부피는 30% 정도이다. 나머지 공간이 막히는 이유는?",
+  "stem": "Aneurysm을 코일로 빽빽하게 채워도 실제 채워지는 부피는 30% 정도이다. 나머지 공간이 막히는 이유는?",
   "choices": [
-   "뇌척수액이 채워서",
+   "CSF가 채워서",
    "혈전이 생겨 메워서",
-   "내피세포가 코일을 녹여서",
-   "조영제가 굳어서",
-   "동맥벽이 수축해서"
+   "Endothelial cell이 코일을 녹여서",
+   "Contrast media가 굳어서",
+   "Arterial wall이 수축해서"
   ],
   "answer": [
    2
   ],
-  "explanation": "코일 사이에 혈전이 생겨 동맥류가 막힌다.",
+  "explanation": "코일 사이에 혈전이 생겨 aneurysm이 막힌다.",
   "point": "코일색전술의 원리"
  },
  {
-  "stem": "목이 6 mm인 동맥류를 단순 코일링만으로 치료하기 어려운 이유는?",
+  "stem": "목이 6 mm인 aneurysm을 단순 coiling만으로 치료하기 어려운 이유는?",
   "choices": [
-   "조영제가 보이지 않아서",
+   "Contrast media가 보이지 않아서",
    "미세도관이 들어가지 않아서",
-   "동맥류가 저절로 줄어들어서",
+   "Aneurysm이 저절로 줄어들어서",
    "코일이 모혈관으로 빠져나와서",
    "클립보다 코일이 두꺼워서"
   ],
   "answer": [
    4
   ],
-  "explanation": "목이 4 mm를 넘으면 wide neck으로 보고, 미세도관 여러 개, 스텐트 보조, 혈류전환 스텐트, 동맥류 내 장치를 쓴다.",
+  "explanation": "목이 4 mm를 넘으면 wide neck으로 보고, 미세도관 여러 개, 스텐트 보조, flow diverter, aneurysm 내 장치를 쓴다.",
   "point": "wide neck 동맥류"
  },
  {
-  "stem": "촘촘한 스텐트로 모혈관 쪽으로 피를 돌려 동맥류 안에 혈류 정체와 혈전을 만드는 장치는?",
+  "stem": "촘촘한 스텐트로 모혈관 쪽으로 피를 돌려 aneurysm 안에 혈류 정체와 혈전을 만드는 장치는?",
   "choices": [
-   "분리형 코일(detachable coil)",
-   "동맥류 내 장치(WEB)",
-   "혈류전환 스텐트(flow diverter)",
-   "동맥류 클립",
-   "뇌실외배액관"
+   "Detachable coil",
+   "Intrasaccular device(WEB)",
+   "Flow diverter",
+   "Aneurysm clip",
+   "External ventricular drain"
   ],
   "answer": [
    3
   ],
-  "explanation": "WEB은 동맥류 안에 펼치는 장치이다. 혈류전환 스텐트는 모혈관 안에 놓으며 동맥류를 서서히 막는다.",
+  "explanation": "WEB은 aneurysm 안에 펼치는 장치이다. flow diverter는 모혈관 안에 놓으며 aneurysm을 서서히 막는다.",
   "point": "flow diverter"
  },
  {
-  "stem": "두통 없이 오른쪽 눈꺼풀이 처지고 복시가 생긴 환자에게서 미파열 뇌동맥류가 발견되었다. 가장 가능성 높은 위치는?",
+  "stem": "Headache 없이 오른쪽 눈꺼풀이 처지고 복시가 생긴 환자에게서 unruptured aneurysm이 발견되었다. 가장 가능성 높은 위치는?",
   "choices": [
-   "후교통동맥",
-   "전교통동맥",
-   "중대뇌동맥 분지부",
-   "원위 전대뇌동맥",
-   "후하소뇌동맥"
+   "Posterior communicating artery",
+   "Anterior communicating artery",
+   "Middle cerebral artery 분지부",
+   "원위 anterior cerebral artery",
+   "Posterior inferior cerebellar artery"
   ],
   "answer": [
    1
   ],
-  "explanation": "후교통동맥 동맥류는 가까이 지나가는 동안신경(CN3)을 눌러 터지기 전에도 안검하수와 복시를 일으킨다.",
+  "explanation": "posterior communicating artery aneurysm은 가까이 지나가는 동안신경(CN3)을 눌러 터지기 전에도 안검하수와 복시를 일으킨다.",
   "point": "PCom 동맥류와 CN3 마비"
  },
  {
-  "stem": "파열 뇌동맥류 환자가 한 달 전 평소와 다른 심한 두통을 겪었다고 한다. 이 두통에 대한 설명으로 옳은 것은?",
+  "stem": "Ruptured aneurysm 환자가 한 달 전 평소와 다른 심한 headache를 겪었다고 한다. 이 headache에 대한 설명으로 옳은 것은?",
   "choices": [
-   "혈관연축에 의한 두통이다.",
-   "수두증이 생겼다는 뜻이다.",
+   "Vasospasm에 의한 headache이다.",
+   "Hydrocephalus가 생겼다는 뜻이다.",
    "지주막하출혈 환자의 1% 미만에서 나타난다.",
-   "동맥류와 관계없는 긴장형 두통이다.",
-   "동맥류의 모양이 변해 생긴 두통이다."
+   "Aneurysm과 관계없는 tension headache이다.",
+   "Aneurysm의 모양이 변해 생긴 headache이다."
   ],
   "answer": [
    5
@@ -270,7 +270,7 @@
   "point": "sentinel headache"
  },
  {
-  "stem": "망치로 맞은 듯한 두통으로 응급실에 온 환자이다. 검사 순서로 가장 알맞은 것은?",
+  "stem": "망치로 맞은 듯한 headache로 응급실에 온 환자이다. 검사 순서로 가장 알맞은 것은?",
   "choices": [
    "TFCA, 비조영 CT, 뇌파",
    "비조영 CT, CT 혈관조영, TFCA",
@@ -281,71 +281,71 @@
   "answer": [
    2
   ],
-  "explanation": "CT로 출혈을 확인하고 CT 혈관조영으로 동맥류를 찾은 뒤 TFCA로 정확한 모양과 위치를 보고 치료법을 정한다.",
+  "explanation": "CT로 출혈을 확인하고 CT 혈관조영으로 aneurysm을 찾은 뒤 TFCA로 정확한 모양과 위치를 보고 치료법을 정한다.",
   "point": "SAH 진단 순서"
  },
  {
-  "stem": "동맥류 파열로 응급실에 온 환자를 최대한 빨리 결찰하거나 코일로 막는 가장 중요한 이유는?",
+  "stem": "Aneurysm 파열로 응급실에 온 환자를 최대한 빨리 clipping하거나 코일로 막는 가장 중요한 이유는?",
   "choices": [
    "퍼진 피를 모두 제거하기 위해",
-   "뇌실 크기를 줄이기 위해",
-   "혈관연축을 완전히 예방하기 위해",
+   "Ventricle 크기를 줄이기 위해",
+   "Vasospasm을 완전히 예방하기 위해",
    "다시 터지는 것을 막기 위해",
    "경련을 치료하기 위해"
   ],
   "answer": [
    4
   ],
-  "explanation": "병원에 온 환자는 혈전으로 잠시 출혈이 멈춘 상태이다. 재출혈은 사망률이 높아 이를 막는 것이 첫 목표이다.",
+  "explanation": "병원에 온 환자는 혈전으로 잠시 출혈이 멈춘 상태이다. rebleeding은 사망률이 높아 이를 막는 것이 첫 목표이다.",
   "point": "재출혈 예방"
  },
  {
-  "stem": "지주막하출혈로 결찰술을 받고 잘 걷던 환자가 7일째 갑자기 말을 못 하고 오른팔 힘이 빠졌다. CT에 새 출혈은 없었다. 가장 가능성 높은 합병증은?",
+  "stem": "지주막하출혈로 clipping을 받고 잘 걷던 환자가 7일째 갑자기 말을 못 하고 오른팔 힘이 빠졌다. CT에 새 출혈은 없었다. 가장 가능성 높은 합병증은?",
   "choices": [
-   "재출혈",
-   "경막외혈종",
-   "혈관연축",
-   "급성 수두증",
+   "Rebleeding",
+   "Epidural hematoma",
+   "Vasospasm",
+   "급성 hydrocephalus",
    "클립에 대한 알레르기"
   ],
   "answer": [
    3
   ],
-  "explanation": "혈관연축은 출혈 뒤 3~14일에 잘 생긴다. 재출혈이면 CT에 새 피가 보인다.",
+  "explanation": "vasospasm은 출혈 뒤 3~14일에 잘 생긴다. rebleeding이면 CT에 새 피가 보인다.",
   "point": "혈관연축의 시기"
  },
  {
-  "stem": "동맥류를 완전히 막은 지주막하출혈 환자에게 증상 있는 혈관연축이 생겼다. AHA/ASA 2023에 맞는 처치는?",
+  "stem": "Aneurysm을 완전히 막은 지주막하출혈 환자에게 증상 있는 vasospasm이 생겼다. AHA/ASA 2023에 맞는 처치는?",
   "choices": [
    "정상 혈액량 유지와 유도 고혈압",
    "수액 제한과 혈압 강하",
    "정맥 t-PA 투여",
-   "기계적 혈전제거술",
+   "Mechanical thrombectomy",
    "예방적 과다혈량과 혈액희석"
   ],
   "answer": [
    1
   ],
-  "explanation": "예방적 triple-H 요법은 더 이상 권고하지 않는다. 혈압을 올리는 치료는 동맥류를 막은 뒤에만 하고, 듣지 않으면 풍선확장이나 동맥 내 혈관확장제를 쓴다.",
+  "explanation": "예방적 triple-H 요법은 더 이상 권고하지 않는다. 혈압을 올리는 치료는 aneurysm을 막은 뒤에만 하고, 듣지 않으면 풍선확장이나 동맥 내 혈관확장제를 쓴다.",
   "point": "혈관연축의 치료"
  },
  {
-  "stem": "지주막하출혈 환자의 의식이 점점 나빠져 CT를 다시 찍었더니 뇌실이 커져 있었다. Kocher's point로 시행할 처치는?",
+  "stem": "지주막하출혈 환자의 의식이 점점 나빠져 CT를 다시 찍었더니 ventricle이 커져 있었다. Kocher's point로 시행할 처치는?",
   "choices": [
    "요추천자 후 항생제 투여",
    "동맥 내 nimodipine 주입",
-   "두개골성형술",
-   "풍선 혈관성형술",
-   "뇌실외배액"
+   "Cranioplasty",
+   "Balloon angioplasty",
+   "External ventricular drainage"
   ],
   "answer": [
    5
   ],
-  "explanation": "피가 뇌척수액의 순환과 흡수를 막아 생긴 수두증이다. 뇌실에 관을 넣어 뇌척수액을 빼고 뇌압을 낮춘다.",
+  "explanation": "피가 CSF의 순환과 흡수를 막아 생긴 hydrocephalus이다. ventricle에 관을 넣어 CSF를 빼고 뇌압을 낮춘다.",
   "point": "수두증과 EVD"
  },
  {
-  "stem": "모든 동맥류성 지주막하출혈 환자에게 혈관연축과 관련된 나쁜 예후를 줄이려고 쓰는 약과 기간은?",
+  "stem": "모든 aneurysmal 지주막하출혈 환자에게 vasospasm과 관련된 나쁜 예후를 줄이려고 쓰는 약과 기간은?",
   "choices": [
    "경구 aspirin 7일",
    "경구 nimodipine 21일",
@@ -360,13 +360,13 @@
   "point": "nimodipine"
  },
  {
-  "stem": "다음 가운데 혈관연축이 가장 잘 생기는 CT 소견은?",
+  "stem": "다음 가운데 vasospasm이 가장 잘 생기는 CT 소견은?",
   "choices": [
-   "지주막하 공간에 피가 보이지 않음",
+   "Subarachnoid space에 피가 보이지 않음",
    "수직층 두께 1 mm 미만의 얇은 피",
    "두피 아래 혈종만 있음",
    "수조에 1 mm를 넘는 두꺼운 혈괴",
-   "만성 경막하혈종"
+   "Chronic subdural hematoma"
   ],
   "answer": [
    4
@@ -377,44 +377,44 @@
  {
   "stem": "지주막하출혈이 고이는 공간에 대한 설명으로 옳은 것은?",
   "choices": [
-   "지주막 바깥과 경막 사이의 공간이다",
-   "두개골과 골막 사이의 공간이다",
-   "경막의 두 층 사이로 정맥피가 흐른다",
-   "뇌척수액이 순환하는 공간이다",
-   "뇌실의 안쪽 공간이다"
+   "Arachnoid membrane 바깥과 dura mater 사이의 공간이다",
+   "Skull과 periosteum 사이의 공간이다",
+   "Dura mater의 두 층 사이로 정맥피가 흐른다",
+   "CSF가 순환하는 공간이다",
+   "Ventricle의 안쪽 공간이다"
   ],
   "answer": 4,
-  "explanation": "지주막과 연막 사이로 뇌척수액이 순환하므로 피가 고이면 흐름이 막혀 수두증이 생긴다. 나머지는 경막하, 골막하, 정맥동굴, 뇌실내의 설명이다.",
+  "explanation": "arachnoid membrane과 pia mater 사이로 CSF가 순환하므로 피가 고이면 흐름이 막혀 hydrocephalus가 생긴다. 나머지는 subdural, periosteum하, 정맥동굴, ventricle 내의 설명이다.",
   "point": "8. 지주막하 공간"
  },
  {
-  "stem": "내경동맥 측면 혈관조영에서 끝부분이 뒤쪽으로 부채꼴로 퍼지는 혈관은?",
+  "stem": "Internal carotid artery 측면 혈관조영에서 끝부분이 뒤쪽으로 부채꼴로 퍼지는 혈관은?",
   "choices": [
-   "안동맥",
-   "후교통동맥",
-   "중대뇌동맥",
-   "전대뇌동맥",
-   "전맥락동맥"
+   "Ophthalmic artery",
+   "Posterior communicating artery",
+   "Middle cerebral artery",
+   "Anterior cerebral artery",
+   "Anterior choroidal artery"
   ],
   "answer": 3,
-  "explanation": "중대뇌동맥은 부채꼴로 퍼진다. 전대뇌동맥은 앞쪽 위로 올라가 뇌량을 감고, 안동맥은 앞으로 나간다.",
+  "explanation": "middle cerebral artery는 부채꼴로 퍼진다. anterior cerebral artery는 앞쪽 위로 올라가 뇌량을 감고, ophthalmic artery는 앞으로 나간다.",
   "point": "4. ICA 측면 사진"
  },
  {
-  "stem": "전교통동맥(ACom)이 이어 주는 두 혈관은?",
+  "stem": "Anterior communicating artery가 이어 주는 두 혈관은?",
   "choices": [
-   "양쪽 전대뇌동맥",
-   "양쪽 중대뇌동맥",
-   "내경동맥과 후대뇌동맥",
-   "양쪽 척추동맥",
-   "기저동맥과 후대뇌동맥"
+   "양쪽 anterior cerebral artery",
+   "양쪽 middle cerebral artery",
+   "Internal carotid artery와 posterior cerebral artery",
+   "양쪽 vertebral artery",
+   "Basilar artery와 posterior cerebral artery"
   ],
   "answer": 1,
-  "explanation": "전교통동맥은 왼쪽과 오른쪽 전대뇌동맥을 잇는다. 내경동맥과 후대뇌동맥을 잇는 것은 후교통동맥이다.",
+  "explanation": "anterior communicating artery는 왼쪽과 오른쪽 anterior cerebral artery를 잇는다. internal carotid artery와 posterior cerebral artery를 잇는 것은 posterior communicating artery이다.",
   "point": "1. 이어 주는 두 혈관"
  },
  {
-  "stem": "CT 혈관조영에서 동맥류가 의심되었다. 주변의 가는 혈관까지 가장 정확하게 볼 수 있는 검사는?",
+  "stem": "CT 혈관조영에서 aneurysm이 의심되었다. 주변의 가는 혈관까지 가장 정확하게 볼 수 있는 검사는?",
   "choices": [
    "MR 혈관조영",
    "DSA",
@@ -423,11 +423,11 @@
    "관류 MRI"
   ],
   "answer": 2,
-  "explanation": "CT 혈관조영과 MR 혈관조영은 선별 검사이다. 동맥류와 주변의 가는 혈관까지 가장 정확히 보는 것은 DSA(TFCA)이다.",
+  "explanation": "CT 혈관조영과 MR 혈관조영은 선별 검사이다. aneurysm과 주변의 가는 혈관까지 가장 정확히 보는 것은 DSA(TFCA)이다.",
   "point": "2. 가장 정확한 검사"
  },
  {
-  "stem": "벼락두통으로 온 환자에게서 지주막하출혈을 시사하며, 뇌막이 자극되어 나타나는 진찰 소견은?",
+  "stem": "Thunderclap headache로 온 환자에게서 지주막하출혈을 시사하며, 뇌막이 자극되어 나타나는 진찰 소견은?",
   "choices": [
    "안정 떨림",
    "근위축",
@@ -440,7 +440,7 @@
   "point": "8. SAH의 증상"
  },
  {
-  "stem": "다음 중 목이 넓은 동맥류(wide neck)에 해당하는 것은?",
+  "stem": "다음 중 목이 넓은 aneurysm(wide neck)에 해당하는 것은?",
   "choices": [
    "목 2 mm, dome 6 mm",
    "목 3 mm, dome 9 mm",
@@ -449,11 +449,11 @@
    "목 1 mm, dome 3 mm"
   ],
   "answer": 4,
-  "explanation": "목이 4 mm를 넘거나 dome/neck 비가 1에 가까우면 목이 넓은 동맥류이다. 코일이 모혈관으로 빠져나올 수 있다.",
+  "explanation": "목이 4 mm를 넘거나 dome/neck 비가 1에 가까우면 목이 넓은 aneurysm이다. 코일이 모혈관으로 빠져나올 수 있다.",
   "point": "6. wide neck의 기준"
  },
  {
-  "stem": "전맥락동맥이 막혔을 때 나타나는 증상이 아닌 것은?",
+  "stem": "Anterior choroidal artery가 막혔을 때 나타나는 증상이 아닌 것은?",
   "choices": [
    "반대쪽 편마비",
    "반대쪽 감각소실",
@@ -462,63 +462,63 @@
    "반대쪽 얼굴 위약"
   ],
   "answer": 3,
-  "explanation": "전맥락동맥은 내포 뒷다리에 피를 보내므로 반대쪽 편마비, 감각소실, 반맹이 생긴다(세 가지 H). 난청은 해당하지 않는다.",
+  "explanation": "anterior choroidal artery는 internal capsule posterior limb에 피를 보내므로 반대쪽 편마비, 감각소실, 반맹이 생긴다(세 가지 H). 난청은 해당하지 않는다.",
   "point": "4. AChA가 막히면"
  },
  {
-  "stem": "지주막하출혈 환자에게 혈관연축이 생겨 혈압을 올리려 한다. 먼저 확인해야 할 조건은?",
+  "stem": "지주막하출혈 환자에게 vasospasm이 생겨 혈압을 올리려 한다. 먼저 확인해야 할 조건은?",
   "choices": [
-   "뇌척수액이 맑아졌는지",
-   "동맥류를 완전히 막았는지",
-   "뇌실이 정상 크기인지",
+   "CSF가 맑아졌는지",
+   "Aneurysm을 완전히 막았는지",
+   "Ventricle이 정상 크기인지",
    "출혈이 다 흡수되었는지",
    "의식이 완전히 돌아왔는지"
   ],
   "answer": 2,
-  "explanation": "동맥류가 열려 있는 상태에서 혈압을 올리면 다시 터질 수 있다. 유도 고혈압은 동맥류를 완전히 막은 뒤에만 한다.",
+  "explanation": "aneurysm이 열려 있는 상태에서 혈압을 올리면 다시 터질 수 있다. 유도 고혈압은 aneurysm을 완전히 막은 뒤에만 한다.",
   "point": "9. 혈관연축의 치료"
  },
  {
-  "stem": "혈류전환 스텐트가 처음 쓰일 때 거대동맥류에서 문제가 된 합병증은?",
+  "stem": "Flow diverter가 처음 쓰일 때 giant aneurysm에서 문제가 된 합병증은?",
   "choices": [
    "코일이 녹아 사라짐",
    "스텐트에 의한 두피 감염",
-   "뇌척수액이 새어 나옴",
-   "조영제에 의한 신부전",
+   "CSF가 새어 나옴",
+   "Contrast media에 의한 신부전",
    "혈전의 염증으로 인한 파열"
   ],
   "answer": 5,
-  "explanation": "갑자기 생긴 혈전이 염증을 일으켜 다음 날 동맥류가 터지는 일이 있었다. 지금은 코일을 함께 넣어 보완한다.",
+  "explanation": "갑자기 생긴 혈전이 염증을 일으켜 다음 날 aneurysm이 터지는 일이 있었다. 지금은 코일을 함께 넣어 보완한다.",
   "point": "6. 혈류전환 스텐트"
  },
  {
-  "stem": "내경동맥이 경막 안으로 들어와, 이곳부터 생긴 동맥류가 터지면 지주막하출혈이 되는 분절은?",
+  "stem": "Internal carotid artery가 dura mater 안으로 들어와, 이곳부터 생긴 aneurysm이 터지면 지주막하출혈이 되는 분절은?",
   "choices": [
    "C1~C2",
    "C2~C3",
    "C5~C6",
    "C3~C4",
-   "총경동맥 분지부"
+   "Common carotid artery 분지부"
   ],
   "answer": 3,
-  "explanation": "내경동맥은 C5~C6부터 경막 안에 있다. 그 아래 경막 바깥의 동맥류는 터져도 지주막하출혈이 잘 되지 않는다.",
+  "explanation": "internal carotid artery는 C5~C6부터 dura mater 안에 있다. 그 아래 dura mater 바깥의 aneurysm은 터져도 지주막하출혈이 잘 되지 않는다.",
   "point": "3. C5~C6부터 경막 안쪽"
  },
  {
-  "stem": "외상 없이 벼락두통이 생긴 환자의 비조영 CT에서 지주막하출혈을 시사하는 소견은?",
+  "stem": "외상 없이 thunderclap headache가 생긴 환자의 비조영 CT에서 지주막하출혈을 시사하는 소견은?",
   "choices": [
-   "두개골 바로 아래의 볼록렌즈 모양 고음영",
+   "Skull 바로 아래의 볼록렌즈 모양 고음영",
    "초승달 모양으로 한쪽 반구를 덮은 고음영",
    "뇌바닥 수조를 따라 별 모양으로 퍼진 고음영",
    "기저핵에 둥글게 뭉친 고음영",
-   "한쪽 중대뇌동맥 영역의 넓은 저음영"
+   "한쪽 middle cerebral artery 영역의 넓은 저음영"
   ],
   "answer": 3,
-  "explanation": "피가 뇌바닥 수조를 따라 퍼져 별 모양으로 보인다. 볼록렌즈는 경막외, 초승달은 경막하, 기저핵은 고혈압성 출혈, 저음영은 뇌경색이다.",
+  "explanation": "피가 뇌바닥 수조를 따라 퍼져 별 모양으로 보인다. 볼록렌즈는 dura mater외, 초승달은 subdural, 기저핵은 고혈압성 출혈, 저음영은 뇌경색이다.",
   "point": "8. SAH의 CT"
  },
  {
-  "stem": "우연히 발견된 뇌동맥류를 미리 치료하는 쪽으로 기울게 하는 요인을 모두 고르면?",
+  "stem": "우연히 발견된 cerebral aneurysm을 미리 치료하는 쪽으로 기울게 하는 요인을 모두 고르면?",
   "box": [
    "ㄱ. 흡연",
    "ㄴ. 젊은 나이",
@@ -533,33 +533,33 @@
    "ㄱ, ㄴ, ㄷ, ㄹ"
   ],
   "answer": 4,
-  "explanation": "큰 크기, 흡연, 울퉁불퉁한 모양, 젊은 나이(누적 위험), 지주막하출혈 과거력, 여러 개의 동맥류가 파열 위험 인자이다.",
+  "explanation": "큰 크기, 흡연, 울퉁불퉁한 모양, 젊은 나이(누적 위험), 지주막하출혈 과거력, 여러 개의 aneurysm이 파열 위험 인자이다.",
   "point": "5. 파열 위험 인자"
  },
  {
-  "stem": "뇌동맥류가 동맥이 갈라지는 곳에 잘 생기는 까닭과 관련이 깊은 힘은?",
+  "stem": "Cerebral aneurysm이 동맥이 갈라지는 곳에 잘 생기는 까닭과 관련이 깊은 힘은?",
   "choices": [
    "혈류가 벽을 때리는 전단응력",
    "미파열이면 눈썹 위로 열 수 있다",
    "정맥피의 역류 압력",
    "근육이 수축하는 힘",
-   "수술은 대퇴동맥을 뚫어 시작한다"
+   "수술은 femoral artery를 뚫어 시작한다"
   ],
   "answer": 1,
-  "explanation": "분지부의 벽을 적혈구가 때리고 긁는 힘이 전단응력이다. 내탄력층과 중막이 손상되어 벽이 부푼다.",
+  "explanation": "분지부의 벽을 적혈구가 때리고 긁는 힘이 전단응력이다. internal elastic lamina와 media가 손상되어 벽이 부푼다.",
   "point": "5. 정의와 생기는 과정"
  },
  {
-  "stem": "동맥류 수술의 접근법에 대한 설명으로 옳은 것은?",
+  "stem": "Aneurysm 수술의 접근법에 대한 설명으로 옳은 것은?",
   "choices": [
-   "파열 동맥류에는 수술을 하지 않는다",
+   "파열 aneurysm에는 수술을 하지 않는다",
    "미파열이면 눈썹 위를 작게 열 수 있다",
    "시술이 발전해 수술은 하지 않는다",
-   "미파열이면 표준 개두술만 가능하다",
-   "수술은 대퇴동맥을 뚫어서 시작한다"
+   "미파열이면 표준 craniotomy만 가능하다",
+   "수술은 femoral artery를 뚫어서 시작한다"
   ],
   "answer": 2,
-  "explanation": "미파열은 눈썹 위를 작게 여는 키홀 수술, 파열은 표준 개두술이 기본이다. 시술이 대세이지만 수술도 여전히 필요하다.",
+  "explanation": "미파열은 눈썹 위를 작게 여는 키홀 수술, 파열은 표준 craniotomy가 기본이다. 시술이 대세이지만 수술도 여전히 필요하다.",
   "point": "7. 수술"
  }
 ]

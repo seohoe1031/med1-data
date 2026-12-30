@@ -1,6 +1,6 @@
 [
  {
-  "stem": "58세 남자가 심정지 후 약 15분 만에 순환이 회복되었으나 의식이 돌아오지 않고 24시간 뒤 사망하였다. 부검한 해마에서 가장 기대되는 소견은?",
+  "stem": "58세 남자가 심정지 후 약 15분 만에 순환이 회복되었으나 의식이 돌아오지 않고 24시간 뒤 사망하였다. 부검한 hippocampus에서 가장 기대되는 소견은?",
   "choices": [
    "둥글게 부푼 세포체와 가장자리로 밀린 핵",
    "세포질 안의 Negri body",
@@ -15,7 +15,7 @@
   "point": "급성 뉴런 손상"
  },
  {
-  "stem": "급성 뉴런 손상과 만성 뉴런 손상을 비교한 것으로 옳은 것은?",
+  "stem": "급성 neuron 손상과 만성 neuron 손상을 비교한 것으로 옳은 것은?",
   "choices": [
    "만성 손상에서는 신경세포 소실과 gliosis가 나타난다.",
    "만성 손상의 대표 소견은 red neuron이다.",
@@ -47,16 +47,16 @@
  {
   "stem": "전체 뇌 허혈에 가장 먼저 손상되는 세포를 모아 놓은 것은?",
   "choices": [
-   "해마 CA3 과립세포, 소뇌 과립세포, 피질 1층 세포",
-   "해마 CA1 추체세포, 소뇌 Purkinje 세포, 피질 3·5층 추체세포",
-   "해마 CA1 추체세포, 소뇌 분자층 세포, 피질 2·4층 세포",
+   "Hippocampus CA3 과립세포, 소뇌 과립세포, 피질 1층 세포",
+   "Hippocampus CA1 pyramidal cell, 소뇌 Purkinje cell, 피질 3·5층 pyramidal cell",
+   "Hippocampus CA1 pyramidal cell, 소뇌 분자층 세포, 피질 2·4층 세포",
    "흑색질 도파민 세포, 청색반점 세포, 피질 1층 세포",
    "척수 앞뿔세포, 뒤뿌리신경절 세포, 소뇌 과립세포"
   ],
   "answer": [
    2
   ],
-  "explanation": "같은 손상에도 특정 뉴런이 먼저 죽는 성질을 selective vulnerability라고 한다.",
+  "explanation": "같은 손상에도 특정 neuron이 먼저 죽는 성질을 selective vulnerability라고 한다.",
   "point": "selective vulnerability"
  },
  {
@@ -78,8 +78,8 @@
   "stem": "Gliosis에 대한 설명으로 옳은 것은?",
   "choices": [
    "허혈 손상에서만 나타난다.",
-   "희소돌기아교세포가 비대해진 것이다.",
-   "별아교세포의 비대와 증식으로 GFAP 발현이 늘어난다.",
+   "Oligodendrocyte가 비대해진 것이다.",
+   "Astrocyte의 비대와 증식으로 GFAP 발현이 늘어난다.",
    "손상 원인을 구별하는 데 가장 유용하다.",
    "말이집 소실을 뜻하며 Luxol fast blue로 확인한다."
   ],
@@ -90,13 +90,13 @@
   "point": "gliosis"
  },
  {
-  "stem": "뇌 조직에서 희소돌기아교세포의 핵 안에 봉입체가 보였다. 가장 먼저 생각할 질환은?",
+  "stem": "뇌 조직에서 oligodendrocyte의 핵 안에 봉입체가 보였다. 가장 먼저 생각할 질환은?",
   "choices": [
-   "진행다초점백질뇌병증",
+   "Progressive multifocal leukoencephalopathy",
    "Parkinson disease",
-   "다계통위축(MSA)",
+   "Multiple system atrophy",
    "Alzheimer disease",
-   "광견병"
+   "Rabies"
   ],
   "answer": [
    1
@@ -116,7 +116,7 @@
   "answer": [
    5
   ],
-  "explanation": "노화에 따라 별아교세포 돌기에 쌓이는 구조물이다. Psammoma body는 수막종의 층진 석회화이다.",
+  "explanation": "노화에 따라 astrocyte 돌기에 쌓이는 구조물이다. Psammoma body는 Meningioma의 층진 석회화이다.",
   "point": "corpora amylacea"
  },
  {
@@ -124,8 +124,8 @@
   "choices": [
    "신경세포체가 소실되었다.",
    "말이집이 소실되었다.",
-   "별아교세포가 증식하였다.",
-   "미세아교세포 결절이 생겼다.",
+   "Astrocyte가 증식하였다.",
+   "Microglia 결절이 생겼다.",
    "뇌실막이 벗겨졌다."
   ],
   "answer": [
@@ -137,20 +137,20 @@
  {
   "stem": "뇌 생검에서 작은 괴사 부위에 길쭉한 핵의 세포가 모여 결절을 이루고, 죽어 가는 신경세포를 둘러싸고 있었다. 이 세포와 떠올릴 상황으로 옳은 것은?",
   "choices": [
-   "Ependymal cell, 수두증",
+   "Ependymal cell, hydrocephalus",
    "Astrocyte, 고암모니아혈증",
    "Oligodendrocyte, 탈수초 질환",
-   "Microglia, 바이러스 뇌염",
+   "Microglia, viral encephalitis",
    "Schwann cell, 축삭 절단"
   ],
   "answer": [
    4
   ],
-  "explanation": "Microglial nodule과 neuronophagia이다. 바이러스 뇌염을 떠올리게 하는 소견이다.",
+  "explanation": "Microglial nodule과 neuronophagia이다. viral encephalitis를 떠올리게 하는 소견이다.",
   "point": "microglia의 반응"
  },
  {
-  "stem": "IDH1 돌연변이가 신경교종을 일으키는 과정으로 옳은 것은?",
+  "stem": "IDH1 mutation이 glioma를 일으키는 과정으로 옳은 것은?",
   "choices": [
    "효소 기능이 완전히 없어져 ATP가 고갈된다.",
    "MAP kinase 경로가 계속 활성화된다.",
@@ -161,11 +161,11 @@
   "answer": [
    3
   ],
-  "explanation": "Gain-of-function 변이로 oncometabolite인 2-hydroxyglutarate가 쌓인다. 신경교종 발생의 가장 이른 사건이다.",
+  "explanation": "Gain-of-function 변이로 oncometabolite인 2-hydroxyglutarate가 쌓인다. glioma 발생의 가장 이른 사건이다.",
   "point": "IDH mutation의 기전"
  },
  {
-  "stem": "38세 여자의 이마엽 종양이다. 침윤하는 각진 핵의 별아교세포 종양으로 분열과 괴사, 미세혈관 증식이 없다. IDH1 R132H 양성, ATRX 소실, 1p/19q 유지, CDKN2A 결손 없음. 통합 진단은?",
+  "stem": "38세 여자의 이마엽 종양이다. 침윤하는 각진 핵의 astrocyte 종양으로 분열과 괴사, 미세혈관 증식이 없다. IDH1 R132H 양성, ATRX loss, 1p/19q 유지, CDKN2A deletion 없음. 통합 진단은?",
   "choices": [
    "Astrocytoma, IDH-mutant, grade 2",
    "Oligodendroglioma, grade 2",
@@ -176,7 +176,7 @@
   "answer": [
    1
   ],
-  "explanation": "IDH 변이와 ATRX 소실이면 astrocytoma이고, 분열·괴사·MVP·CDKN2A 결손이 모두 없으므로 grade 2이다.",
+  "explanation": "IDH 변이와 ATRX loss이면 astrocytoma이고, 분열·괴사·MVP·CDKN2A deletion이 모두 없으므로 grade 2이다.",
   "point": "integrated diagnosis"
  },
  {
@@ -195,7 +195,7 @@
   "point": "분자가 바꾸는 등급"
  },
  {
-  "stem": "45세 남자의 대뇌 종양에서 미세혈관 증식과 괴사가 보였다. IDH1 R132H 염색 양성, ATRX 소실, 1p/19q는 유지되었다. 진단은?",
+  "stem": "45세 남자의 대뇌 종양에서 미세혈관 증식과 괴사가 보였다. IDH1 R132H 염색 양성, ATRX loss, 1p/19q는 유지되었다. 진단은?",
   "choices": [
    "Glioblastoma, IDH-wildtype, grade 4",
    "Astrocytoma, IDH-mutant, grade 4",
@@ -272,11 +272,11 @@
  {
   "stem": "Oligodendroglioma와 IDH-mutant astrocytoma를 구별하는 검사 결과로 oligodendroglioma에 맞는 것은?",
   "choices": [
-   "ATRX 소실, 1p/19q 유지",
-   "ATRX 유지, 1p/19q codeletion",
+   "ATRX loss, 1p/19q 유지",
+   "ATRX 유지, 1p/19q co-deletion",
    "IDH-wildtype, EGFR amplification",
-   "p53 과발현, ATRX 소실",
-   "KIAA1549::BRAF fusion"
+   "p53 과발현, ATRX loss",
+   "KIAA1549-BRAF fusion"
   ],
   "answer": [
    2
@@ -288,7 +288,7 @@
   "stem": "8세 여아의 소뇌에서 낭종과 벽결절을 보이는 종양이 있고 Rosenthal fiber가 관찰되었다. 일부에서 미세혈관 증식도 보였다. 옳은 설명은?",
   "choices": [
    "미세혈관 증식이 있으므로 grade 4이다.",
-   "IDH 돌연변이가 가장 흔하다.",
+   "IDH mutation이 가장 흔하다.",
    "뇌척수액으로 흔히 퍼져 방사선치료가 꼭 필요하다.",
    "절제만으로 치료되는 경우가 많고 BRAF fusion이 흔하다.",
    "Homer Wright rosette가 진단에 필수이다."
@@ -336,7 +336,7 @@
    "WNT 활성형은 전이가 잦고 예후가 가장 나쁘다.",
    "Group 3은 5년 생존율이 거의 100%이다.",
    "Group 4는 가장 드문 군이다.",
-   "SHH 활성형은 TP53 돌연변이가 있으면 예후가 나쁘다."
+   "SHH 활성형은 TP53 mutation이 있으면 예후가 나쁘다."
   ],
   "answer": [
    5
@@ -373,16 +373,16 @@
   "point": "2. 뉴런의 급성 손상"
  },
  {
-  "stem": "여러 해에 걸쳐 진행한 ALS 환자의 척수 앞뿔에서 보이는 만성 뉴런 손상의 소견은?",
+  "stem": "여러 해에 걸쳐 진행한 ALS 환자의 척수 앞뿔에서 보이는 만성 neuron 손상의 소견은?",
   "choices": [
    "붉은 세포질과 진한 핵",
    "호중구의 침윤",
-   "뉴런의 부종과 괴사",
-   "뉴런의 소실과 gliosis",
+   "Neuron의 부종과 괴사",
+   "Neuron의 소실과 gliosis",
    "새로 생긴 혈관의 증식"
   ],
   "answer": 4,
-  "explanation": "만성 손상은 서서히 진행하는 퇴행성 질환에서 나타나고 뉴런 소실과 반응성 gliosis가 특징이다. 붉은 뉴런은 급성 허혈의 소견이다.",
+  "explanation": "만성 손상은 서서히 진행하는 퇴행성 질환에서 나타나고 neuron 소실과 반응성 gliosis가 특징이다. 붉은 neuron은 급성 허혈의 소견이다.",
   "point": "2. 급성과 만성을 나누는 표"
  },
  {
@@ -401,18 +401,18 @@
  {
   "stem": "성인 diffuse glioma의 흐름도에서 맨 처음 확인할 것과, 그것이 양성일 때 다음으로 확인할 것은?",
   "choices": [
-   "1p/19q codeletion, IDH mutation",
+   "1p/19q co-deletion, IDH mutation",
    "TERT promoter, EGFR amplification",
    "H3 mutation, BRAF fusion",
    "MGMT methylation, ATRX loss",
-   "IDH mutation, 1p/19q codeletion"
+   "IDH mutation, 1p/19q co-deletion"
   ],
   "answer": 5,
-  "explanation": "먼저 IDH mutation을 보고, 있으면 1p/19q codeletion으로 oligodendroglioma와 astrocytoma를 나눈다.",
+  "explanation": "먼저 IDH mutation을 보고, 있으면 1p/19q co-deletion으로 oligodendroglioma와 astrocytoma를 나눈다.",
   "point": "6. 성인 diffuse glioma의 분류"
  },
  {
-  "stem": "50세 여자의 이마엽 종양에서 IDH mutation과 1p/19q codeletion이 확인되었고 괴사와 미세혈관 증식도 보였다. 진단은?",
+  "stem": "50세 여자의 이마엽 종양에서 IDH mutation과 1p/19q co-deletion이 확인되었고 괴사와 미세혈관 증식도 보였다. 진단은?",
   "choices": [
    "Oligodendroglioma, grade 3",
    "Oligodendroglioma, grade 4",
@@ -421,7 +421,7 @@
    "Astrocytoma, IDH-mutant, grade 3"
   ],
   "answer": 1,
-  "explanation": "1p/19q codeletion이 있으면 oligodendroglioma이다. 괴사와 미세혈관 증식이 있어도 grade 3이 가장 높다.",
+  "explanation": "1p/19q co-deletion이 있으면 oligodendroglioma이다. 괴사와 미세혈관 증식이 있어도 grade 3이 가장 높다.",
   "point": "7. Grade 문제 푸는 순서"
  },
  {
@@ -438,7 +438,7 @@
   "point": "4. Integrated diagnosis"
  },
  {
-  "stem": "35세 남자의 종양은 IDH-mutant이고 1p/19q가 유지되어 있다. 유사분열은 활발하지만 괴사와 미세혈관 증식은 없고 CDKN2A 결손도 없다. 진단은?",
+  "stem": "35세 남자의 종양은 IDH-mutant이고 1p/19q가 유지되어 있다. 유사분열은 활발하지만 괴사와 미세혈관 증식은 없고 CDKN2A deletion도 없다. 진단은?",
   "choices": [
    "Astrocytoma, IDH-mutant, grade 2",
    "Astrocytoma, IDH-mutant, grade 3",
@@ -451,16 +451,16 @@
   "point": "7. Grade를 가르는 표"
  },
  {
-  "stem": "신경교종에서 IDH1 돌연변이와 ATRX 소실이 확인되었다. 이 결과의 의미로 옳은 것은?",
+  "stem": "Glioma에서 IDH1 mutation과 ATRX loss가 확인되었다. 이 결과의 의미로 옳은 것은?",
   "choices": [
    "Oligodendroglioma로 확진된다",
    "조직에 관계없이 grade 4이다",
    "IDH-wildtype보다 예후가 좋다",
    "소아형 고등급 종양이다",
-   "전이암일 가능성이 높다"
+   "Metastatic carcinoma일 가능성이 높다"
   ],
   "answer": 3,
-  "explanation": "IDH 변이와 ATRX 소실은 astrocytoma, IDH-mutant를 뜻하며 IDH-wildtype glioblastoma보다 예후가 좋다.",
+  "explanation": "IDH 변이와 ATRX loss는 astrocytoma, IDH-mutant를 뜻하며 IDH-wildtype glioblastoma보다 예후가 좋다.",
   "point": "6. 세 종양 비교"
  },
  {
@@ -499,7 +499,7 @@
    "Caseous necrosis"
   ],
   "answer": 4,
-  "explanation": "피질 3·5층의 큰 추체세포가 허혈에 약해 층을 따라 괴사한다.",
+  "explanation": "피질 3·5층의 큰 pyramidal cell이 허혈에 약해 층을 따라 괴사한다.",
   "point": "2. 왜 약하고 어디가 먼저 죽나"
  },
  {
@@ -507,9 +507,9 @@
   "choices": [
    "IDH-wildtype으로 확정한다",
    "IDH 염기서열을 분석한다",
-   "수막종으로 진단을 바꾼다",
-   "grade 1로 보고 관찰한다",
-   "전이암의 원발 부위를 찾는다"
+   "Meningioma로 진단을 바꾼다",
+   "Grade 1로 보고 관찰한다",
+   "Metastatic carcinoma의 원발 부위를 찾는다"
   ],
   "answer": 2,
   "explanation": "R132H 염색은 IDH 변이의 최대 90%만 찾는다. 나머지 변이는 sequencing으로 확인한다.",
@@ -542,16 +542,16 @@
   "point": "9. Pilocytic astrocytoma"
  },
  {
-  "stem": "뉴런 안에 쌓이는 물질과 그 의미를 바르게 짝지은 것은?",
+  "stem": "Neuron 안에 쌓이는 물질과 그 의미를 바르게 짝지은 것은?",
   "choices": [
    "Lipofuscin - 노화",
-   "Lewy body - 광견병",
-   "Negri body - 파킨슨병",
-   "Cowdry A - 알츠하이머병",
-   "Neurofibrillary tangle - 헤르페스 뇌염"
+   "Lewy body - Rabies",
+   "Negri body - Parkinson disease",
+   "Cowdry A - Alzheimer disease",
+   "Neurofibrillary tangle - Herpes encephalitis"
   ],
   "answer": 1,
-  "explanation": "Lipofuscin은 나이가 들며 쌓인다. Lewy body는 파킨슨병, Negri body는 광견병, Cowdry A는 헤르페스, neurofibrillary tangle은 알츠하이머병이다.",
+  "explanation": "Lipofuscin은 나이가 들며 쌓인다. Lewy body는 Parkinson disease, Negri body는 Rabies, Cowdry A는 헤르페스, neurofibrillary tangle은 Alzheimer disease이다.",
   "point": "2. Neuronal inclusion"
  }
 ]

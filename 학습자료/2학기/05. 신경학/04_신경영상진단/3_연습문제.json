@@ -1,17 +1,17 @@
 [
  {
-  "stem": "축상 T2 강조영상에서 중심고랑을 찾고 있다. 위이마고랑(superior frontal sulcus)을 따라 뒤로 갔더니 T자로 만나는 고랑이 있었다. 이 고랑과 바로 뒤에 있는 고랑의 이름을 차례대로 옳게 쓴 것은?",
+  "stem": "축상 T2 강조영상에서 central sulcus를 찾고 있다. superior frontal sulcus를 따라 뒤로 갔더니 T자로 만나는 고랑이 있었다. 이 고랑과 바로 뒤에 있는 고랑의 이름을 차례대로 옳게 쓴 것은?",
   "choices": [
-   "중심고랑, 중심뒤고랑",
-   "중심앞고랑, 중심고랑",
-   "중심앞고랑, 두정엽속고랑",
-   "중심고랑, 두정후두고랑",
-   "띠고랑, 중심앞고랑"
+   "Central sulcus, postcentral sulcus",
+   "Precentral sulcus, central sulcus",
+   "Precentral sulcus, intraparietal sulcus",
+   "Central sulcus, parieto-occipital sulcus",
+   "Cingulate sulcus, precentral sulcus"
   ],
   "answer": [
    2
   ],
-  "explanation": "위이마고랑의 뒤끝은 중심앞고랑과 T자로 만난다. 그다음 고랑이 중심고랑이고, 두 고랑 사이의 이랑이 중심앞이랑(일차 운동피질)이다. 만난 고랑을 곧바로 중심고랑으로 보면 한 칸 앞을 짚게 된다.",
+  "explanation": "위이마고랑의 뒤끝은 precentral sulcus와 T자로 만난다. 그다음 고랑이 central sulcus이고, 두 고랑 사이의 이랑이 중심앞이랑(일차 운동피질)이다. 만난 고랑을 곧바로 central sulcus로 보면 한 칸 앞을 짚게 된다.",
   "point": "2. 중심고랑 찾기"
  },
  {
@@ -26,11 +26,11 @@
   "answer": [
    4
   ],
-  "explanation": "Ω 모양 돌출부는 hand knob으로 손의 일차 운동영역이다. 다리 영역은 반구 안쪽의 paracentral lobule에 있다. Broca 영역은 더 아래쪽 아래이마이랑 뒤쪽이다.",
+  "explanation": "Ω 모양 돌출부는 hand knob으로 손의 일차 운동영역이다. 다리 영역은 반구 안쪽의 paracentral lobule에 있다. Broca area는 더 아래쪽 아래이마이랑 뒤쪽이다.",
   "point": "2. 중심고랑 찾기"
  },
  {
-  "stem": "해마를 지나는 관상면에서 측두엽 이랑을 바깥쪽에서 안쪽으로 읽을 때, inferior temporal gyrus 다음에 만나는 두 이랑의 순서로 옳은 것은?",
+  "stem": "Hippocampus를 지나는 관상면에서 temporal lobe 이랑을 바깥쪽에서 안쪽으로 읽을 때, inferior temporal gyrus 다음에 만나는 두 이랑의 순서로 옳은 것은?",
   "choices": [
    "Fusiform gyrus, parahippocampal gyrus",
    "Parahippocampal gyrus, fusiform gyrus",
@@ -41,7 +41,7 @@
   "answer": [
    1
   ],
-  "explanation": "바깥에서 안으로 위·중간·아래관자이랑, fusiform gyrus, parahippocampal gyrus, 해마 순서다. Fusiform과 parahippocampal 사이의 고랑이 collateral sulcus다. Lingual gyrus는 parahippocampal gyrus의 뒤쪽, 후두엽에 이어진다.",
+  "explanation": "바깥에서 안으로 위·중간·아래관자이랑, fusiform gyrus, parahippocampal gyrus, hippocampus 순서다. Fusiform과 parahippocampal 사이의 고랑이 collateral sulcus다. Lingual gyrus는 parahippocampal gyrus의 뒤쪽, occipital lobe에 이어진다.",
   "point": "2. 측두엽 이랑과 해마"
  },
  {
@@ -56,7 +56,7 @@
   "answer": [
    5
   ],
-  "explanation": "쓰기는 되는데 읽기만 안 되는 것은 alexia without agraphia다. 슬라이드 증례는 왼쪽 inferior temporal gyrus 뒤쪽의 외상이었다. 왼쪽 후두엽과 뇌량 팽대를 함께 침범한 PCA 경색에서도 같은 증상이 생긴다. 왼쪽 아래이마이랑 뒤쪽이라면 말하기가 어려워야 한다.",
+  "explanation": "쓰기는 되는데 읽기만 안 되는 것은 alexia without agraphia다. 슬라이드 증례는 왼쪽 inferior temporal gyrus 뒤쪽의 외상이었다. 왼쪽 occipital lobe와 corpus callosum splenium을 함께 침범한 PCA 경색에서도 같은 증상이 생긴다. 왼쪽 아래이마이랑 뒤쪽이라면 말하기가 어려워야 한다.",
   "point": "2. 측두엽 이랑과 해마"
  },
  {
@@ -71,13 +71,13 @@
   "answer": [
    3
   ],
-  "explanation": "Olfactory sulcus는 이마엽 바닥에 있고, 그 안쪽이 gyrus rectus, 바깥쪽이 orbital gyrus다. 이마엽 바닥은 거친 두개바닥에 부딪혀 외상 때 잘 다친다. 냄새를 못 맡는 증상이 함께 올 수 있다.",
+  "explanation": "Olfactory sulcus는 frontal lobe 바닥에 있고, 그 안쪽이 gyrus rectus, 바깥쪽이 orbital gyrus다. frontal lobe 바닥은 거친 두개바닥에 부딪혀 외상 때 잘 다친다. 냄새를 못 맡는 증상이 함께 올 수 있다.",
   "point": "2. 축상면에서 볼 것"
  },
  {
-  "stem": "비조영 CT에서 오른쪽 속섬유막보다 바깥쪽에 80 HU의 고음영 덩어리가 있고 둘레에 얇은 저음영 테가 있다. 오른쪽 가쪽뇌실은 눌려 작아졌고 정중선은 유지된다. 옳은 설명을 모두 고른 것은?",
+  "stem": "비조영 CT에서 오른쪽 internal capsule보다 바깥쪽에 80 HU의 고음영 덩어리가 있고 둘레에 얇은 저음영 테가 있다. 오른쪽 lateral ventricle은 눌려 작아졌고 정중선은 유지된다. 옳은 설명을 모두 고른 것은?",
   "box": [
-   "ㄱ. 고음영은 급성 피각 출혈로 볼 수 있다.",
+   "ㄱ. 고음영은 급성 putamen 출혈로 볼 수 있다.",
    "ㄴ. 둘레의 저음영은 혈종 주위 부종이다.",
    "ㄷ. 80 HU이므로 출혈보다 정상 석회화를 먼저 생각한다."
   ],
@@ -91,41 +91,41 @@
   "answer": [
    2
   ],
-  "explanation": "속섬유막 바깥은 피각이고 80 HU는 급성 출혈의 범위다. 둘레의 저음영은 혈종 주위 부종이다. 정상 석회화는 대개 100 HU를 넘고 덩어리 효과나 부종을 만들지 않으므로 ㄷ은 틀렸다.",
+  "explanation": "internal capsule 바깥은 putamen이고 80 HU는 급성 출혈의 범위다. 둘레의 저음영은 혈종 주위 부종이다. 정상 석회화는 대개 100 HU를 넘고 덩어리 효과나 부종을 만들지 않으므로 ㄷ은 틀렸다.",
   "point": "3. 기저핵과 속섬유막"
  },
  {
-  "stem": "21세 남자가 떨림과 구음장애로 왔다. 각막에 갈색 고리가 있고 T2 강조영상에서 양쪽 피각, 시상, 중뇌 피개가 밝다. 중뇌에서 상대적으로 보존되어 판다 얼굴 모양을 만드는 구조는?",
+  "stem": "21세 남자가 떨림과 구음장애로 왔다. 각막에 갈색 고리가 있고 T2 강조영상에서 양쪽 putamen, thalamus, midbrain tegmentum이 밝다. midbrain에서 상대적으로 보존되어 판다 얼굴 모양을 만드는 구조는?",
   "choices": [
-   "적핵",
-   "피개 전체",
-   "중뇌수도관 주위 회색질",
-   "유두체",
-   "위둔덕만"
+   "Red nucleus",
+   "Tegmentum 전체",
+   "Periaqueductal gray matter",
+   "Mammillary body",
+   "Superior colliculus만"
   ],
   "answer": [
    1
   ],
-  "explanation": "윌슨병은 구리가 쌓여 기저핵, 시상, 중뇌를 침범한다. 밝아진 피개 속에 적핵이 어둡게 남아 판다의 눈처럼 보이는 것이 panda sign이다. 수도관 주위 회색질과 유두체는 Wernicke 뇌병증에서 침범한다.",
+  "explanation": "윌슨병은 구리가 쌓여 basal ganglia, thalamus, midbrain을 침범한다. 밝아진 피개 속에 red nucleus가 어둡게 남아 판다의 눈처럼 보이는 것이 panda sign이다. 수도관 주위 회색질과 mammillary body는 Wernicke 뇌병증에서 침범한다.",
   "point": "3. 윌슨병"
  },
  {
-  "stem": "영양실조 환자의 혈청 나트륨 108 mEq/L을 하루 만에 정상으로 올렸다. 며칠 뒤 사지마비와 구음장애가 생겼고 T2 강조영상에서 교뇌 가운데가 밝다. 같은 기전의 병변이 교뇌 밖에 생길 때 전형적인 부위는?",
+  "stem": "영양실조 환자의 혈청 나트륨 108 mEq/L을 하루 만에 정상으로 올렸다. 며칠 뒤 사지마비와 구음장애가 생겼고 T2 강조영상에서 pons 가운데가 밝다. 같은 기전의 병변이 pons 밖에 생길 때 전형적인 부위는?",
   "choices": [
-   "해마와 편도",
-   "소뇌 편도",
-   "시신경",
-   "기저핵",
-   "뇌량 팽대만"
+   "Hippocampus와 amygdala",
+   "Cerebellar tonsil",
+   "시각신경",
+   "Basal ganglia",
+   "Corpus callosum splenium만"
   ],
   "answer": [
    4
   ],
-  "explanation": "저나트륨혈증을 너무 빨리 교정하면 삼투압이 급히 변해 수초가 망가진다. 교뇌 가운데면 CPM, 교뇌 밖이면 EPM이라 하고 기저핵이 대표적이다. 해마의 DWI 점은 일과성 전기억상실에서 보인다.",
+  "explanation": "저나트륨혈증을 너무 빨리 교정하면 삼투압이 급히 변해 수초가 망가진다. pons 가운데면 CPM, pons 밖이면 EPM이라 하고 basal ganglia가 대표적이다. hippocampus의 DWI 점은 일과성 전기억상실에서 보인다.",
   "point": "3. 삼투성 탈수초"
  },
  {
-  "stem": "왼쪽 속섬유막 뒷다리에 1 cm 크기의 급성 열공경색이 생겼다. 가장 알맞은 임상 양상은?",
+  "stem": "왼쪽 internal capsule posterior limb에 1 cm 크기의 급성 열공경색이 생겼다. 가장 알맞은 임상 양상은?",
   "choices": [
    "오른쪽 다리가 팔보다 더 약하고 요실금이 있다",
    "오른쪽 얼굴·팔·다리의 감각만 떨어진다",
@@ -136,7 +136,7 @@
   "answer": [
    5
   ],
-  "explanation": "속섬유막 뒷다리에는 피질척수로가 좁게 모여 있어 작은 병변으로도 얼굴·팔·다리가 모두 약해진다. 피질을 건드리지 않으므로 언어는 정상인 순수 운동 편마비다. 다리만 심하고 요실금이 있으면 ACA 영역을, 얼굴과 몸이 서로 반대쪽이면 뇌간을 생각한다.",
+  "explanation": "internal capsule posterior limb에는 corticospinal tract가 좁게 모여 있어 작은 병변으로도 얼굴·팔·다리가 모두 약해진다. 피질을 건드리지 않으므로 언어는 정상인 순수 운동 편마비다. 다리만 심하고 요실금이 있으면 ACA 영역을, 얼굴과 몸이 서로 반대쪽이면 뇌간을 생각한다.",
   "point": "3. 피질척수로"
  },
  {
@@ -144,33 +144,33 @@
   "choices": [
    "DTI 색 지도의 색은 섬유를 지나는 혈류의 속도를 뜻한다",
    "DTI는 한 방향으로 측정한 확산 신호만으로 만든다",
-   "운동피질 병변이 오래되면 아래쪽 피질척수로가 위축된다",
+   "운동피질 병변이 오래되면 아래쪽 corticospinal tract가 위축된다",
    "Wallerian degeneration은 병변보다 위쪽으로 진행한다",
-   "Wallerian degeneration은 중뇌 덮개에서 가장 잘 보인다"
+   "Wallerian degeneration은 midbrain tectum에서 가장 잘 보인다"
   ],
   "answer": [
    3
   ],
-  "explanation": "피질이나 속섬유막의 오래된 병변 아래로 신경로가 변성되어 T2 고신호가 생기고 나중에 위축된다. 중뇌에서는 피질척수로가 지나는 대뇌다리에서 잘 보인다. DTI는 6방향 이상에서 확산을 재고, 색은 섬유의 방향을 나타낸다.",
+  "explanation": "피질이나 internal capsule의 오래된 병변 아래로 신경로가 변성되어 T2 고신호가 생기고 나중에 위축된다. midbrain에서는 corticospinal tract가 지나는 cerebral peduncle에서 잘 보인다. DTI는 6방향 이상에서 확산을 재고, 색은 섬유의 방향을 나타낸다.",
   "point": "3. 피질척수로"
  },
  {
   "stem": "Papez 회로를 따라 신호가 이동하는 순서로 옳은 것은?",
   "choices": [
-   "해마 → 유두체 → fornix → 시상 앞핵 → 띠이랑",
-   "해마 → fornix → 유두체 → 시상 앞핵 → 띠이랑",
-   "유두체 → 해마 → fornix → 띠이랑 → 시상 앞핵",
-   "시상 앞핵 → 유두체 → fornix → 해마 → 띠이랑",
-   "띠이랑 → fornix → 시상 앞핵 → 유두체 → 해마"
+   "Hippocampus → mammillary body → fornix → anterior thalamic nucleus → cingulate gyrus",
+   "Hippocampus → fornix → mammillary body → anterior thalamic nucleus → cingulate gyrus",
+   "Mammillary body → hippocampus → fornix → cingulate gyrus → anterior thalamic nucleus",
+   "Anterior thalamic nucleus → mammillary body → fornix → hippocampus → cingulate gyrus",
+   "Cingulate gyrus → fornix → anterior thalamic nucleus → mammillary body → hippocampus"
   ],
   "answer": [
    2
   ],
-  "explanation": "해마에서 나온 신호는 fornix를 지나 유두체로 가고, mammillothalamic tract를 거쳐 시상 앞핵, cingulate gyrus로 이어진 뒤 parahippocampal gyrus로 돌아온다. Fornix는 유두체 앞, mammillothalamic tract는 유두체 뒤라고 기억하면 순서를 바꿔 놓은 보기를 거를 수 있다.",
+  "explanation": "hippocampus에서 나온 신호는 fornix를 지나 mammillary body로 가고, mammillothalamic tract를 거쳐 anterior thalamic nucleus, cingulate gyrus로 이어진 뒤 parahippocampal gyrus로 돌아온다. Fornix는 mammillary body 앞, mammillothalamic tract는 mammillary body 뒤라고 기억하면 순서를 바꿔 놓은 보기를 거를 수 있다.",
   "point": "4. 해마와 Papez 회로"
  },
  {
-  "stem": "해면정맥동을 지나는 신경 가운데 가쪽 벽이 아니라 정맥동 안쪽에서 내경동맥 곁을 지나, 해면정맥동 병변에서 먼저 다치기 쉬운 신경은?",
+  "stem": "Cavernous sinus를 지나는 신경 가운데 가쪽 벽이 아니라 정맥동 안쪽에서 internal carotid artery 곁을 지나, cavernous sinus 병변에서 먼저 다치기 쉬운 신경은?",
   "choices": [
    "동안신경",
    "활차신경",
@@ -181,61 +181,61 @@
   "answer": [
    5
   ],
-  "explanation": "동안신경, 활차신경, V1, V2는 가쪽 벽 속을 지난다. 외전신경만 정맥동 안에서 내경동맥 옆을 지난다. 그래서 해면정맥동의 혈관 병변에서 바깥쪽을 보지 못하는 증상이 먼저 나타날 수 있다.",
+  "explanation": "동안신경, 활차신경, V1, V2는 가쪽 벽 속을 지난다. 외전신경만 정맥동 안에서 internal carotid artery 옆을 지난다. 그래서 cavernous sinus의 혈관 병변에서 바깥쪽을 보지 못하는 증상이 먼저 나타날 수 있다.",
   "point": "4. 뇌하수체와 해면정맥동"
  },
  {
   "stem": "50세 남자가 몇 달에 걸쳐 양쪽 바깥 시야가 좁아졌다. 관상 T1 영상에서 안장 안에서 안장 위로 이어지는 8자 모양 종괴가 보인다. 시야장애를 일으킨 직접 원인은?",
   "choices": [
-   "시신경교차의 눌림",
-   "오른쪽 시삭의 눌림",
-   "후두엽 피질의 경색",
+   "Optic chiasm의 눌림",
+   "오른쪽 optic tract의 눌림",
+   "Occipital lobe 피질의 경색",
    "양쪽 망막의 출혈",
-   "시각부챗살의 탈수초"
+   "Optic radiation의 탈수초"
   ],
   "answer": [
    1
   ],
-  "explanation": "8자 모양은 뇌하수체 거대선종이 안장가로막에서 잘록해져 생긴다. 위로 자라면 시신경교차를 아래에서 눌러 교차하는 코쪽 망막 섬유가 다치고 양이측 반맹이 된다. 시삭이나 후두엽 병변은 양쪽 눈의 같은 쪽 시야가 사라지는 동측반맹을 만든다.",
+  "explanation": "8자 모양은 뇌하수체 거대선종이 안장가로막에서 잘록해져 생긴다. 위로 자라면 optic chiasm을 아래에서 눌러 교차하는 코쪽 망막 섬유가 다치고 양이측 반맹이 된다. optic tract나 occipital lobe 병변은 양쪽 눈의 같은 쪽 시야가 사라지는 동측반맹을 만든다.",
   "point": "4. 뇌하수체 거대선종"
  },
  {
-  "stem": "중뇌 병변과 증상의 연결로 옳은 것은?",
+  "stem": "Midbrain 병변과 증상의 연결로 옳은 것은?",
   "choices": [
-   "중뇌 배쪽 – 같은 쪽 편마비와 반대쪽 동안신경마비",
-   "피개와 적핵 – 아래로 보기 마비",
-   "흑질 – 같은 쪽 청력저하",
-   "중뇌 덮개 – 위로 보기 마비",
-   "대뇌다리 – 양이측 반맹"
+   "Midbrain 배쪽 – 같은 쪽 편마비와 반대쪽 동안신경마비",
+   "Tegmentum과 red nucleus – 아래로 보기 마비",
+   "Substantia nigra – 같은 쪽 청력저하",
+   "Midbrain tectum – 위로 보기 마비",
+   "Cerebral peduncle – 양이측 반맹"
   ],
   "answer": [
    4
   ],
-  "explanation": "덮개가 송과체 종양 등에 눌리면 위로 보기가 안 되는 Parinaud 증후군이 생긴다. 배쪽의 Weber 증후군은 같은 쪽 동안신경마비와 반대쪽 편마비이고, 피개·적핵의 Benedikt 증후군은 같은 쪽 동안신경마비와 반대쪽 떨림이다.",
+  "explanation": "덮개가 pineal gland 종양 등에 눌리면 위로 보기가 안 되는 Parinaud 증후군이 생긴다. 배쪽의 Weber 증후군은 같은 쪽 동안신경마비와 반대쪽 편마비이고, 피개·red nucleus의 Benedikt 증후군은 같은 쪽 동안신경마비와 반대쪽 떨림이다.",
   "point": "4. 중뇌"
  },
  {
-  "stem": "두통으로 찍은 8세 아이의 비조영 CT에서 송과체 자리에 석회화가 있다. 다른 이상은 없다. 가장 알맞은 해석은?",
+  "stem": "두통으로 찍은 8세 아이의 비조영 CT에서 pineal gland 자리에 석회화가 있다. 다른 이상은 없다. 가장 알맞은 해석은?",
   "choices": [
-   "송과체 석회화는 어느 나이에나 정상이다",
+   "Pineal gland 석회화는 어느 나이에나 정상이다",
    "급성 출혈이므로 혈관조영을 한다",
-   "송과체 부위의 종양을 감별한다",
+   "Pineal gland 부위의 종양을 감별한다",
    "부갑상선기능저하증으로 진단한다",
-   "맥락총의 정상 석회화로 판단한다"
+   "Choroid plexus의 정상 석회화로 판단한다"
   ],
   "answer": [
    3
   ],
-  "explanation": "송과체 석회화는 성인에서 흔한 정상 소견이지만 10세 미만에서는 종양을 감별해야 한다. 부갑상선기능저하증이나 Fahr병은 기저핵과 치상핵 등에 넓고 대칭인 석회화가 있을 때 생각한다.",
+  "explanation": "pineal gland 석회화는 성인에서 흔한 정상 소견이지만 10세 미만에서는 종양을 감별해야 한다. 부갑상선기능저하증이나 Fahr병은 basal ganglia와 dentate nucleus 등에 넓고 대칭인 석회화가 있을 때 생각한다.",
   "point": "4. 정상 석회화"
  },
  {
   "stem": "조영증강 T1 강조영상에서 병이 없어도 증강되는 구조를 모두 고른 것은?",
   "box": [
-   "ㄱ. 뇌하수체 줄기",
-   "ㄴ. 맥락총",
-   "ㄷ. 얇고 매끈한 경막",
-   "ㄹ. 피각"
+   "ㄱ. pituitary stalk",
+   "ㄴ. choroid plexus",
+   "ㄷ. 얇고 매끈한 dura mater",
+   "ㄹ. putamen"
   ],
   "choices": [
    "ㄱ, ㄴ",
@@ -247,37 +247,37 @@
   "answer": [
    5
   ],
-  "explanation": "뇌하수체 줄기와 맥락총에는 혈뇌장벽이 없고, 경막은 얇고 매끈하게 군데군데 증강될 수 있다. 정상 뇌실질인 피각은 혈뇌장벽이 있어 증강되지 않으며, 증강되면 종양·감염·아급성 경색처럼 장벽이 깨진 상태다.",
+  "explanation": "pituitary stalk와 choroid plexus에는 blood-brain barrier가 없고, dura mater는 얇고 매끈하게 군데군데 증강될 수 있다. 정상 뇌실질인 putamen은 blood-brain barrier가 있어 증강되지 않으며, 증강되면 종양·감염·아급성 경색처럼 장벽이 깨진 상태다.",
   "point": "4. 정상 조영증강"
  },
  {
-  "stem": "60세 여자의 건강검진 MRI에서 기저핵 아래쪽에 2 mm 크기의 선형 병변이 있다. T1에서 어둡고 T2에서 밝으며 FLAIR에서는 완전히 어둡고 둘레에 밝은 테가 없다. 알맞은 판단은?",
+  "stem": "60세 여자의 건강검진 MRI에서 basal ganglia 아래쪽에 2 mm 크기의 선형 병변이 있다. T1에서 어둡고 T2에서 밝으며 FLAIR에서는 완전히 어둡고 둘레에 밝은 테가 없다. 알맞은 판단은?",
   "choices": [
-   "만성 열공경색으로 항혈소판제를 시작한다",
-   "확장된 혈관주위공간으로 정상 변이다",
-   "다발경화증으로 척수 MRI를 추가한다",
+   "만성 lacunar infarction으로 항혈소판제를 시작한다",
+   "확장된 perivascular space로 정상 변이다",
+   "Multiple sclerosis로 척수 MRI를 추가한다",
    "급성 경색으로 혈관 검사를 한다",
    "낭성 전이암으로 원발암을 찾는다"
   ],
   "answer": [
    2
   ],
-  "explanation": "모든 영상에서 CSF와 같은 신호이고 FLAIR에 테가 없으면 Virchow-Robin 공간이다. 기저핵 아래 1/3이 가장 흔한 자리다. 오래된 열공경색은 대개 더 크고 FLAIR에서 가운데는 어둡지만 둘레에 gliosis로 밝은 테가 있다.",
+  "explanation": "모든 영상에서 CSF와 같은 신호이고 FLAIR에 테가 없으면 Virchow-Robin 공간이다. basal ganglia 아래 1/3이 가장 흔한 자리다. 오래된 열공경색은 대개 더 크고 FLAIR에서 가운데는 어둡지만 둘레에 gliosis로 밝은 테가 있다.",
   "point": "4. Virchow-Robin 공간"
  },
  {
-  "stem": "70세 남자가 오른쪽 편마비, 편측 감각저하, 동측반맹으로 왔다. DWI에서 왼쪽 속섬유막 뒷다리와 안쪽 측두엽만 밝고 바깥 면의 피질은 정상이다. 가장 의심되는 혈관은?",
+  "stem": "70세 남자가 오른쪽 편마비, 편측 감각저하, 동측반맹으로 왔다. DWI에서 왼쪽 internal capsule posterior limb와 안쪽 temporal lobe만 밝고 바깥 면의 피질은 정상이다. 가장 의심되는 혈관은?",
   "choices": [
-   "앞대뇌동맥",
-   "중대뇌동맥 상분지",
-   "상소뇌동맥",
-   "앞맥락총동맥",
-   "중간뇌막동맥"
+   "Anterior cerebral artery",
+   "Middle cerebral artery 상분지",
+   "Superior cerebellar artery",
+   "Anterior choroidal artery",
+   "Middle meningeal artery"
   ],
   "answer": [
    4
   ],
-  "explanation": "앞맥락총동맥은 내경동맥에서 PCom 다음에 나와 속섬유막 뒷다리 아래쪽, 시삭, LGB, 안쪽 측두엽을 먹인다. 그래서 편마비, 편측 감각저하, 동측반맹이 함께 온다. MCA 상분지라면 바깥 면 피질에 병변이 있어야 한다.",
+  "explanation": "anterior choroidal artery는 internal carotid artery에서 PCom 다음에 나와 internal capsule posterior limb 아래쪽, optic tract, LGB, 안쪽 temporal lobe를 먹인다. 그래서 편마비, 편측 감각저하, 동측반맹이 함께 온다. MCA 상분지라면 바깥 면 피질에 병변이 있어야 한다.",
   "point": "5. 앞맥락총동맥"
  },
  {
@@ -296,11 +296,11 @@
   "point": "5. 경색의 나이 맞히기"
  },
  {
-  "stem": "비조영 CT에서 가로정맥동이 하얗고, 조영 CT에서는 위시상정맥동 뒤끝의 가운데가 비어 삼각형으로 보인다. 출혈을 동반한 뇌 병변은 어느 한 동맥의 영역과도 맞지 않는다. 가장 의심되는 진단은?",
+  "stem": "비조영 CT에서 transverse sinus가 하얗고, 조영 CT에서는 superior sagittal sinus 뒤끝의 가운데가 비어 삼각형으로 보인다. 출혈을 동반한 뇌 병변은 어느 한 동맥의 영역과도 맞지 않는다. 가장 의심되는 진단은?",
   "choices": [
-   "대뇌정맥동혈전증",
+   "Cerebral venous sinus thrombosis",
    "MCA M1 폐색",
-   "고혈압성 피각 출혈",
+   "고혈압성 putamen 출혈",
    "동맥류 파열에 의한 지주막하출혈",
    "경계구역 경색"
   ],
@@ -311,22 +311,22 @@
   "point": "6. 정맥과 정맥동"
  },
  {
-  "stem": "56세 여자가 갑자기 어지럽고 왼쪽 귀에서 소리가 나며 왼쪽으로 기울어 걷는다. DWI에서 왼쪽 중소뇌다리가 밝다. 삼킴곤란과 쉰 목소리는 없다. 막힌 혈관은?",
+  "stem": "56세 여자가 갑자기 어지럽고 왼쪽 귀에서 소리가 나며 왼쪽으로 기울어 걷는다. DWI에서 왼쪽 middle cerebellar peduncle이 밝다. 삼킴곤란과 쉰 목소리는 없다. 막힌 혈관은?",
   "choices": [
    "왼쪽 PICA",
    "왼쪽 SCA",
    "오른쪽 PCA",
-   "기저동맥 끝",
+   "Basilar artery 끝",
    "왼쪽 AICA"
   ],
   "answer": [
    5
   ],
-  "explanation": "AICA는 아래 교뇌 바깥쪽, 중소뇌다리, 그리고 내이동맥을 통해 귀를 먹인다. 귀 증상과 중소뇌다리 병변이 함께 있으면 AICA다. PICA라면 연수 외측이 다쳐 삼킴곤란과 쉰 목소리가 특징이고, SCA는 소뇌 위쪽이다.",
+  "explanation": "AICA는 아래 pons 바깥쪽, middle cerebellar peduncle, 그리고 내이동맥을 통해 귀를 먹인다. 귀 증상과 middle cerebellar peduncle 병변이 함께 있으면 AICA다. PICA라면 medulla 외측이 다쳐 삼킴곤란과 쉰 목소리가 특징이고, SCA는 소뇌 위쪽이다.",
   "point": "5. 소뇌 세 동맥"
  },
  {
-  "stem": "비조영 뇌 CT에서 왼쪽 화면의 기저핵에 약 80 HU의 고음영 병변이 보인다. 예상되는 소견으로 옳은 것은?",
+  "stem": "비조영 뇌 CT에서 왼쪽 화면의 basal ganglia에 약 80 HU의 고음영 병변이 보인다. 예상되는 소견으로 옳은 것은?",
   "choices": [
    "급성 뇌경색에 의한 오른쪽 편마비",
    "급성 뇌경색에 의한 왼쪽 편마비",
@@ -335,7 +335,7 @@
    "정상 석회화로 편마비는 없음"
   ],
   "answer": 4,
-  "explanation": "CT는 발끝에서 올려다본 단면이라 화면 왼쪽이 환자의 오른쪽이다. 오른쪽 기저핵의 급성 출혈(약 50~90 HU)이면 왼쪽 편마비가 온다. 석회화는 보통 100 HU를 넘는다.",
+  "explanation": "CT는 발끝에서 올려다본 단면이라 화면 왼쪽이 환자의 오른쪽이다. 오른쪽 basal ganglia의 급성 출혈(약 50~90 HU)이면 왼쪽 편마비가 온다. 석회화는 보통 100 HU를 넘는다.",
   "point": "1. CT의 밀도와 방향"
  },
  {
@@ -352,16 +352,16 @@
   "point": "1. MRI: CSF부터 본다"
  },
  {
-  "stem": "66세 남자가 갑자기 말이 나오지 않고 오른쪽 팔에 힘이 빠졌다. 말은 알아듣는다. DWI에서 왼쪽 이마엽 바깥 면이 밝고 T2 강조영상은 거의 정상이다. 막힌 혈관과 경과 시간으로 가장 알맞은 것은?",
+  "stem": "66세 남자가 갑자기 말이 나오지 않고 오른쪽 팔에 힘이 빠졌다. 말은 알아듣는다. DWI에서 왼쪽 frontal lobe 바깥 면이 밝고 T2 강조영상은 거의 정상이다. 막힌 혈관과 경과 시간으로 가장 알맞은 것은?",
   "choices": [
    "왼쪽 M2 상분지, 몇 시간",
    "왼쪽 M2 상분지, 열흘",
    "왼쪽 M2 하분지, 몇 시간",
    "왼쪽 M2 하분지, 열흘",
-   "왼쪽 앞대뇌동맥, 몇 시간"
+   "왼쪽 anterior cerebral artery, 몇 시간"
   ],
   "answer": 1,
-  "explanation": "알아듣지만 말이 안 나오는 운동성 실어증은 Broca 영역을 먹이는 M2 상분지 폐색이다. T2가 정상이고 DWI만 밝으면 몇 시간 안이다. 혈관과 시기를 함께 묻는 문제를 많이 냈다고 강조한 부분이다.",
+  "explanation": "알아듣지만 말이 안 나오는 운동성 실어증은 Broca area를 먹이는 M2 상분지 폐색이다. T2가 정상이고 DWI만 밝으면 몇 시간 안이다. 혈관과 시기를 함께 묻는 문제를 많이 냈다고 강조한 부분이다.",
   "point": "5. 혈관과 경색 나이 맞히기"
  },
  {
@@ -380,36 +380,36 @@
  {
   "stem": "시야장애와 병변 위치의 짝으로 옳은 것은?",
   "choices": [
-   "시신경교차 - 같은 쪽 단안 실명",
-   "오른쪽 후두엽 - 왼쪽 동측반맹",
-   "왼쪽 시삭 - 왼쪽 동측반맹",
-   "오른쪽 시신경 - 양이측 반맹",
-   "왼쪽 후두엽 - 양이측 반맹"
+   "Optic chiasm - 같은 쪽 단안 실명",
+   "오른쪽 occipital lobe - 왼쪽 동측반맹",
+   "왼쪽 optic tract - 왼쪽 동측반맹",
+   "오른쪽 시각신경 - 양이측 반맹",
+   "왼쪽 occipital lobe - 양이측 반맹"
   ],
   "answer": 2,
-  "explanation": "교차에서는 양이측 반맹, 교차 뒤(시삭·후두엽)에서는 반대쪽 동측반맹이 생긴다. PCA 경색에 의한 후두엽 병변은 황반이 보존된다. 양방향으로 물을 수 있다고 강조한 부분이다.",
+  "explanation": "교차에서는 양이측 반맹, 교차 뒤(optic tract·occipital lobe)에서는 반대쪽 동측반맹이 생긴다. PCA 경색에 의한 occipital lobe 병변은 황반이 보존된다. 양방향으로 물을 수 있다고 강조한 부분이다.",
   "point": "4. 시야장애와 병변 위치"
  },
  {
   "stem": "58세 여자가 어지럽고 걸음이 불안정하며 삼키기 어렵고 목소리가 쉬었다. 왼쪽 얼굴과 오른쪽 몸의 온통각이 떨어져 있다. DWI에서 밝게 보일 곳은?",
   "choices": [
-   "왼쪽 연수 안쪽",
-   "왼쪽 연수 뒤바깥쪽",
-   "왼쪽 중소뇌다리",
-   "오른쪽 연수 뒤바깥쪽",
-   "오른쪽 교뇌 바닥"
+   "왼쪽 medulla 안쪽",
+   "왼쪽 medulla 뒤바깥쪽",
+   "왼쪽 middle cerebellar peduncle",
+   "오른쪽 medulla 뒤바깥쪽",
+   "오른쪽 pons 바닥"
   ],
   "answer": 2,
-  "explanation": "삼킴곤란과 쉰 목소리는 의문핵 침범으로 PICA 영역인 연수 뒤바깥쪽(Wallenberg) 병변을 뜻한다. 얼굴 감각저하가 있는 왼쪽이 병변 쪽이다.",
+  "explanation": "삼킴곤란과 쉰 목소리는 의문핵 침범으로 PICA 영역인 medulla 뒤바깥쪽(Wallenberg) 병변을 뜻한다. 얼굴 감각저하가 있는 왼쪽이 병변 쪽이다.",
   "point": "5. PICA와 AICA"
  },
  {
-  "stem": "중심고랑을 찾는 표지에 대한 설명으로 옳지 않은 것은?",
+  "stem": "Central sulcus를 찾는 표지에 대한 설명으로 옳지 않은 것은?",
   "choices": [
    "손 운동영역은 Ω 모양으로 튀어나와 있다",
-   "precentral gyrus는 postcentral gyrus보다 얇다",
-   "pars marginalis 바로 앞에서 중심고랑이 끝난다",
-   "손 운동영역의 바로 뒤가 중심고랑이다",
+   "Precentral gyrus는 postcentral gyrus보다 얇다",
+   "Pars marginalis 바로 앞에서 central sulcus가 끝난다",
+   "손 운동영역의 바로 뒤가 central sulcus이다",
    "안쪽 끝을 감싸는 이랑은 다리 영역이다"
   ],
   "answer": 2,
@@ -417,7 +417,7 @@
   "point": "2. 중심고랑 찾기"
  },
  {
-  "stem": "중뇌 배쪽의 대뇌다리에 경색이 생긴 환자에서 예상되는 소견은?",
+  "stem": "Midbrain 배쪽의 cerebral peduncle에 경색이 생긴 환자에서 예상되는 소견은?",
   "choices": [
    "같은 쪽 동안신경마비와 반대쪽 떨림",
    "위로 보기 마비와 동공 이상",
@@ -426,7 +426,7 @@
    "같은 쪽 동안신경마비와 반대쪽 편마비"
   ],
   "answer": 5,
-  "explanation": "중뇌 배쪽이면 Weber 증후군이다. 반대쪽 떨림은 피개·적핵(Benedikt), 위로 보기 마비는 덮개(Parinaud), 혀 마비는 연수 안쪽, 안면마비와 청력저하는 AICA다.",
+  "explanation": "midbrain 배쪽이면 Weber 증후군이다. 반대쪽 떨림은 피개·red nucleus(Benedikt), 위로 보기 마비는 덮개(Parinaud), 혀 마비는 medulla 안쪽, 안면마비와 청력저하는 AICA다.",
   "point": "4. 중뇌: Weber"
  },
  {
@@ -439,7 +439,7 @@
    "가돌리늄은 신장 기능과 관계없이 쓸 수 있다"
   ],
   "answer": 4,
-  "explanation": "뇌전이를 찾을 때는 가돌리늄 조영증강 MRI를 한다. 증강은 혈뇌장벽이 깨졌다는 뜻이라 감염과 아급성 경색에서도 보이고, 조영제는 신독성과 알레르기를 확인하고 쓴다.",
+  "explanation": "뇌전이를 찾을 때는 가돌리늄 조영증강 MRI를 한다. 증강은 blood-brain barrier가 깨졌다는 뜻이라 감염과 아급성 경색에서도 보이고, 조영제는 신독성과 알레르기를 확인하고 쓴다.",
   "point": "1. 조영증강과 뇌종양"
  },
  {
@@ -465,20 +465,20 @@
    "말하기와 알아듣기가 모두 정상이다"
   ],
   "answer": 3,
-  "explanation": "M2 하분지는 측두엽의 Wernicke 영역을 먹인다. 말은 하는데 알아듣지 못해 대화가 겉돈다. 상분지가 막히면 운동성 실어증이다.",
+  "explanation": "M2 하분지는 temporal lobe의 Wernicke area를 먹인다. 말은 하는데 알아듣지 못해 대화가 겉돈다. 상분지가 막히면 운동성 실어증이다.",
   "point": "5. MCA 경색과 실어증"
  },
  {
   "stem": "알코올성 간경변 환자가 떨림과 느린 움직임을 보인다. T1 강조영상에서 밝게 보일 구조로 가장 알맞은 것은?",
   "choices": [
-   "양쪽 피각",
-   "양쪽 유두체",
-   "양쪽 담창구",
-   "양쪽 적핵",
-   "양쪽 해마"
+   "양쪽 putamen",
+   "양쪽 mammillary body",
+   "양쪽 globus pallidus",
+   "양쪽 red nucleus",
+   "양쪽 hippocampus"
   ],
   "answer": 3,
-  "explanation": "간이 나쁘면 담즙으로 나가야 할 망간이 쌓여 담창구에 침착하고 T1에서 양쪽 대칭으로 밝다(후천성 간뇌변성). 유두체는 Wernicke 뇌병증에서 침범된다.",
+  "explanation": "간이 나쁘면 담즙으로 나가야 할 망간이 쌓여 globus pallidus에 침착하고 T1에서 양쪽 대칭으로 밝다(후천성 간뇌변성). mammillary body는 Wernicke 뇌병증에서 침범된다.",
   "point": "3. 담창구 T1 고신호"
  },
  {
@@ -488,7 +488,7 @@
    "혈관의 해부학적 변이를 찾는다",
    "살릴 수 있는 뇌 영역을 가려낸다",
    "경색이 시작된 날짜를 확정한다",
-   "혈뇌장벽이 깨진 곳을 찾는다"
+   "Blood-brain barrier가 깨진 곳을 찾는다"
   ],
   "answer": 3,
   "explanation": "DWI는 이미 죽은 자리, 관류는 피가 모자란 자리를 보여 준다. 그 차이가 재개통으로 살릴 수 있는 반음영(penumbra)이다.",

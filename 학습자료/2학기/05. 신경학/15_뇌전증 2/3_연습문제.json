@@ -3,24 +3,24 @@
   "stem": "의식을 잃고 쓰러져 떠는 환자의 팔을 들어 얼굴 위에서 놓았더니 얼굴을 피해 옆으로 떨어졌다. 가장 알맞은 해석은?",
   "choices": [
    "뇌간 기능이 없어진 상태이다",
-   "전신 강직간대 발작이다",
-   "토드 마비가 있다",
-   "심인성 발작을 시사한다",
+   "Generalized tonic-clonic seizure이다",
+   "Todd paralysis가 있다",
+   "Psychogenic seizure를 시사한다",
    "뇌전증 지속증이다"
   ],
   "answer": [
    4
   ],
-  "explanation": "심인성 비뇌전증 발작 환자는 의식이 있어 자신을 다치게 하지 않는다. 진짜 발작이나 마비라면 팔이 얼굴에 그대로 떨어진다.",
+  "explanation": "psychogenic non-epileptic seizure 환자는 의식이 있어 자신을 다치게 하지 않는다. 진짜 발작이나 마비라면 팔이 얼굴에 그대로 떨어진다.",
   "point": "PNES 감별"
  },
  {
   "stem": "55세 여자가 가족과 크게 다툰 뒤 몇 시간 동안 같은 질문을 되풀이했고 그동안의 일을 기억하지 못한다. 다음 날에는 완전히 회복했다. 가장 의심되는 것은?",
   "choices": [
-   "소아기 결신 뇌전증",
+   "Childhood absence epilepsy",
    "일과성 전체 기억상실",
    "메니에르병",
-   "청소년 근간대 뇌전증",
+   "Juvenile myoclonic epilepsy",
    "저나트륨혈증에 의한 혼돈"
   ],
   "answer": [
@@ -34,7 +34,7 @@
   "choices": [
    "커피",
    "게임의 섬광 자극",
-   "과호흡",
+   "Hyperventilation",
    "월경",
    "불규칙한 투약"
   ],
@@ -75,33 +75,33 @@
   "point": "약의 중단"
  },
  {
-  "stem": "나트륨 통로 차단제로 조절되지 않는 국소 뇌전증 환자에게 기전이 다른 약을 추가하려 한다. 알맞은 것은?",
+  "stem": "Sodium channel 차단제로 조절되지 않는 국소 뇌전증 환자에게 기전이 다른 약을 추가하려 한다. 알맞은 것은?",
   "choices": [
-   "페니토인",
-   "라모트리진",
-   "카바마제핀",
-   "옥스카바제핀",
-   "레베티라세탐"
+   "Phenytoin",
+   "Lamotrigine",
+   "Carbamazepine",
+   "Oxcarbazepine",
+   "Levetiracetam"
   ],
   "answer": [
    5
   ],
-  "explanation": "레베티라세탐은 시냅스 소포 단백 SV2A에 작용한다. 나머지는 모두 나트륨 통로 차단제라 추가 효과를 기대하기 어렵다.",
+  "explanation": "levetiracetam은 시냅스 소포 단백 SV2A에 작용한다. 나머지는 모두 sodium channel 차단제라 추가 효과를 기대하기 어렵다.",
   "point": "작용 기전"
  },
  {
   "stem": "혈장 단백 결합이 0%에 가까워 다른 약과의 상호작용이 적은 약끼리 묶은 것은?",
   "choices": [
-   "페니토인, 발프로산",
-   "카바마제핀, 페노바비탈",
-   "가바펜틴, 레베티라세탐",
-   "라모트리진, 발프로산",
-   "티아가빈, 클로바잠"
+   "Phenytoin, valproate",
+   "Carbamazepine, phenobarbital",
+   "Gabapentin, levetiracetam",
+   "Lamotrigine, valproate",
+   "Tiagabine, clobazam"
   ],
   "answer": [
    3
   ],
-  "explanation": "가바펜틴, 레베티라세탐, 프레가발린은 단백 결합이 없다. 옛 약인 페니토인(90%), 발프로산(70~93%), 카바마제핀(75%)은 높다.",
+  "explanation": "gabapentin, levetiracetam, pregabalin은 단백 결합이 없다. 옛 약인 phenytoin(90%), valproate(70~93%), carbamazepine(75%)은 높다.",
   "point": "약동학"
  },
  {
@@ -116,22 +116,22 @@
   "answer": [
    4
   ],
-  "explanation": "카바마제핀이나 라모트리진 단독은 약 3%, 발프로산 단독은 약 7%, 여러 약을 함께 쓰면 약 15%로 높아진다.",
+  "explanation": "carbamazepine이나 lamotrigine 단독은 약 3%, valproate 단독은 약 7%, 여러 약을 함께 쓰면 약 15%로 높아진다.",
   "point": "임신과 항경련제"
  },
  {
   "stem": "폐쇄각 녹내장 병력이 있는 뇌전증 환자에게 반드시 피해야 하는 약은?",
   "choices": [
-   "토피라메이트",
-   "라모트리진",
-   "레베티라세탐",
-   "가바펜틴",
-   "발프로산"
+   "Topiramate",
+   "Lamotrigine",
+   "Levetiracetam",
+   "Gabapentin",
+   "Valproate"
   ],
   "answer": [
    1
   ],
-  "explanation": "토피라메이트는 급성 폐쇄각 녹내장을 일으킬 수 있다. 인지 저하, 신결석, 체중 감소도 함께 기억한다.",
+  "explanation": "topiramate는 급성 폐쇄각 녹내장을 일으킬 수 있다. 인지 저하, 신결석, 체중 감소도 함께 기억한다.",
   "point": "부작용"
  },
  {
@@ -150,28 +150,28 @@
   "point": "뇌전증 지속증"
  },
  {
-  "stem": "뇌전증 지속증 환자에게 로라제팜을 두 번 주었으나 발작이 계속된다. 다음 단계로 알맞은 것은?",
+  "stem": "뇌전증 지속증 환자에게 lorazepam을 두 번 주었으나 발작이 계속된다. 다음 단계로 알맞은 것은?",
   "choices": [
-   "경구 라모트리진을 천천히 증량한다",
+   "경구 lamotrigine을 천천히 증량한다",
    "발작이 멎을 때까지 지켜본다",
-   "페니토인을 정맥으로 부하한다",
+   "Phenytoin을 정맥으로 부하한다",
    "바로 뇌전증 수술을 한다",
-   "에토숙시마이드를 먹인다"
+   "Ethosuximide를 먹인다"
   ],
   "answer": [
    3
   ],
-  "explanation": "로라제팜 → 페니토인·페노바비탈·라코사마이드·발프로산의 정맥 부하 → 미다졸람·펜토바비탈·프로포폴의 코마 치료 순서다.",
+  "explanation": "lorazepam → phenytoin·phenobarbital·lacosamide·valproate의 정맥 부하 → midazolam·펜토바비탈·propofol의 코마 치료 순서다.",
   "point": "뇌전증 지속증"
  },
  {
   "stem": "24세 여자가 30분째 몸을 떤다. 눈을 꼭 감고 있고 눈꺼풀을 열려고 하면 찡그린다. 고개를 좌우로 흔들다가 멈춘 뒤 바로 대화를 한다. 가장 알맞은 판단은?",
   "choices": [
-   "전신 강직간대 발작의 지속증이다",
-   "토드 마비로 넘어가는 단계이다",
-   "의식 저하 국소 발작이다",
+   "Generalized tonic-clonic seizure의 지속증이다",
+   "Todd paralysis로 넘어가는 단계이다",
+   "Focal impaired awareness seizure이다",
    "전두엽에서 시작한 발작이다",
-   "심인성 비뇌전증 발작이다"
+   "Psychogenic non-epileptic seizure이다"
   ],
   "answer": 5,
   "explanation": "눈을 감고 저항함, 고개를 좌우로 흔듦, 긴 지속 시간, 끝난 뒤 바로 깸은 모두 PNES를 시사한다. 진짜 발작은 눈을 뜨고 한쪽을 보며 대개 2분을 넘기지 않는다.",
@@ -212,31 +212,31 @@
  {
   "stem": "신부전, 신결석, 부정맥, 인지저하가 모두 있는 환자에게 항경련제를 하나 더하려 한다. 가장 알맞은 것은?",
   "choices": [
-   "조니사마이드",
-   "라코사마이드",
-   "레비티라세탐",
-   "라모트리진",
-   "가바펜틴"
+   "Zonisamide",
+   "Lacosamide",
+   "Levetiracetam",
+   "Lamotrigine",
+   "Gabapentin"
   ],
   "answer": 4,
-  "explanation": "조니사마이드는 결석, 라코사마이드는 부정맥, 레비티라세탐과 가바펜틴은 콩팥 배설 때문에 빠진다. 라모트리진은 간에서 대사되고 인지 부작용이 적다.",
+  "explanation": "zonisamide는 결석, lacosamide는 부정맥, levetiracetam과 gabapentin은 콩팥 배설 때문에 빠진다. lamotrigine은 간에서 대사되고 인지 부작용이 적다.",
   "point": "7. 부작용으로 고르기"
  },
  {
   "stem": "약과 부작용을 옳게 짝지은 것은?",
   "choices": [
-   "라모트리진 - 녹내장",
-   "토피라메이트 - 체중 증가",
-   "발프로산 - 손 떨림과 탈모",
-   "레비티라세탐 - 신결석",
-   "옥스카바제핀 - 성격 변화"
+   "Lamotrigine - 녹내장",
+   "Topiramate - 체중 증가",
+   "Valproate - 손 떨림과 탈모",
+   "Levetiracetam - 신결석",
+   "Oxcarbazepine - 성격 변화"
   ],
   "answer": 3,
-  "explanation": "발프로산은 체중 증가, 탈모, 손 떨림, 기형과 짝짓는다. 토피라메이트는 체중 감소·신결석·녹내장, 레비티라세탐은 성격 변화, 옥스카바제핀은 저나트륨혈증, 라모트리진은 발진이다.",
+  "explanation": "valproate는 체중 증가, 탈모, 손 떨림, 기형과 짝짓는다. topiramate는 체중 감소·신결석·녹내장, levetiracetam은 성격 변화, oxcarbazepine은 저나트륨혈증, lamotrigine은 발진이다.",
   "point": "7. 짝지어 외우기"
  },
  {
-  "stem": "라모트리진을 먹기 시작한 지 2주 된 환자가 등에 발진이 생겼다고 전화했다. 가장 알맞은 지시는?",
+  "stem": "Lamotrigine을 먹기 시작한 지 2주 된 환자가 등에 발진이 생겼다고 전화했다. 가장 알맞은 지시는?",
   "choices": [
    "약을 바로 끊고 병원에 온다",
    "약을 절반으로 줄이고 지켜본다",
@@ -251,18 +251,18 @@
  {
   "stem": "호르몬 피임약의 효과를 떨어뜨리지 않지만, 다른 이유로 가임기 여성에게 권하지 않는 약은?",
   "choices": [
-   "카바마제핀",
-   "페니토인",
-   "라모트리진",
-   "가바펜틴",
-   "발프로산"
+   "Carbamazepine",
+   "Phenytoin",
+   "Lamotrigine",
+   "Gabapentin",
+   "Valproate"
   ],
   "answer": 5,
-  "explanation": "발프로산은 효소 억제제라 피임을 방해하지 않지만 기형 발생률이 높다. 카바마제핀과 페니토인은 효소 유도제라 피임 효과를 떨어뜨린다.",
+  "explanation": "valproate는 효소 억제제라 피임을 방해하지 않지만 기형 발생률이 높다. carbamazepine과 phenytoin은 효소 유도제라 피임 효과를 떨어뜨린다.",
   "point": "6. 상호작용과 피임약"
  },
  {
-  "stem": "발프로산을 먹고 있는 29세 여자가 내년에 임신하려 한다. 약을 바꾸는 시기로 가장 알맞은 때는?",
+  "stem": "Valproate를 먹고 있는 29세 여자가 내년에 임신하려 한다. 약을 바꾸는 시기로 가장 알맞은 때는?",
   "choices": [
    "임신을 확인한 날",
    "임신하기 전",
@@ -277,40 +277,40 @@
  {
   "stem": "콩팥 기능이 많이 떨어진 환자에게 용량을 줄여서 써야 하는 약은?",
   "choices": [
-   "페람파넬",
-   "발프로산",
-   "카바마제핀",
-   "프레가발린",
-   "라모트리진"
+   "Perampanel",
+   "Valproate",
+   "Carbamazepine",
+   "Pregabalin",
+   "Lamotrigine"
   ],
   "answer": 4,
-  "explanation": "프레가발린은 콩팥으로 배설되어 용량을 줄여야 한다. 나머지는 주로 간에서 대사된다.",
+  "explanation": "pregabalin은 콩팥으로 배설되어 용량을 줄여야 한다. 나머지는 주로 간에서 대사된다.",
   "point": "5. 콩팥이 나쁠 때"
  },
  {
-  "stem": "뇌전증 지속증 환자가 로라제팜과 포스페니토인을 맞았지만 1시간이 넘도록 발작이 멎지 않는다. 다음 치료는?",
+  "stem": "뇌전증 지속증 환자가 lorazepam과 fosphenytoin을 맞았지만 1시간이 넘도록 발작이 멎지 않는다. 다음 치료는?",
   "choices": [
-   "카바마제핀을 위관으로 준다",
-   "로라제팜을 10분마다 반복한다",
-   "미다졸람을 지속 주입해 재운다",
+   "Carbamazepine을 위관으로 준다",
+   "Lorazepam을 10분마다 반복한다",
+   "Midazolam을 지속 주입해 재운다",
    "뇌파 검사를 마칠 때까지 기다린다",
-   "라모트리진을 천천히 올린다"
+   "Lamotrigine을 천천히 올린다"
   ],
   "answer": 3,
-  "explanation": "1시간이 지나도 멎지 않으면 중환자실에서 인공호흡기를 걸고 미다졸람, 펜토바비탈, 프로포폴로 코마 치료를 한다.",
+  "explanation": "1시간이 지나도 멎지 않으면 중환자실에서 인공호흡기를 걸고 midazolam, 펜토바비탈, propofol로 코마 치료를 한다.",
   "point": "9. 지속증 치료 3단계"
  },
  {
   "stem": "불안이 심한 국소 뇌전증 환자에게 약을 더하려 한다. 불안을 줄이는 효과를 함께 기대할 수 있는 약은?",
   "choices": [
-   "페람파넬",
-   "토피라메이트",
-   "조니사마이드",
-   "레비티라세탐",
-   "프레가발린"
+   "Perampanel",
+   "Topiramate",
+   "Zonisamide",
+   "Levetiracetam",
+   "Pregabalin"
   ],
   "answer": 5,
-  "explanation": "가바펜틴과 프레가발린은 불안을 줄인다. 레비티라세탐, 토피라메이트, 조니사마이드, 페람파넬은 기분을 나쁘게 할 수 있다.",
+  "explanation": "gabapentin과 pregabalin은 불안을 줄인다. levetiracetam, topiramate, zonisamide, perampanel은 기분을 나쁘게 할 수 있다.",
   "point": "8. 정신질환이 함께 있을 때"
  },
  {
@@ -340,16 +340,16 @@
   "point": "4. 고르는 기준"
  },
  {
-  "stem": "아침마다 팔이 튀는 16세 남자가 카바마제핀을 먹은 뒤 증상이 더 심해졌다. 가장 알맞은 해석은?",
+  "stem": "아침마다 팔이 튀는 16세 남자가 carbamazepine을 먹은 뒤 증상이 더 심해졌다. 가장 알맞은 해석은?",
   "choices": [
-   "약이 근간대 발작을 악화시켰다",
+   "약이 myoclonic seizure를 악화시켰다",
    "약의 혈중 농도가 아직 낮다",
    "저나트륨혈증으로 근육이 떨린다",
-   "심인성 발작이 새로 생겼다",
+   "Psychogenic seizure가 새로 생겼다",
    "약에 의한 발진의 전조이다"
   ],
   "answer": 1,
-  "explanation": "카바마제핀처럼 스펙트럼이 좁은 약은 결신 발작과 근간대 발작을 악화시킬 수 있다.",
+  "explanation": "carbamazepine처럼 스펙트럼이 좁은 약은 absence seizure와 myoclonic seizure를 악화시킬 수 있다.",
   "point": "4. 발작 유형과 피할 약"
  },
  {

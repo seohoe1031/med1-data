@@ -32,20 +32,20 @@
  {
   "stem": "폐암으로 치료 중인 47세 남자가 처음으로 한쪽 팔이 움찔거리는 발작을 했다. MRI에서 뇌전이가 보였다. 이 발작의 이름은?",
   "choices": [
-   "심인성 비뇌전증 발작",
-   "반사 발작",
-   "청소년 근간대 뇌전증",
-   "결신발작",
-   "급성 증상성 발작"
+   "Psychogenic non-epileptic seizure",
+   "Reflex seizure",
+   "Juvenile myoclonic epilepsy",
+   "Absence seizure",
+   "Acute symptomatic seizure"
   ],
   "answer": [
    5
   ],
-  "explanation": "발작을 일으킨 병소가 분명하므로 비유발 발작이 아니다. 수업에서는 이런 경우를 급성 증상성 발작이라고 하고 약을 쓰면 된다고 했다.",
+  "explanation": "발작을 일으킨 병소가 분명하므로 비유발 발작이 아니다. 수업에서는 이런 경우를 acute symptomatic seizure이라고 하고 약을 쓰면 된다고 했다.",
   "point": "급성 증상성 발작"
  },
  {
-  "stem": "발작 중 질문에 답하지 못하고 나중에 기억하지 못했다. 뇌파에서 한쪽 측두엽에서 시작했고 전신으로 번지지는 않았다. ILAE 2017 분류로 맞는 것은?",
+  "stem": "발작 중 질문에 답하지 못하고 나중에 기억하지 못했다. 뇌파에서 한쪽 temporal lobe에서 시작했고 전신으로 번지지는 않았다. ILAE 2017 분류로 맞는 것은?",
   "choices": [
    "focal onset aware seizure",
    "focal onset impaired awareness seizure",
@@ -62,20 +62,20 @@
  {
   "stem": "발작 때 왼팔이 꼬이듯 뻣뻣해지고(dystonic posturing), 오른손은 이불을 만지작거렸으며, 욕설을 또렷이 했다. 오른손잡이 환자의 발작 위치는?",
   "choices": [
-   "좌측 전두엽",
-   "좌측 측두엽",
-   "우측 후두엽",
-   "우측 측두엽",
-   "좌측 두정엽"
+   "좌측 frontal lobe",
+   "좌측 temporal lobe",
+   "우측 occipital lobe",
+   "우측 temporal lobe",
+   "좌측 parietal lobe"
   ],
   "answer": [
    4
   ],
-  "explanation": "근긴장이상 자세는 반대쪽, 손 자동증은 같은 쪽을 가리키고, 발작 중 말하기는 비우세반구를 시사한다. 모두 오른쪽이며 자동증은 측두엽의 모습이다.",
+  "explanation": "근긴장이상 자세는 반대쪽, 손 자동증은 같은 쪽을 가리키고, 발작 중 말하기는 비우세반구를 시사한다. 모두 오른쪽이며 자동증은 temporal lobe의 모습이다.",
   "point": "측두엽 뇌전증의 편측화"
  },
  {
-  "stem": "오른손잡이 환자에서 우세반구 측두엽 발작을 시사하는 소견은?",
+  "stem": "오른손잡이 환자에서 우세반구 temporal lobe seizure를 시사하는 소견은?",
   "choices": [
    "발작 중 구토",
    "발작 중 침 뱉기",
@@ -86,7 +86,7 @@
   "answer": [
    3
   ],
-  "explanation": "나머지는 모두 비우세반구 측두엽 발작의 징후이다. 언어 중추가 있는 우세반구에서 발작하면 말을 못 하게 된다.",
+  "explanation": "나머지는 모두 비우세반구 temporal lobe seizure의 징후이다. 언어 중추가 있는 우세반구에서 발작하면 말을 못 하게 된다.",
   "point": "우세반구 징후"
  },
  {
@@ -101,41 +101,41 @@
   "answer": [
    1
   ],
-  "explanation": "version은 누가 미는 것처럼 억지로 강하게 돌아가는 움직임으로 반대쪽 전두엽의 활성화를 뜻한다. 그냥 고개가 돌아가는 turning은 같은 쪽이다.",
+  "explanation": "version은 누가 미는 것처럼 억지로 강하게 돌아가는 움직임으로 반대쪽 frontal lobe의 활성화를 뜻한다. 그냥 고개가 돌아가는 turning은 같은 쪽이다.",
   "point": "head turning과 version"
  },
  {
   "stem": "누워 있던 환자가 오른손을 움찔거리기 시작해 손목, 팔꿈치, 어깨로 번진 뒤 전신이 뻣뻣해지고 떨었다. 발작이 시작된 곳은?",
   "choices": [
-   "우측 측두엽",
-   "우측 전두엽",
-   "좌측 후두엽",
+   "우측 temporal lobe",
+   "우측 frontal lobe",
+   "좌측 occipital lobe",
    "양쪽 시상",
-   "좌측 전두엽"
+   "좌측 frontal lobe"
   ],
   "answer": [
    5
   ],
-  "explanation": "운동 증상이 오른손에서 시작했으므로 왼쪽 운동피질(전두엽)이 초점이다. 이후 focal to bilateral tonic-clonic으로 번졌다.",
+  "explanation": "운동 증상이 오른손에서 시작했으므로 왼쪽 운동피질(frontal lobe)이 초점이다. 이후 focal to bilateral tonic-clonic으로 번졌다.",
   "point": "국소에서 양측으로 번진 발작"
  },
  {
   "stem": "한 팔은 펴고 다른 팔은 굽힌 펜싱 자세, 숫자 4 모양을 보이는 발작의 기원으로 가장 알맞은 곳은?",
   "choices": [
    "일차 시각피질",
-   "보조운동영역",
-   "측두엽 안쪽",
-   "두정엽 감각피질",
+   "Supplementary motor area",
+   "Temporal lobe 안쪽",
+   "Parietal lobe 감각피질",
    "소뇌"
   ],
   "answer": [
    2
   ],
-  "explanation": "보조운동영역(SMA) 발작의 전형적인 비대칭 강직 자세이다.",
+  "explanation": "supplementary motor area(SMA) 발작의 전형적인 비대칭 강직 자세이다.",
   "point": "SMA 발작"
  },
  {
-  "stem": "전두엽 과운동 발작을 측두엽 발작과 구별하는 특징은?",
+  "stem": "Frontal lobe hypermotor seizure를 temporal lobe seizure와 구별하는 특징은?",
   "choices": [
    "발작이 수 분 넘게 천천히 진행한다.",
    "입맛을 다시는 자동증이 주된 모습이다.",
@@ -146,26 +146,26 @@
   "answer": [
    4
   ],
-  "explanation": "천천히 진행하고 입·손 자동증과 발작 후 혼돈이 있으면 측두엽, 시각 증상은 후두엽을 시사한다.",
+  "explanation": "천천히 진행하고 입·손 자동증과 발작 후 혼돈이 있으면 temporal lobe, 시각 증상은 occipital lobe를 시사한다.",
   "point": "전두엽과 측두엽 비교"
  },
  {
   "stem": "아침마다 팔이 움찔거려 틱으로 치료받던 고등학생이 시험 기간에 밤을 새운 뒤 대발작을 했다. 예상되는 뇌파는?",
   "choices": [
-   "3 Hz 극서파",
-   "중심측두 극파",
-   "전신 다극서파",
-   "한쪽 측두엽 서파",
-   "고부정뇌파"
+   "3 Hz spike and wave",
+   "Centrotemporal spikes",
+   "전신 polyspike and wave",
+   "한쪽 temporal lobe 서파",
+   "Hypsarrhythmia"
   ],
   "answer": [
    3
   ],
-  "explanation": "청소년 근간대 뇌전증(JME)이다. 결신은 3 Hz 극서파, 중심측두 극파는 롤란딕 뇌전증, 고부정뇌파는 영아연축의 소견이다.",
+  "explanation": "juvenile myoclonic epilepsy(JME)이다. 결신은 3 Hz spike and wave, centrotemporal spikes는 롤란딕 뇌전증, hypsarrhythmia는 영아연축의 소견이다.",
   "point": "JME의 뇌파"
  },
  {
-  "stem": "15세 여학생이 결신 뇌전증으로 진단되었다. 기형 유발 위험 때문에 보통 피하는 약은?",
+  "stem": "15세 여학생이 absence epilepsy로 진단되었다. 기형 유발 위험 때문에 보통 피하는 약은?",
   "choices": [
    "valproate",
    "ethosuximide",
@@ -180,7 +180,7 @@
   "point": "valproate와 가임기 여성"
  },
  {
-  "stem": "다음 중 전신발작과 국소발작에 모두 쓸 수 있는 광범위 항경련제끼리 묶인 것은?",
+  "stem": "다음 중 generalized seizure와 focal seizure에 모두 쓸 수 있는 광범위 항경련제끼리 묶인 것은?",
   "choices": [
    "phenytoin, carbamazepine",
    "gabapentin, pregabalin",
@@ -191,7 +191,7 @@
   "answer": [
    5
   ],
-  "explanation": "광범위 약은 VPA, felbamate, LTG, TPM, ZNS, LEV이다. PHT, CBZ, OXC, GBP, PGB, tiagabine은 국소발작용이고 ethosuximide는 결신용이다.",
+  "explanation": "광범위 약은 VPA, felbamate, LTG, TPM, ZNS, LEV이다. PHT, CBZ, OXC, GBP, PGB, tiagabine은 focal seizure 용이고 ethosuximide는 결신용이다.",
   "point": "broad spectrum 약"
  },
  {
@@ -210,7 +210,7 @@
   "point": "기전이 다른 약 더하기"
  },
  {
-  "stem": "약물 불응성 전두엽 뇌전증 환자의 수술 전 검사이다. 발작 초점의 소견으로 옳은 것은?",
+  "stem": "약물 불응성 frontal lobe epilepsy 환자의 수술 전 검사이다. 발작 초점의 소견으로 옳은 것은?",
   "choices": [
    "발작기 SPECT 감소, 발작간기 PET 증가",
    "발작기 SPECT 감소, 발작간기 SPECT 감소",
@@ -260,8 +260,8 @@
    "메니에르병",
    "양성돌발체위현훈",
    "우측 후대뇌동맥 뇌경색",
-   "측두엽 뇌전증",
-   "후두엽 뇌전증"
+   "Temporal lobe epilepsy",
+   "Occipital lobe epilepsy"
   ],
   "answer": [
    5
@@ -270,7 +270,7 @@
   "point": "후두엽 뇌전증"
  },
  {
-  "stem": "뇌전증 발작보다 심인성 비뇌전증 발작(PNES)을 시사하는 소견은?",
+  "stem": "Epileptic seizure보다 psychogenic non-epileptic seizure를 시사하는 소견은?",
   "choices": [
    "매번 똑같은 모습으로 나타난다.",
    "쉬었다가 다른 모양으로 다시 떤다.",
@@ -281,7 +281,7 @@
   "answer": [
    2
   ],
-  "explanation": "뇌전증 발작은 한 초점에서 나와 늘 같은 모습(stereotyped)이다. 모양이 바뀌고 쉬었다 하는 것은 PNES의 특징이다.",
+  "explanation": "epileptic seizure는 한 초점에서 나와 늘 같은 모습(stereotyped)이다. 모양이 바뀌고 쉬었다 하는 것은 psychogenic non-epileptic seizure의 특징이다.",
   "point": "PNES의 특징"
  },
  {
@@ -296,22 +296,22 @@
   "answer": [
    4
   ],
-  "explanation": "실제로 의식이 없으면 팔이 얼굴에 떨어진다. 뇌파도 정상이므로 PNES이며, 정신건강의학과 치료로 대부분 좋아진다.",
+  "explanation": "실제로 의식이 없으면 팔이 얼굴에 떨어진다. 뇌파도 정상이므로 psychogenic non-epileptic seizure이며, 정신건강의학과 치료로 대부분 좋아진다.",
   "point": "arm drop 검사와 PNES 치료"
  },
  {
   "stem": "뇌전증 지속증의 시간 기준으로 옳은 것은?",
   "choices": [
-   "강직간대발작은 30분이 지나야 지속증으로 보고 치료를 시작한다.",
-   "의식 손상 국소발작은 5분이면 신경 손상이 생긴다.",
-   "강직간대발작은 5분이면 치료를 시작한다.",
+   "Tonic-clonic seizure는 30분이 지나야 지속증으로 보고 치료를 시작한다.",
+   "Focal impaired awareness seizure는 5분이면 신경 손상이 생긴다.",
+   "Tonic-clonic seizure는 5분이면 치료를 시작한다.",
    "결신은 1분이면 지속증으로 본다.",
    "유형에 상관없이 60분이 기준이다."
   ],
   "answer": [
    3
   ],
-  "explanation": "의식 손상 국소발작은 10분과 60분, 결신은 10~15분이 기준이다.",
+  "explanation": "focal impaired awareness seizure는 10분과 60분, 결신은 10~15분이 기준이다.",
   "point": "지속증 시간 기준"
  },
  {
@@ -348,7 +348,7 @@
   "stem": "건강하던 25세 남자가 어제 저녁에 비유발 발작을 두 번 했고 간격은 3시간이었다. 뇌파와 MRI는 정상이다. ILAE 2014 기준에 따른 옳은 판단은?",
   "choices": [
    "두 번 발작했으므로 뇌전증이다",
-   "뇌파가 정상이므로 PNES이다",
+   "뇌파가 정상이므로 psychogenic non-epileptic seizure이다",
    "아직 뇌전증으로 진단할 수 없다",
    "뇌전증 증후군으로 진단한다",
    "지속증이 지나간 상태이다"
@@ -358,7 +358,7 @@
   "point": "1. 뇌전증 진단 기준"
  },
  {
-  "stem": "전신 강직간대발작이 비대칭으로 끝나면서 마지막까지 왼팔만 뛰었다. 이 징후가 가리키는 발작 쪽은?",
+  "stem": "Generalized tonic-clonic seizure가 비대칭으로 끝나면서 마지막까지 왼팔만 뛰었다. 이 징후가 가리키는 발작 쪽은?",
   "choices": [
    "왼쪽",
    "오른쪽",
@@ -384,42 +384,42 @@
   "point": "3. 편측화 징후 요약"
  },
  {
-  "stem": "35세 남자가 평소에는 괜찮다가 검사실에서 광자극과 과호흡을 줄 때만 몸을 떤다. 떠는 모양이 매번 다르고 다친 적이 없다. 가장 가능성 높은 것은?",
+  "stem": "35세 남자가 평소에는 괜찮다가 검사실에서 photic stimulation과 hyperventilation을 줄 때만 몸을 떤다. 떠는 모양이 매번 다르고 다친 적이 없다. 가장 가능성 높은 것은?",
   "choices": [
-   "청소년 근간대 뇌전증",
-   "소아기 결신 뇌전증",
-   "광과민성 후두엽 뇌전증",
-   "전두엽 과운동 발작",
-   "심인성 비뇌전증 발작"
+   "Juvenile myoclonic epilepsy",
+   "Childhood absence epilepsy",
+   "Photosensitive occipital lobe epilepsy",
+   "Frontal lobe hypermotor seizure",
+   "Psychogenic non-epileptic seizure"
   ],
   "answer": 5,
-  "explanation": "나이가 많고 유발 검사에서만 증상이 나오며 모양이 바뀌고 다치지 않으면 PNES이다. 청소년이 광자극에 움찔하다 대발작하면 JME이다.",
+  "explanation": "나이가 많고 유발 검사에서만 증상이 나오며 모양이 바뀌고 다치지 않으면 psychogenic non-epileptic seizure이다. 청소년이 photic stimulation에 움찔하다 대발작하면 JME이다.",
   "point": "14. PNES"
  },
  {
   "stem": "술을 많이 마시는 환자가 지속증으로 왔고 손끝 혈당이 45 mg/dL이다. 포도당을 주기 전에 먼저 줄 것은?",
   "choices": [
    "인슐린",
-   "티아민",
-   "글루카곤",
-   "페니토인",
+   "Thiamine",
+   "Glucagon",
+   "Phenytoin",
    "칼슘"
   ],
   "answer": 2,
-  "explanation": "혈당이 60 mg/dL 미만이면 티아민 100 mg을 먼저 주고 50% 포도당을 준다. 음주자의 베르니케뇌병증을 막기 위해서이다.",
+  "explanation": "혈당이 60 mg/dL 미만이면 thiamine 100 mg을 먼저 주고 50% 포도당을 준다. 음주자의 베르니케뇌병증을 막기 위해서이다.",
   "point": "16. 치료 순서"
  },
  {
-  "stem": "로라제팜 두 번과 레비티라세탐 부하 뒤에도 강직간대발작이 이어진다. 다음 단계로 알맞은 것은?",
+  "stem": "Lorazepam 두 번과 levetiracetam 부하 뒤에도 tonic-clonic seizure가 이어진다. 다음 단계로 알맞은 것은?",
   "choices": [
-   "카바마제핀 경구 투여",
-   "로라제팜 세 번째 투여",
-   "프로포폴 지속 주입",
-   "에토숙시마이드 투여",
+   "Carbamazepine 경구 투여",
+   "Lorazepam 세 번째 투여",
+   "Propofol 지속 주입",
+   "Ethosuximide 투여",
    "뇌전증 수술 평가"
   ],
   "answer": 3,
-  "explanation": "1차 벤조디아제핀과 2차 정맥 항경련제에 멎지 않으면 기관삽관 뒤 미다졸람, 프로포폴, 펜토바비탈로 마취한다.",
+  "explanation": "1차 benzodiazepine과 2차 정맥 항경련제에 멎지 않으면 기관삽관 뒤 midazolam, propofol, 펜토바비탈로 마취한다.",
   "point": "16. 치료 순서"
  },
  {
@@ -427,29 +427,29 @@
   "choices": [
    "의식이 완전히 보존되었다",
    "발작이 양쪽으로 번졌다",
-   "심인성 발작이다",
+   "Psychogenic seizure이다",
    "비우세반구의 발작이다",
-   "전두엽 안쪽의 발작이다"
+   "Frontal lobe 안쪽의 발작이다"
   ],
   "answer": 4,
   "explanation": "발작 중 말하기(ictal speech)는 언어 중추가 없는 비우세반구의 발작을 시사한다. 오른손잡이라면 대개 오른쪽이다.",
   "point": "10. 우측 측두엽으로 읽는 법"
  },
  {
-  "stem": "국소발작에만 쓰고, 전신발작에서는 악화시킬 수 있는 좁은 범위의 약은?",
+  "stem": "Focal seizure에만 쓰고, generalized seizure에서는 악화시킬 수 있는 좁은 범위의 약은?",
   "choices": [
-   "발프로산",
-   "토피라메이트",
-   "조니사마이드",
-   "라모트리진",
-   "옥스카바제핀"
+   "Valproate",
+   "Topiramate",
+   "Zonisamide",
+   "Lamotrigine",
+   "Oxcarbazepine"
   ],
   "answer": 5,
-  "explanation": "페니토인, 카바마제핀, 옥스카바제핀, 가바펜틴, 프레가발린은 좁은 범위의 약이다. 나머지는 광범위 약이다.",
+  "explanation": "phenytoin, carbamazepine, oxcarbazepine, gabapentin, pregabalin은 좁은 범위의 약이다. 나머지는 광범위 약이다.",
   "point": "8. 광범위와 좁은 범위"
  },
  {
-  "stem": "시야 증상이 뇌졸중이 아니라 후두엽 발작 때문임을 시사하는 호소는?",
+  "stem": "시야 증상이 뇌졸중이 아니라 occipital lobe seizure 때문임을 시사하는 호소는?",
   "choices": [
    "왼쪽 반이 까맣게 안 보인다",
    "형광색이 번쩍거린다",
@@ -462,7 +462,7 @@
   "point": "13. 뇌졸중과 발작은 반대로 나타난다"
  },
  {
-  "stem": "진짜 뇌전증 발작의 특징으로 옳은 것은?",
+  "stem": "진짜 epileptic seizure의 특징으로 옳은 것은?",
   "choices": [
    "30분 이상 이어지는 일이 흔하다",
    "발작 내내 눈을 꼭 감는다",
@@ -471,7 +471,7 @@
    "멈췄다가 다른 모양으로 이어진다"
   ],
   "answer": 3,
-  "explanation": "뇌전증 발작은 초점이 정해져 있어 늘 같은 모습(stereotyped)이다. 나머지는 PNES를 시사한다.",
+  "explanation": "epileptic seizure는 초점이 정해져 있어 늘 같은 모습(stereotyped)이다. 나머지는 psychogenic non-epileptic seizure를 시사한다.",
   "point": "0. 되풀이해 강조한 것"
  },
  {
@@ -481,14 +481,14 @@
    "국소 발작이 시작되었다",
    "지속증으로 넘어가고 있다",
    "뇌전증으로 확진할 수 있다",
-   "심인성 발작의 증거이다"
+   "Psychogenic seizure의 증거이다"
   ],
   "answer": 1,
   "explanation": "초점에서 점화(firing)된 전기 활동이 연결된 길을 따라 번져야 발작이 된다. 한 번 나타났다 사라진 극파는 발작이 아니다.",
   "point": "1. 점화와 연결"
  },
  {
-  "stem": "의식 손상 국소발작이 계속될 때 지속증으로 보고 치료를 시작하는 시점은?",
+  "stem": "Focal impaired awareness seizure가 계속될 때 지속증으로 보고 치료를 시작하는 시점은?",
   "choices": [
    "1분",
    "5분",
@@ -497,11 +497,11 @@
    "60분"
   ],
   "answer": 4,
-  "explanation": "의식 손상 국소발작의 t1은 10분, t2는 60분 초과이다. 강직간대발작은 5분과 30분이다.",
+  "explanation": "focal impaired awareness seizure의 t1은 10분, t2는 60분 초과이다. tonic-clonic seizure는 5분과 30분이다.",
   "point": "16. 시간 기준"
  },
  {
-  "stem": "PNES에 대한 설명으로 옳지 않은 것은?",
+  "stem": "Psychogenic non-epileptic seizure에 대한 설명으로 옳지 않은 것은?",
   "choices": [
    "진짜 뇌전증 환자에게도 생긴다",
    "이차이득이 있으면 되풀이된다",
@@ -510,17 +510,17 @@
    "다친 적이 있으면 배제한다"
   ],
   "answer": 5,
-  "explanation": "드물지만 PNES 환자도 다칠 수 있어 다친 적이 있다고 배제하지 않는다. 다만 다치지 않는 것이 전형적인 특징이다.",
+  "explanation": "드물지만 psychogenic non-epileptic seizure 환자도 다칠 수 있어 다친 적이 있다고 배제하지 않는다. 다만 다치지 않는 것이 전형적인 특징이다.",
   "point": "14. PNES"
  },
  {
-  "stem": "전신발작에 페니토인을 피하라고 하면서도 지속증에는 쓰는 까닭은?",
+  "stem": "Generalized seizure에 phenytoin을 피하라고 하면서도 지속증에는 쓰는 까닭은?",
   "choices": [
    "지속증에서는 작용 기전이 바뀌어서",
    "국소에서 번진 경우가 훨씬 많아서",
    "정맥 주사는 부작용이 없어서",
    "경구 약보다 값이 싸서",
-   "전신발작을 일으켜 빨리 끝내려고"
+   "Generalized seizure를 일으켜 빨리 끝내려고"
   ],
   "answer": 2,
   "explanation": "그 상황에서는 국소인지 전신인지 가릴 수 없고 실제로는 국소에서 번진 경우가 훨씬 많다. 몸무게에 맞춘 고용량이라 악화 걱정도 적다.",
@@ -540,7 +540,7 @@
   "point": "4. 역학"
  },
  {
-  "stem": "고2 남학생이 중학교 때부터 아침에 팔이 0.5초쯤 번개처럼 움찔한다. 스스로 참을 수 없고 광자극으로도 유발된다. 흔히 무엇으로 잘못 진단되는가?",
+  "stem": "고2 남학생이 중학교 때부터 아침에 팔이 0.5초쯤 번개처럼 움찔한다. 스스로 참을 수 없고 photic stimulation으로도 유발된다. 흔히 무엇으로 잘못 진단되는가?",
   "choices": [
    "편두통",
    "심장성 실신",
@@ -549,7 +549,7 @@
    "근무력증"
   ],
   "answer": 4,
-  "explanation": "JME의 근간대는 틱으로 오진하기 쉽다. 틱으로 10년 치료받은 환자도 있었다고 했다. 뇌파에서 전신 다극서파를 확인한다.",
+  "explanation": "JME의 근간대는 틱으로 오진하기 쉽다. 틱으로 10년 치료받은 환자도 있었다고 했다. 뇌파에서 전신 polyspike and wave를 확인한다.",
   "point": "9. JME"
  }
 ]

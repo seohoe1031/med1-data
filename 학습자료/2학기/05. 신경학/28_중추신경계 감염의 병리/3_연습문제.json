@@ -20,7 +20,7 @@
    "폭이 넓고 격벽이 거의 없다.",
    "가늘고 격벽이 있으며 예각으로 갈라진다.",
    "두꺼운 점액 피막을 가진 효모이다.",
-   "효모와 가성균사가 함께 보인다.",
+   "효모와 pseudohyphae가 함께 보인다.",
    "세포 안에 모여 있는 작은 효모이다."
   ],
   "answer": [
@@ -41,7 +41,7 @@
   "answer": [
    5
   ],
-  "explanation": "혈관염 무늬는 mucormycosis와 aspergillosis이고, Candida와 Cryptococcus는 실질을 침범해 육아종이나 농양을 만든다.",
+  "explanation": "혈관염 무늬는 mucormycosis와 aspergillosis이고, Candida와 Cryptococcus는 실질을 침범해 granuloma나 농양을 만든다.",
   "point": "진균 감염의 세 무늬"
  },
  {
@@ -51,7 +51,7 @@
    "효모를 둘러싼 점액 피막",
    "세포질 안의 Negri body",
    "낭미충의 두절",
-   "가성균사의 마디"
+   "Pseudohyphae의 마디"
   ],
   "answer": [
    2
@@ -60,7 +60,7 @@
   "point": "cryptococcosis"
  },
  {
-  "stem": "뇌 단면에 점상 출혈이 여러 개 있고 현미경에서 미세농양이 보인다. Silver 염색에서 효모와 가성균사가 관찰되었다. 원인균은?",
+  "stem": "뇌 단면에 점상 출혈이 여러 개 있고 현미경에서 microabscess가 보인다. Silver 염색에서 효모와 pseudohyphae가 관찰되었다. 원인균은?",
   "choices": [
    "Aspergillus",
    "Cryptococcus",
@@ -81,12 +81,12 @@
    "Direct implantation - 감염된 치아",
    "말초신경을 따른 이동 - herpes zoster",
    "Local extension - 선천 척수수막류",
-   "Retrograde venous spread - 광견병"
+   "Retrograde venous spread - Rabies"
   ],
   "answer": [
    3
   ],
-  "explanation": "척추 골수염과 감염된 치아는 local extension, 선천 기형은 direct implantation, 광견병은 말초신경을 따른 이동이다.",
+  "explanation": "척추 골수염과 감염된 치아는 local extension, 선천 기형은 direct implantation, Rabies는 말초신경을 따른 이동이다.",
   "point": "감염 경로"
  },
  {
@@ -96,7 +96,7 @@
    "Leptomeninges와 CSF에 국한된 염증",
    "Dura mater에만 국한된 염증",
    "뇌실과 맥락총에 국한된 염증",
-   "경막하 공간에 고름이 고인 상태"
+   "Subdural space에 고름이 고인 상태"
   ],
   "answer": [
    1
@@ -105,12 +105,12 @@
   "point": "용어의 구별"
  },
  {
-  "stem": "급성 세균성 수막염 환자의 부검에서 뇌실 벽이 하얗게 칠해진 듯 보였다. 현미경에서 예상되는 소견은?",
+  "stem": "Acute bacterial meningitis 환자의 부검에서 뇌실 벽이 하얗게 칠해진 듯 보였다. 현미경에서 예상되는 소견은?",
   "choices": [
    "점액 피막을 가진 효모의 군집",
-   "Ependymal cell의 핵 속 큰 봉입체",
+   "Ependymal cell의 핵 속 큰 inclusion body",
    "뇌실 둘레의 석회화와 거대세포",
-   "치즈 모양 괴사와 Langhans giant cell",
+   "Caseous necrosis와 Langhans giant cell",
    "Ependymal cell이 사라지고 화농성 염증세포가 침윤"
   ],
   "answer": [
@@ -120,18 +120,18 @@
   "point": "화농성 뇌실염"
  },
  {
-  "stem": "급성 세균성 수막염에서 뇌경색이 생기는 과정으로 가장 알맞은 것은?",
+  "stem": "Acute bacterial meningitis에서 뇌경색이 생기는 과정으로 가장 알맞은 것은?",
   "choices": [
    "심장 판막의 종양 색전",
    "염증이 혈관을 침범해 생긴 혈전",
    "뇌실 둘레 석회화에 의한 압박",
-   "세포질 inclusion에 따른 뉴런 소실",
-   "봉입체를 가진 oligodendrocyte의 소실"
+   "세포질 inclusion에 따른 neuron 소실",
+   "Inclusion body를 가진 oligodendrocyte의 소실"
   ],
   "answer": [
    2
   ],
-  "explanation": "혈관 안팎의 염증으로 혈전이 생겨 혈관이 막힌다. 수두증도 주요 합병증이다.",
+  "explanation": "혈관 안팎의 염증으로 혈전이 생겨 혈관이 막힌다. hydrocephalus도 주요 합병증이다.",
   "point": "세균성 수막염의 합병증"
  },
  {
@@ -141,7 +141,7 @@
    "섬유 피막, 중심 괴사, gliosis와 부종",
    "중심 괴사, gliosis와 부종, 섬유 피막",
    "중심 괴사, 섬유 피막, gliosis와 부종",
-   "석회화, 육아종, 섬유 피막"
+   "석회화, granuloma, 섬유 피막"
   ],
   "answer": [
    4
@@ -152,11 +152,11 @@
  {
   "stem": "만성 중이염과 유양돌기염을 앓던 환자의 측두엽에 피막으로 둘러싸인 고름집이 생겼다. 감염 경로와 가장 흔한 원인균 무리로 옳은 것은?",
   "choices": [
-   "혈행성 전파, Mycobacterium",
-   "직접 파종, Aspergillus",
-   "국소 확장, Streptococci",
-   "말초신경 이동, Herpesvirus",
-   "혈행성 전파, Treponema"
+   "Hematogenous spread, Mycobacterium",
+   "Direct implantation, Aspergillus",
+   "Local extension, Streptococci",
+   "Peripheral nerve, Herpesvirus",
+   "Hematogenous spread, Treponema"
   ],
   "answer": [
    3
@@ -169,7 +169,7 @@
   "choices": [
    "척수가 압박되기 때문",
    "Bridging vein이 파열되기 때문",
-   "거미막 섬유화로 수두증이 오기 때문",
+   "Arachnoid 섬유화로 hydrocephalus가 오기 때문",
    "뇌실 둘레가 석회화되기 때문",
    "말초신경이 탈수초되기 때문"
   ],
@@ -180,9 +180,9 @@
   "point": "extradural abscess"
  },
  {
-  "stem": "결핵성 수막염에서 뇌경색을 일으키는 특징적 혈관 병변은?",
+  "stem": "Tuberculous meningitis에서 뇌경색을 일으키는 특징적 혈관 병변은?",
   "choices": [
-   "Fibrinoid necrosis만 있는 괴사성 혈관염",
+   "Fibrinoid necrosis만 있는 necrotizing vasculitis",
    "Microvascular proliferation",
    "균사의 혈관벽 침범",
    "Amyloid angiopathy",
@@ -191,11 +191,11 @@
   "answer": [
    5
   ],
-  "explanation": "혈관 속이 좁아져 막히면서 경색이 온다. 거미막 섬유화는 수두증을 일으킨다.",
+  "explanation": "혈관 속이 좁아져 막히면서 경색이 온다. arachnoid 섬유화는 hydrocephalus를 일으킨다.",
   "point": "결핵성 수막염의 합병증"
  },
  {
-  "stem": "뇌 실질의 경계가 뚜렷한 종괴를 절제하였다. 가운데에 치즈 모양 괴사가 있고 둘레에 giant cell을 동반한 육아종이 있다. 진단은?",
+  "stem": "뇌 실질의 경계가 뚜렷한 종괴를 절제하였다. 가운데에 caseous necrosis가 있고 둘레에 giant cell을 동반한 granuloma가 있다. 진단은?",
   "choices": [
    "Glioblastoma",
    "Tuberculoma",
@@ -206,7 +206,7 @@
   "answer": [
    2
   ],
-  "explanation": "Tuberculoma는 영상에서 뇌종양과 감별해야 한다. Caseous necrosis가 있는 육아종이 특징이다.",
+  "explanation": "Tuberculoma는 영상에서 뇌종양과 감별해야 한다. Caseous necrosis가 있는 granuloma가 특징이다.",
   "point": "tuberculoma"
  },
  {
@@ -216,7 +216,7 @@
    "치료하지 않은 감염의 대부분에서 생긴다.",
    "Taenia solium이 원인이다.",
    "치료하지 않은 감염의 약 10%에서 생긴다.",
-   "핵 속 봉입체로 진단한다."
+   "핵 속 inclusion body로 진단한다."
   ],
   "answer": [
    4
@@ -228,19 +228,19 @@
   "stem": "바이러스와 잘 침범하는 세포 또는 자리를 바르게 짝지은 것은?",
   "choices": [
    "Poliovirus - 백질의 oligodendrocyte",
-   "JC virus - 척수 앞뿔의 운동뉴런",
+   "JC virus - 척수 앞뿔의 motor neuron",
    "HIV - microglia와 macrophage",
    "Rabies virus - ependymal cell",
-   "HSV-1 - 척수 뒤뿔의 뉴런"
+   "HSV-1 - 척수 뒤뿔의 neuron"
   ],
   "answer": [
    3
   ],
-  "explanation": "Poliovirus는 운동뉴런, JC virus는 oligodendrocyte, rabies는 hippocampus와 소뇌의 뉴런, HSV-1은 limbic system이다.",
+  "explanation": "Poliovirus는 motor neuron, JC virus는 oligodendrocyte, rabies는 hippocampus와 소뇌의 neuron, HSV-1은 limbic system이다.",
   "point": "viral tropism"
  },
  {
-  "stem": "바이러스 뇌염의 일반적 조직 소견으로 보기 어려운 것은?",
+  "stem": "Viral encephalitis의 일반적 조직 소견으로 보기 어려운 것은?",
   "choices": [
    "두꺼운 섬유 피막에 싸인 화농성 병변",
    "Microglial nodule",
@@ -259,9 +259,9 @@
   "choices": [
    "세포질 안의 Negri body",
    "피막 있는 효모",
-   "치즈 모양 괴사",
+   "Caseous necrosis",
    "Bradyzoite cyst",
-   "Cowdry A 핵 속 봉입체"
+   "Cowdry A 핵 속 inclusion body"
   ],
   "answer": [
    5
@@ -285,12 +285,12 @@
   "point": "HSV-2 encephalitis"
  },
  {
-  "stem": "AIDS 환자의 뇌실 벽에서 괴사와 함께 크기가 커진 세포가 보이고 핵 속에 큰 보라색 봉입체가 있다. 이 감염이 잘 침범하는 자리는?",
+  "stem": "AIDS 환자의 뇌실 벽에서 괴사와 함께 크기가 커진 세포가 보이고 핵 속에 큰 보라색 inclusion body가 있다. 이 감염이 잘 침범하는 자리는?",
   "choices": [
    "대뇌피질 3층과 5층",
    "소뇌 Purkinje cell",
    "척수 앞뿔",
-   "뇌실막 아래",
+   "Ependyma 아래",
    "뇌 바닥의 dura mater"
   ],
   "answer": [
@@ -304,8 +304,8 @@
   "choices": [
    "뒤기둥의 탈수초",
    "중심관 둘레의 석회화",
-   "앞뿔의 뉴런 소실",
-   "뒤뿌리신경절의 핵 속 봉입체",
+   "앞뿔의 neuron 소실",
+   "뒤뿌리신경절의 핵 속 inclusion body",
    "옆기둥의 다발성 농양"
   ],
   "answer": [
@@ -326,7 +326,7 @@
   "answer": [
    1
   ],
-  "explanation": "뉴런 안 cyst의 bradyzoite가 재활성화되어 tachyzoite가 되고 세포를 파괴해 여러 개의 농양을 만든다.",
+  "explanation": "neuron 안 cyst의 bradyzoite가 재활성화되어 tachyzoite가 되고 세포를 파괴해 여러 개의 농양을 만든다.",
   "point": "toxoplasmosis의 발생"
  },
  {
@@ -386,77 +386,77 @@
   "point": "5. Aspergillosis"
  },
  {
-  "stem": "척수수막류를 가지고 태어난 신생아에게 수막염이 생겼다. 균이 들어온 길은?",
+  "stem": "척수수막류를 가지고 태어난 신생아에게 meningitis가 생겼다. 균이 들어온 길은?",
   "choices": [
-   "직접 이식(direct implantation)",
-   "혈행성 전파(hematogenous)",
-   "국소 확장(local extension)",
-   "말초신경 이동(peripheral nerve)",
-   "정맥 역류(retrograde venous)"
+   "Direct implantation",
+   "Hematogenous spread",
+   "Local extension",
+   "Peripheral nerve",
+   "Retrograde venous spread"
   ],
   "answer": 1,
   "explanation": "선천 기형과 외상, 시술은 균이 바로 심기는 direct implantation이다.",
   "point": "1. 네 가지 경로"
  },
  {
-  "stem": "척추 골수염에서 경막외 공간으로 감염이 번졌다. 이 경로와 같은 경로로 생긴 것은?",
+  "stem": "척추 골수염에서 epidural space로 감염이 번졌다. 이 경로와 같은 경로로 생긴 것은?",
   "choices": [
-   "심내막염 뒤의 뇌농양",
-   "유양돌기염 뒤의 뇌농양",
-   "개에 물린 뒤의 광견병",
-   "요추천자 뒤의 수막염",
-   "폐렴 뒤의 수막염"
+   "심내막염 뒤의 brain abscess",
+   "유양돌기염 뒤의 brain abscess",
+   "개에 물린 뒤의 Rabies",
+   "요추천자 뒤의 meningitis",
+   "폐렴 뒤의 meningitis"
   ],
   "answer": 2,
-  "explanation": "척추 골수염과 유양돌기염은 이웃한 곳에서 번지는 local extension이다. 심내막염과 폐렴은 혈행성, 광견병은 말초신경, 요추천자는 직접 이식이다.",
+  "explanation": "척추 골수염과 유양돌기염은 이웃한 곳에서 번지는 local extension이다. 심내막염과 폐렴은 혈행성, Rabies는 말초신경, 요추천자는 direct implantation이다.",
   "point": "1. 네 가지 경로"
  },
  {
   "stem": "부검한 뇌의 표면이 누런 고름으로 덮여 있다. 이 병변에 대한 설명으로 옳지 않은 것은?",
   "choices": [
-   "지주막하 공간에 염증이 있다",
+   "Subarachnoid space에 염증이 있다",
    "화농성 뇌실염이 함께 올 수 있다",
    "혈행성으로 온 경우가 가장 많다",
    "말초신경을 따라 균이 이동했다",
    "염증이 정맥을 침범할 수 있다"
   ],
   "answer": 4,
-  "explanation": "급성 세균성 수막염이다. 말초신경을 따라 이동하는 것은 광견병이나 herpes zoster이다.",
+  "explanation": "acute bacterial meningitis이다. 말초신경을 따라 이동하는 것은 Rabies나 herpes zoster이다.",
   "point": "2. 급성 세균성 수막염"
  },
  {
   "stem": "발열과 목 경직이 있는 환자의 뇌척수액에서 백혈구의 90%가 호중구이고 포도당이 낮다. 조직에서 예상되는 소견은?",
   "choices": [
    "혈관 둘레의 림프구 침윤",
-   "핵 속의 큰 봉입체",
-   "지주막하 공간의 다형핵백혈구",
-   "뇌바닥의 치즈 모양 괴사",
+   "핵 속의 큰 inclusion body",
+   "Subarachnoid space의 다형핵백혈구",
+   "뇌바닥의 caseous necrosis",
    "백질의 다발성 탈수초"
   ],
   "answer": 3,
-  "explanation": "호중구 우세와 포도당 저하는 세균성 수막염이다. 지주막하 공간에 다형핵백혈구가 쌓인다.",
+  "explanation": "호중구 우세와 포도당 저하는 bacterial meningitis이다. subarachnoid space에 다형핵백혈구가 쌓인다.",
   "point": "2. CSF로 진단하기"
  },
  {
-  "stem": "바이러스 뇌염에서 neuronophagia가 뜻하는 것은?",
+  "stem": "Viral encephalitis에서 neuronophagia가 뜻하는 것은?",
   "choices": [
-   "뉴런이 균을 삼킨 모습",
-   "별아교세포가 커진 모습",
-   "뉴런의 축삭이 끊긴 모습",
-   "뉴런이 색소를 쌓은 모습",
-   "microglia가 뉴런을 둘러싼 모습"
+   "Neuron이 균을 삼킨 모습",
+   "Astrocyte가 커진 모습",
+   "Neuron의 축삭이 끊긴 모습",
+   "Neuron이 색소를 쌓은 모습",
+   "Microglia가 neuron을 둘러싼 모습"
   ],
   "answer": 5,
-  "explanation": "감염되어 죽어 가는 뉴런 둘레로 microglia가 모여 먹어 치우는 모습이다.",
+  "explanation": "감염되어 죽어 가는 neuron 둘레로 microglia가 모여 먹어 치우는 모습이다.",
   "point": "6. 바이러스 감염의 공통 소견"
  },
  {
   "stem": "조직에서 바이러스 감염임을 가장 특징적으로 알려 주는 것은?",
   "choices": [
    "화농성 삼출물",
-   "세포 속 봉입체",
+   "세포 속 inclusion body",
    "섬유성 피막",
-   "치즈 모양 괴사",
+   "Caseous necrosis",
    "점액 피막"
   ],
   "answer": 2,
@@ -477,7 +477,7 @@
   "point": "7. Ring enhancement를 보이는 것들"
  },
  {
-  "stem": "HIV 환자의 백질에 탈수초 병변이 여러 개 있고 기괴하게 커진 별아교세포가 보인다. 바이러스 봉입체가 들어 있는 세포는?",
+  "stem": "HIV 환자의 백질에 탈수초 병변이 여러 개 있고 기괴하게 커진 astrocyte가 보인다. 바이러스 inclusion body가 들어 있는 세포는?",
   "choices": [
    "Astrocyte",
    "Microglia",
@@ -486,46 +486,46 @@
    "Purkinje cell"
   ],
   "answer": 3,
-  "explanation": "진행다초점백질뇌병증(PML)이다. JC virus가 oligodendrocyte의 핵에 봉입체를 만들고 세포가 죽어 탈수초가 생긴다.",
+  "explanation": "진행다초점백질뇌병증(PML)이다. JC virus가 oligodendrocyte의 핵에 inclusion body를 만들고 세포가 죽어 탈수초가 생긴다.",
   "point": "6. PML"
  },
  {
   "stem": "Leptomeninges가 가리키는 막은?",
   "choices": [
-   "경막과 지주막",
-   "경막만",
-   "뇌실막과 연막",
-   "경막과 연막",
-   "지주막과 연막"
+   "Dura mater와 arachnoid",
+   "Dura mater만",
+   "Ependyma와 pia mater",
+   "Dura mater와 pia mater",
+   "Arachnoid와 pia mater"
   ],
   "answer": 5,
-  "explanation": "지주막(arachnoid)과 연막(pia)을 합쳐 leptomeninges라 하고 수막염은 대개 이곳과 뇌척수액의 염증이다.",
+  "explanation": "arachnoid(arachnoid)과 pia mater(pia)을 합쳐 leptomeninges라 하고 meningitis는 대개 이곳과 뇌척수액의 염증이다.",
   "point": "1. 용어"
  },
  {
-  "stem": "세균성 수막염에서 회복한 환자에게 몇 달 뒤 두통과 보행장애가 생겼고 뇌실이 커져 있었다. 원인으로 가장 알맞은 것은?",
+  "stem": "Bacterial meningitis에서 회복한 환자에게 몇 달 뒤 두통과 보행장애가 생겼고 뇌실이 커져 있었다. 원인으로 가장 알맞은 것은?",
   "choices": [
    "뇌척수액이 너무 많이 만들어져서",
-   "피질의 뉴런이 새로 증식해서",
-   "지주막이 유착되어 흐름이 막혀서",
+   "피질의 neuron이 새로 증식해서",
+   "Arachnoid가 유착되어 흐름이 막혀서",
    "말초신경이 다시 자라서",
-   "경막하에 피가 고여서"
+   "Subdural space에 피가 고여서"
   ],
   "answer": 3,
-  "explanation": "염증이 아물며 지주막이 섬유화되어 유착되면 뇌척수액의 흐름과 흡수가 막혀 수두증이 온다.",
+  "explanation": "염증이 아물며 arachnoid가 섬유화되어 유착되면 뇌척수액의 흐름과 흡수가 막혀 hydrocephalus가 온다.",
   "point": "2. 세균성 수막염의 합병증"
  },
  {
-  "stem": "결핵성 수막염의 삼출물이 잘 고이고 뇌신경마비와 수두증을 일으키는 자리는?",
+  "stem": "Tuberculous meningitis의 삼출물이 잘 고이고 뇌신경마비와 hydrocephalus를 일으키는 자리는?",
   "choices": [
    "뇌의 볼록면",
    "뇌의 바닥면",
-   "경막의 바깥",
+   "Dura mater의 바깥",
    "가쪽 뇌실 안",
    "척수의 중심관"
   ],
   "answer": 2,
-  "explanation": "결핵성 수막염은 젤라틴 모양 삼출물이 뇌바닥에 고여 뇌신경을 싸고 뇌척수액의 길을 막는다.",
+  "explanation": "tuberculous meningitis는 젤라틴 모양 삼출물이 뇌바닥에 고여 뇌신경을 싸고 뇌척수액의 길을 막는다.",
   "point": "4. CNS tuberculosis"
  },
  {

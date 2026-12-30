@@ -2,26 +2,26 @@
  {
   "stem": "42세 남자가 첫 전신경련으로 왔다. MRI에서 오른쪽 전두엽에 T2 고신호이고 조영증강이 거의 없는 종양이 보였다. 절제 조직에서 IDH1 변이, 핵 ATRX 유지, 1p/19q 동반 결손이 확인되었다. 진단은?",
   "choices": [
-   "Oligodendroglioma",
-   "Astrocytoma, IDH-mutant",
+   "희돌기교종",
+   "성상세포종, IDH-mutant",
    "Pleomorphic xanthoastrocytoma",
    "Diffuse midline glioma",
-   "Glioblastoma, IDH-wildtype"
+   "교모세포종, IDH-wildtype"
   ],
   "answer": [
    1
   ],
-  "explanation": "IDH 변이와 1p/19q 동반 결손이 함께 있으면 핍지교종이다. 전두엽, 40대, 경련도 잘 맞는다. 성상세포종은 ATRX가 소실되고 1p/19q가 온전하다.",
+  "explanation": "IDH 변이와 1p/19q 동반 결손이 함께 있으면 희돌기교종이다. 전두엽, 40대, 경련도 잘 맞는다. 성상세포종은 ATRX가 소실되고 1p/19q가 온전하다.",
   "point": "핍지교종의 분자 진단"
  },
  {
   "stem": "36세 여자의 왼쪽 전두엽 종양에서 IDH1 변이, ATRX 소실, 1p/19q 온전, 유사분열 거의 없음, 괴사·미세혈관증식 없음, CDKN2A/B 동형접합 결손이 확인되었다. WHO 진단으로 옳은 것은?",
   "choices": [
-   "Glioblastoma, IDH-wildtype, grade 4",
-   "Astrocytoma, IDH-mutant, grade 3",
-   "Astrocytoma, IDH-mutant, grade 4",
-   "Astrocytoma, IDH-mutant, grade 2",
-   "Oligodendroglioma, IDH-mutant, grade 3"
+   "교모세포종, IDH-wildtype, grade 4",
+   "성상세포종, IDH-mutant, grade 3",
+   "성상세포종, IDH-mutant, grade 4",
+   "성상세포종, IDH-mutant, grade 2",
+   "희돌기교종, IDH-mutant, grade 3"
   ],
   "answer": [
    3
@@ -32,11 +32,11 @@
  {
   "stem": "67세 남자의 측두엽 미만성 성상세포계 종양이 조직학적으로는 저등급처럼 보이고 괴사와 미세혈관증식이 없다. 분자검사에서 IDH-wildtype, H3-wildtype, EGFR 증폭, 7번 획득/10번 소실이 나왔다. 진단으로 옳은 것은?",
   "choices": [
-   "Glioblastoma, IDH-wildtype",
-   "Diffuse astrocytoma, MYB-altered",
-   "Oligodendroglioma, grade 2",
+   "교모세포종, IDH-wildtype",
+   "Diffuse 성상세포종, MYB-altered",
+   "희돌기교종, grade 2",
    "Diffuse hemispheric glioma, H3 G34-mutant",
-   "Astrocytoma, IDH-mutant, grade 2"
+   "성상세포종, IDH-mutant, grade 2"
   ],
   "answer": [
    1
@@ -56,22 +56,22 @@
   "answer": [
    3
   ],
-  "explanation": "1p/19q 동반 결손은 IDH 변이와 함께 핍지교종을 정의한다. 교모세포종에서는 기대하지 않는다.",
+  "explanation": "1p/19q 동반 결손은 IDH 변이와 함께 희돌기교종을 정의한다. 교모세포종에서는 기대하지 않는다.",
   "point": "분자 표지의 의미"
  },
  {
   "stem": "WHO 2021 분류의 종양과 가능한 등급의 연결로 옳은 것은?",
   "choices": [
-   "Astrocytoma, IDH-mutant - 2, 3",
-   "Glioblastoma, IDH-wildtype - 3, 4",
-   "Meningioma - 1, 2",
+   "성상세포종, IDH-mutant - 2, 3",
+   "교모세포종, IDH-wildtype - 3, 4",
+   "수막종 - 1, 2",
    "Myxopapillary ependymoma - 1",
-   "Oligodendroglioma - 2, 3"
+   "희돌기교종 - 2, 3"
   ],
   "answer": [
    5
   ],
-  "explanation": "핍지교종에는 grade 4가 없다. IDH-mutant 성상세포종은 2·3·4, 교모세포종은 4만, 수막종은 1·2·3, myxopapillary ependymoma는 2다.",
+  "explanation": "희돌기교종에는 grade 4가 없다. IDH-mutant 성상세포종은 2·3·4, 교모세포종은 4만, 수막종은 1·2·3, myxopapillary ependymoma는 2다.",
   "point": "WHO 등급"
  },
  {
@@ -128,16 +128,16 @@
  {
   "stem": "한국의 5년 상대생존율이 높은 것부터 낮은 순서로 나열한 것은?",
   "choices": [
-   "악성 수막종 - 핍지교종 - 교모세포종",
-   "핍지교종 - 교모세포종 - 악성 수막종",
-   "교모세포종 - 핍지교종 - 악성 수막종",
-   "핍지교종 - 악성 수막종 - 교모세포종",
-   "악성 수막종 - 교모세포종 - 핍지교종"
+   "악성 수막종 - 희돌기교종 - 교모세포종",
+   "희돌기교종 - 교모세포종 - 악성 수막종",
+   "교모세포종 - 희돌기교종 - 악성 수막종",
+   "희돌기교종 - 악성 수막종 - 교모세포종",
+   "악성 수막종 - 교모세포종 - 희돌기교종"
   ],
   "answer": [
    4
   ],
-  "explanation": "2007~2016년 자료에서 핍지교종 78.6%, 악성 수막종 68.9%, 교모세포종 12.1%였다. 악성 신경교종 안에서도 종류에 따라 예후 차이가 매우 크다.",
+  "explanation": "2007~2016년 자료에서 희돌기교종 78.6%, 악성 수막종 68.9%, 교모세포종 12.1%였다. 악성 신경교종 안에서도 종류에 따라 예후 차이가 매우 크다.",
   "point": "종양별 생존율"
  },
  {
@@ -286,14 +286,14 @@
   "choices": [
    "procarbazine, carboplatin, vincristine - 수막종",
    "cisplatin, cyclophosphamide, vincristine - 청신경초종",
-   "temozolomide, lomustine, vincristine - 핍지교종",
-   "procarbazine, lomustine, vincristine - 핍지교종",
+   "temozolomide, lomustine, vincristine - 희돌기교종",
+   "procarbazine, lomustine, vincristine - 희돌기교종",
    "procarbazine, lomustine, etoposide - 교모세포종"
   ],
   "answer": [
    4
   ],
-  "explanation": "PCV는 procarbazine + CCNU(lomustine) + vincristine이며 1p/19q가 동반 결손된 핍지교종에 잘 듣는다.",
+  "explanation": "PCV는 procarbazine + CCNU(lomustine) + vincristine이며 1p/19q가 동반 결손된 희돌기교종에 잘 듣는다.",
   "point": "PCV 요법"
  },
  {
@@ -393,7 +393,7 @@
   "point": "성상세포종의 생존기간"
  },
  {
-  "stem": "핍지교종에서 좋은 예후와 관련된 소견이 아닌 것은?",
+  "stem": "희돌기교종에서 좋은 예후와 관련된 소견이 아닌 것은?",
   "choices": [
    "높은 수행도",
    "고령에서 진단",
@@ -408,7 +408,7 @@
   "point": "핍지교종의 예후인자"
  },
  {
-  "stem": "핍지교종에 대한 설명으로 옳지 않은 것은?",
+  "stem": "희돌기교종에 대한 설명으로 옳지 않은 것은?",
   "choices": [
    "약 3분의 2에서 경련이 나타난다",
    "교모세포종보다 중앙생존기간이 길다",
@@ -419,7 +419,7 @@
   "answer": [
    4
   ],
-  "explanation": "핍지교종은 grade 2와 3만 있다. 중앙생존은 grade 2가 약 15년, grade 3이 약 10년이다.",
+  "explanation": "희돌기교종은 grade 2와 3만 있다. 중앙생존은 grade 2가 약 15년, grade 3이 약 10년이다.",
   "point": "핍지교종의 특징"
  },
  {
@@ -581,11 +581,11 @@
  {
   "stem": "수막종 조직에서 10 고배율시야당 유사분열이 8개이고 뇌 침범은 없으며 TERT 변이도 없다. WHO 등급과 진단은?",
   "choices": [
-   "Grade 3, anaplastic meningioma",
-   "Grade 2, atypical meningioma",
-   "Grade 2, anaplastic meningioma",
-   "Grade 3, atypical meningioma",
-   "Grade 1, meningothelial meningioma"
+   "Grade 3, 역형성 수막종",
+   "Grade 2, 비정형 수막종",
+   "Grade 2, 역형성 수막종",
+   "Grade 3, 비정형 수막종",
+   "Grade 1, 수막세포성 수막종"
   ],
   "answer": [
    2
@@ -609,7 +609,7 @@
   "point": "수막종의 분자 기준"
  },
  {
-  "stem": "64세 여자가 시상정맥동을 침범한 수막종을 부분 절제받았고 병리에서 atypical meningioma였다. 수술 뒤 치료로 가장 적절한 것은?",
+  "stem": "64세 여자가 시상정맥동을 침범한 수막종을 부분 절제받았고 병리에서 비정형 수막종이었다. 수술 뒤 치료로 가장 적절한 것은?",
   "choices": [
    "bevacizumab 유지요법",
    "추적 없이 종료",
@@ -665,7 +665,7 @@
   "answer": [
    4
   ],
-  "explanation": "나이, 크기, 청력 상태와 성장 여부를 보고 추적, 방사선수술, 수술 중에서 고른다. 1p/19q는 핍지교종의 표지다.",
+  "explanation": "나이, 크기, 청력 상태와 성장 여부를 보고 추적, 방사선수술, 수술 중에서 고른다. 1p/19q는 희돌기교종의 표지다.",
   "point": "청신경초종의 치료 결정"
  },
  {
@@ -764,7 +764,7 @@
    "성상세포종의 절제 범위를 평가할 때",
    "청신경초종의 크기를 추정할 때",
    "수막종의 Simpson 등급을 정할 때",
-   "핍지교종의 1p/19q 결손을 확인할 때",
+   "희돌기교종의 1p/19q 결손을 확인할 때",
    "생식세포종양을 의심할 때"
   ],
   "answer": [
