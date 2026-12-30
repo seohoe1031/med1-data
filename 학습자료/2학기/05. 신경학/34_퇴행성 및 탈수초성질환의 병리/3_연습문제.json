@@ -1,0 +1,752 @@
+[
+ {
+  "stem": "22세 남자가 감기 증상 일주일 뒤 두통과 의식저하로 내원해 이틀 만에 사망하였다. 뇌 단면에 점상 출혈이 흩어져 있었다. 현미경에서 관찰될 소견으로 옳은 것은?",
+  "choices": [
+   "Small vessel을 둘러싼 ring hemorrhage",
+   "Neuron 세포질의 round inclusion",
+   "Large vessel의 fibrinoid necrosis",
+   "경계가 뚜렷한 shadow plaque",
+   "Subpial cortex의 B cell 침윤"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "상기도 감염 뒤 전격적으로 진행한 acute necrotizing hemorrhagic encephalomyelitis(ANHE)이다. 작은 혈관이 부서지며 ring hemorrhage가 생긴다. Large vessel이 아니라 small vessel이다.",
+  "point": "ANHE의 현미경"
+ },
+ {
+  "stem": "Acute necrotizing hemorrhagic encephalomyelitis의 현미경 소견으로 옳지 않은 것은?",
+  "choices": [
+   "Macrophage가 없는 gliosis 위주의 병변",
+   "Neutrophil의 다수 침윤",
+   "White matter와 gray matter의 파종성 necrosis",
+   "Small vessel 파괴와 fibrin 침착",
+   "Vein 주위의 demyelination"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Macrophage 없이 gliosis가 두드러지는 것은 MS의 inactive plaque이다. ANHE는 출혈, 괴사, neutrophil이 특징인 급성 병변이다.",
+  "point": "ANHE의 현미경"
+ },
+ {
+  "stem": "ADEM과 acute necrotizing hemorrhagic encephalomyelitis에 공통되는 소견은?",
+  "choices": [
+   "혈관 둘레의 ring hemorrhage",
+   "Astrocyte의 AQP4 소실",
+   "Neutrophil 위주의 침윤",
+   "Vein 주위의 demyelination",
+   "White matter의 광범위한 necrosis"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "두 질환 모두 vein 주위 demyelination을 보이고 모든 병변이 같은 단계에 있다. Necrosis, 뚜렷한 hemorrhage, neutrophil은 ANHE 쪽이다.",
+  "point": "ADEM과 ANHE의 비교"
+ },
+ {
+  "stem": "8세 여아가 홍역을 앓고 10일 뒤 두통, 기면, 사지마비를 보였다가 몇 주 뒤 완전히 회복하였다. 이 질환에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "Astrocyte가 일차 표적이다.",
+   "Active plaque와 inactive plaque가 섞여 있다.",
+   "첫 발작부터 회복이 불량하다.",
+   "모든 병변이 비슷한 단계에 있다.",
+   "생존자 대부분에 심한 결손이 남는다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "감염 1~2주 뒤 생긴 ADEM이다. Monophasic 경과이므로 병변의 단계가 같다. 병변이 섞이는 것은 MS, 첫 발작부터 회복 불량은 NMO, 심한 후유증은 ANHE이다.",
+  "point": "ADEM"
+ },
+ {
+  "stem": "ADEM의 조직 소견을 MS와 비교한 설명으로 옳은 것은?",
+  "choices": [
+   "ADEM은 axon이 먼저 소실되고 MS는 myelin이 먼저 소실된다.",
+   "ADEM은 모든 병변이 유사하고 MS는 여러 단계가 섞인다.",
+   "ADEM은 재발을 반복하고 MS는 monophasic 경과를 보인다.",
+   "ADEM은 large plaque가 주이고 MS는 small vein 주위에 국한된다.",
+   "ADEM은 neuron이 표적이고 MS는 astrocyte가 표적이다."
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "경과가 monophasic이면 병변의 나이가 같고, relapsing-remitting이면 새 병변과 오래된 병변이 섞인다.",
+  "point": "ADEM과 MS의 비교"
+ },
+ {
+  "stem": "Demyelinating disease의 정의로 옳은 것은?",
+  "choices": [
+   "Axon이 먼저 끊어진 뒤 myelin이 조각나는 외상성 질환",
+   "Neuron의 세포질에 misfolded protein이 쌓이는 진행성 질환",
+   "정상적으로 형성된 myelin이 이차적으로 파괴되는 후천성 질환",
+   "Myelin을 만드는 세포가 선천적으로 부족한 대칭성 질환",
+   "Myelin의 합성에 관여하는 유전자 이상으로 생기는 소아기 질환"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "교수님이 정의를 알아야 한다고 한 곳이다. 합성·교체·유지 유전자 이상은 leukodystrophy이다.",
+  "point": "demyelinating disease의 정의"
+ },
+ {
+  "stem": "Leukodystrophy에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "Demyelinating disease와 별도의 질환군이다.",
+   "병변이 시간적, 공간적으로 분리되어 나타난다.",
+   "대개 소아기에 발병하여 서서히 진행한다.",
+   "White matter 병변이 미만성이고 대칭성이다.",
+   "Myelin의 합성과 유지에 관여하는 유전자 이상이다."
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "시간적, 공간적 분리는 multiple sclerosis의 특징이다.",
+  "point": "leukodystrophy"
+ },
+ {
+  "stem": "31세 여자가 우측 시력저하로 내원하였다. 2년 전 양측 하지 저림이 있다가 저절로 좋아졌다. MRI에서 lateral ventricle 주위에 다발성 병변이 있다. Luxol fast blue 염색에서 파란색이 빠진 부위의 세포가 매우 많았다. 이 세포는?",
+  "choices": [
+   "핵 속에 inclusion이 있는 oligodendrocyte",
+   "Neuromelanin을 가진 neuron",
+   "AQP4를 발현하는 astrocyte",
+   "증식한 oligodendrocyte 전구세포",
+   "Myelin 조각을 포식한 macrophage"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "MS의 active plaque이다. Foamy(lipid-laden) macrophage가 밀집해 myelin이 파괴되는 중임을 보여 준다.",
+  "point": "active plaque"
+ },
+ {
+  "stem": "MS의 active plaque에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "Small vein을 중심으로 병변이 생긴다.",
+   "Luxol fast blue 염색성이 소실된다.",
+   "Foamy macrophage가 병변 안에 밀집한다.",
+   "혈관 주위에 lymphocyte cuff가 있다.",
+   "Neurofilament 염색에서 axon이 대부분 소실되어 있다."
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Active plaque에서는 axon이 비교적 보존된다. Axon이 뚜렷이 줄어드는 것은 inactive plaque이다.",
+  "point": "active plaque"
+ },
+ {
+  "stem": "MS plaque의 조직에서 macrophage 침윤은 없고 oligodendrocyte와 axon이 줄어 있으며 reactive gliosis가 현저하였다. 이 plaque의 유형은?",
+  "choices": [
+   "Chronic smoldering plaque",
+   "Shadow plaque",
+   "Active plaque",
+   "Inactive plaque",
+   "Diffuse plaque"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "염증세포가 사라지고 gliosis가 남은 단계이다. Diffuse plaque는 Alzheimer disease에서 dystrophic neurite 없이 Aβ만 있는 plaque이다.",
+  "point": "MS plaque의 유형"
+ },
+ {
+  "stem": "세포가 적은 중심부를 activated microglia와 macrophage의 rim이 둘러싼 MS plaque에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "Progressive MS에서만 관찰된다.",
+   "Neutrophil이 rim을 이룬다.",
+   "Remyelination이 완성된 상태이다.",
+   "ADEM에서 가장 흔한 병변이다.",
+   "발병 직후의 병변에서 관찰된다."
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Chronic smoldering plaque이다. 불완전한 remyelination의 근거는 shadow plaque이다.",
+  "point": "MS plaque의 유형"
+ },
+ {
+  "stem": "MS의 shadow plaque가 의미하는 것은?",
+  "choices": [
+   "진행 중인 myelin breakdown",
+   "혈관 폐쇄에 의한 infarction",
+   "감염된 oligodendrocyte의 용해",
+   "Astrocyte의 일차적 괴사",
+   "불완전한 remyelination"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "얇아진 myelin sheath가 보이고 white matter가 약간만 창백하다. 부분적인 remyelination의 흔적이다.",
+  "point": "MS plaque의 유형"
+ },
+ {
+  "stem": "Multiple sclerosis의 병태생리에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "Myelin 항원에 대한 autoimmune response가 T cell을 활성화한다.",
+   "Myelin 유지 유전자의 결핍이 대칭성 white matter 병변을 만든다.",
+   "AQP4에 대한 항체가 astrocyte를 일차적으로 파괴한다.",
+   "Osmolality의 급격한 상승이 pons의 myelin을 손상시킨다.",
+   "Oligodendrocyte에 대한 JC virus의 직접 감염이 병변을 만든다."
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "차례로 PML, NMO, central pontine myelinolysis, leukodystrophy의 설명이다.",
+  "point": "MS의 pathogenesis"
+ },
+ {
+  "stem": "Multiple sclerosis의 발병 요인에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "적도에서 멀수록 유병률이 높다.",
+   "MHC의 DR haplotype과 관련이 있다.",
+   "Monozygotic twin에서 발병 위험이 크게 높다.",
+   "EBV 감염만으로 발병에 충분하다.",
+   "청소년기의 늦은 EBV 감염은 위험을 높인다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "EBV 감염은 필요조건이지만 충분조건은 아니다.",
+  "point": "MS의 위험 요인"
+ },
+ {
+  "stem": "Multiple sclerosis에서 myelin sheath를 직접 파괴하는 데 주로 관여하는 세포는?",
+  "choices": [
+   "침윤한 neutrophil",
+   "활성화된 eosinophil",
+   "활성화된 macrophage",
+   "부종이 생긴 ependymal cell",
+   "증식한 astrocyte"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "CD4+ Th1·Th17 cell이 cytokine으로 macrophage를 활성화하고, macrophage가 myelin sheath를 파괴한다.",
+  "point": "MS의 pathogenesis"
+ },
+ {
+  "stem": "Multiple sclerosis의 육안 소견으로 옳은 것은?",
+  "choices": [
+   "Frontal lobe의 knife-edge gyrus와 비대칭 위축",
+   "Basis pontis 중앙에만 생기는 대칭성 탈수초 병변",
+   "White matter 전체에 흩어진 다수의 petechial hemorrhage",
+   "Hippocampus의 위축과 lateral ventricle의 compensatory enlargement",
+   "Lateral ventricle에 인접한 경계가 뚜렷한 gray-tan plaque"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "차례로 ANHE, Alzheimer disease, Pick disease, central pontine myelinolysis이다.",
+  "point": "MS의 육안 소견"
+ },
+ {
+  "stem": "MS plaque가 주위 white matter와 구별되는 육안적 특징으로 옳은 것은?",
+  "choices": [
+   "속이 비어 있고 벽에 석회화가 있다.",
+   "주위보다 단단하고 약간 함몰되어 있다.",
+   "경계가 흐리고 짙은 붉은색을 띤다.",
+   "주위보다 물렁하고 부풀어 올라 있다.",
+   "섬유 피막에 싸여 있고 속에 고름이 있다."
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Gliosis 때문에 단단하다(sclerosis). Well circumscribed, glassy, gray-tan plaque이다.",
+  "point": "MS의 육안 소견"
+ },
+ {
+  "stem": "29세 여자의 편측 시력저하가 수 주 뒤 호전되었다가 2년 뒤 하지 근력저하와 배뇨장애가 생겼다. 첫 증상이 호전될 수 있었던 이유로 가장 적절한 것은?",
+  "choices": [
+   "Schwann cell이 병변으로 이동했기 때문이다.",
+   "손상된 neuron이 재생되었기 때문이다.",
+   "Astrocyte가 myelin을 새로 만들었기 때문이다.",
+   "Axon이 비교적 보존되었기 때문이다.",
+   "Reactive gliosis가 전도를 대신했기 때문이다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "증례 A 해설이다. Myelin이 없어져도 axon이 남아 회복할 수 있고, secondary axon loss가 쌓이면 회복이 불완전해진다.",
+  "point": "증례 A"
+ },
+ {
+  "stem": "Demyelination의 병태생리에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "초기 증상은 활동전위의 전도 장애 때문이다.",
+   "CNS의 remyelination은 제한적이다.",
+   "후기의 누적 장애는 가역적인 전도 장애 때문이다.",
+   "Oligodendrocyte 하나가 여러 axon을 감싼다.",
+   "진행하면 secondary axon loss가 생긴다."
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "후기의 누적 장애는 비가역적인 axon 소실 때문이다.",
+  "point": "demyelination의 병태생리"
+ },
+ {
+  "stem": "35세 여자에게 양측 optic neuritis와 thoracic cord 병변이 거의 동시에 생겼다. Aquaporin-4 antibody가 양성이다. 병변 조직에서 예상되는 소견은?",
+  "choices": [
+   "Neuropil의 spongiform vacuole",
+   "Vein 주위에 국한된 소량의 lymphocyte",
+   "Oligodendrocyte 핵 속의 viral inclusion",
+   "Axon이 보존된 foamy macrophage 병변",
+   "Necrosis와 neutrophil, eosinophil 침윤"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Neuromyelitis optica이다. MS보다 조직 파괴가 심하고 granulocyte가 침윤하며 vascular immunoglobulin과 complement가 침착한다.",
+  "point": "NMO"
+ },
+ {
+  "stem": "Neuromyelitis optica에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "병변에서 AQP4 발현이 소실된다.",
+   "Myelin이 일차 표적이고 astrocyte는 이차적으로 손상된다.",
+   "여성에게 많고 첫 발작 뒤 회복이 불량하다.",
+   "Optic nerve와 spinal cord를 함께 침범한다.",
+   "혈관 주위에 complement가 침착한다."
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "반대이다. Primary inflammatory astrocytopathy이며 demyelination은 이차적이다.",
+  "point": "NMO"
+ },
+ {
+  "stem": "AQP4 antibody는 음성이고 myelin oligodendrocyte glycoprotein antibody가 양성인 환자에서 가장 흔한 임상 양상은?",
+  "choices": [
+   "PML",
+   "ADEM",
+   "ANHE",
+   "MS",
+   "CPM"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "MOG antibody-associated disease(MOGAD)의 가장 흔한 임상 양상은 ADEM이다.",
+  "point": "MOGAD"
+ },
+ {
+  "stem": "58세 알코올 의존 환자의 혈청 나트륨을 하루 만에 급히 교정하였다. 4일 뒤 의식은 있으나 사지마비가 되고 말을 하지 못하였다. 병변의 위치는?",
+  "choices": [
+   "Dorsal midbrain",
+   "Caudate nucleus",
+   "Optic chiasm",
+   "Base of the pons",
+   "Corpus callosum"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "Central pontine myelinolysis이다. Hyponatremia의 급속 교정 2~6일 뒤 quadriplegia와 locked-in syndrome이 온다.",
+  "point": "central pontine myelinolysis"
+ },
+ {
+  "stem": "병변의 위치와 증상을 바르게 짝지은 것은?",
+  "choices": [
+   "Substantia nigra - loss of bladder control",
+   "Brainstem - internuclear ophthalmoplegia",
+   "Spinal cord - memory disturbance",
+   "Caudate nucleus - optic neuritis",
+   "Hippocampus - hyperkinetic movement"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Hippocampus는 기억, caudate nucleus는 chorea, substantia nigra는 hypokinetic movement disorder, spinal cord는 운동·감각·배뇨장애이다.",
+  "point": "병변 부위와 증상"
+ },
+ {
+  "stem": "76세 여자가 5년간 진행한 기억장애로 지내다 사망하였다. Hippocampus의 pyramidal neuron 세포질에 불꽃 모양의 섬유 다발이 있고 silver stain에서 검게 염색되었다. 이 구조의 주성분은?",
+  "choices": [
+   "Aggregated α-synuclein",
+   "Amyloid beta peptide",
+   "Phosphorylated TDP-43",
+   "Expanded polyglutamine",
+   "Hyperphosphorylated tau"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Neurofibrillary tangle이다. 전자현미경에서 paired helical filament가 보인다.",
+  "point": "neurofibrillary tangle"
+ },
+ {
+  "stem": "Neurofibrillary tangle에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "Alzheimer disease에서만 관찰되는 특이적 소견이다.",
+   "Entorhinal cortex에서 neocortex로 퍼진다.",
+   "둥근 neuron에서는 globose한 모양을 보인다.",
+   "Neuron이 죽은 뒤에도 ghost tangle로 남을 수 있다.",
+   "전자현미경에서 paired helical filament로 보인다."
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "매뉴얼은 tangle이 AD에 특이적이지 않다고 했다. PSP 등 다른 tauopathy에서도 보인다.",
+  "point": "neurofibrillary tangle"
+ },
+ {
+  "stem": "Neurofibrillary tangle의 윤곽을 결정하는 것은?",
+  "choices": [
+   "환자의 발병 연령",
+   "침범된 neuron의 형태",
+   "침착된 Aβ의 길이",
+   "주위 microglia의 수",
+   "염색에 쓰인 금속의 종류"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Pyramidal neuron에서는 flame shape, 둥근 neuron에서는 globose tangle이 된다.",
+  "point": "neurofibrillary tangle"
+ },
+ {
+  "stem": "Neuritic plaque의 구조로 옳은 것은?",
+  "choices": [
+   "Oligodendrocyte 세포질을 채운 α-synuclein inclusion",
+   "Tau filament가 nucleus를 밀어내는 세포질 내 병변",
+   "Amyloid core를 dystrophic neurite가 둘러싼 세포외 병변",
+   "공포 가운데에 작은 과립이 있는 세포질 내 병변",
+   "Dense core와 pale halo를 가진 세포질 내 inclusion"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "차례로 neurofibrillary tangle, Lewy body, glial cytoplasmic inclusion, granulovacuolar degeneration이다.",
+  "point": "neuritic plaque"
+ },
+ {
+  "stem": "Senile plaque에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "Pyramidal neuron의 세포질 안에 생긴다.",
+   "Primary motor cortex에 가장 먼저 생긴다.",
+   "치매가 없는 노인의 뇌에서도 관찰된다.",
+   "Core의 주성분은 hyperphosphorylated tau이다.",
+   "Alzheimer disease에 pathognomonic하다."
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "수업에서 꼭 알아야 한다고 한 내용이다. 나이가 들면 생길 수 있고 AD에서는 그 수가 훨씬 많다.",
+  "point": "senile plaque의 비특이성"
+ },
+ {
+  "stem": "Diffuse plaque가 neuritic plaque와 다른 점은?",
+  "choices": [
+   "Neuron의 핵 안에 생긴다.",
+   "Aβ가 침착되지 않는다.",
+   "Congo red에 핵이 염색된다.",
+   "Dystrophic neurite가 없다.",
+   "Lewy body를 동반한다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "Diffuse plaque는 dystrophic neurite 없이 Aβ만 침착한 것이다.",
+  "point": "diffuse plaque"
+ },
+ {
+  "stem": "Cortex의 세포외 병변을 Congo red로 염색해 편광현미경으로 보니 녹색 복굴절이 나타났다. 이 물질이 vessel wall에 침착할 때 생기는 결과로 가장 적절한 것은?",
+  "choices": [
+   "Lobar hemorrhage",
+   "Cerebellar tonsil 탈출",
+   "Neutrophilic meningitis",
+   "Bridging vein 파열",
+   "Obstructive hydrocephalus"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Amyloid이다. Cerebral amyloid angiopathy는 혈관벽을 약하게 해 lobar hemorrhage를, 속을 좁혀 infarction을 일으킨다.",
+  "point": "cerebral amyloid angiopathy"
+ },
+ {
+  "stem": "Cerebral amyloid angiopathy에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "혈관벽에는 plaque보다 Aβ42가 더 우세하게 쌓인다.",
+   "Alzheimer disease가 없는 뇌에서도 관찰된다.",
+   "Alzheimer disease에 거의 항상 동반된다.",
+   "혈관벽이 두꺼워지고 신축성이 떨어진다.",
+   "혈관 속이 좁아져 infarction이 생길 수 있다."
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "CAA에는 Aβ40이, plaque에는 Aβ42가 우세하다.",
+  "point": "cerebral amyloid angiopathy"
+ },
+ {
+  "stem": "Alzheimer disease의 pathogenesis에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "PSEN1 mutation은 Aβ42의 생산을 크게 줄인다.",
+   "Tau의 과인산화가 Aβ 생성보다 먼저 일어나는 개시 사건이다.",
+   "α-secretase의 절단이 amyloidogenic pathway의 첫 단계이다.",
+   "Tangle의 수가 plaque보다 dementia의 정도와 더 잘 맞는다.",
+   "ApoE ε4는 발병 연령을 늦추는 방어 인자이다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "Aβ 생성이 개시 사건이고 tangle의 수가 dementia 정도와 더 높은 상관을 보인다. α-secretase는 nonamyloidogenic pathway이다.",
+  "point": "AD의 pathogenesis"
+ },
+ {
+  "stem": "Down syndrome 환자에서 Alzheimer disease가 일찍 생기는 이유는?",
+  "choices": [
+   "MAPT gene이 세 개로 늘어나기 때문이다.",
+   "APP gene이 chromosome 21에 있기 때문이다.",
+   "γ-secretase가 만들어지지 않기 때문이다.",
+   "PSEN2 gene이 chromosome 21에 있기 때문이다.",
+   "ApoE ε4 allele을 항상 가지기 때문이다."
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Chromosome 21이 셋이면 APP가 늘어 Aβ 생성이 많아진다.",
+  "point": "AD의 유전"
+ },
+ {
+  "stem": "Alzheimer disease 환자의 뇌에서 관찰되는 육안 소견으로 옳지 않은 것은?",
+  "choices": [
+   "Frontal, temporal, parietal lobe의 위축",
+   "Hippocampus와 entorhinal cortex의 용적 감소",
+   "CSF 압력 상승을 동반한 ventricle의 확장",
+   "Primary motor cortex의 상대적 보존",
+   "Gyrus가 좁아지고 sulcus가 넓어짐"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "뇌 용적 감소에 따른 hydrocephalus ex vacuo이므로 압력은 오르지 않는다.",
+  "point": "AD의 육안 소견"
+ },
+ {
+  "stem": "Alzheimer disease에서 기억장애가 초기 증상으로 나타나는 병리학적 근거는?",
+  "choices": [
+   "Anterior horn neuron이 먼저 줄어든다.",
+   "Caudate nucleus가 먼저 위축된다.",
+   "Primary sensory cortex가 먼저 소실된다.",
+   "Medial temporal lobe가 먼저 침범된다.",
+   "Substantia nigra가 먼저 창백해진다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "Hippocampus, entorhinal cortex, amygdala가 조기에 침범된다.",
+  "point": "AD의 침범 부위"
+ },
+ {
+  "stem": "Alzheimer disease 환자의 hippocampus에서 막대 모양의 eosinophilic 구조가 관찰되었다. 이 구조는?",
+  "choices": [
+   "Lewy body",
+   "Negri body",
+   "Bunina body",
+   "Hirano body",
+   "Pick body"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "Hirano body와 granulovacuolar degeneration은 hippocampus에 잘 생기는 비특이적 동반 소견이다.",
+  "point": "AD의 동반 소견"
+ },
+ {
+  "stem": "축적 단백질과 질환을 바르게 짝지은 것은?",
+  "choices": [
+   "Tau - multiple system atrophy",
+   "α-synuclein - Pick disease",
+   "TDP-43 - 대부분의 sporadic ALS",
+   "Polyglutamine - corticobasal degeneration",
+   "Aβ - progressive supranuclear palsy"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "MSA는 α-synuclein, Pick disease·CBD·PSP는 tau이다.",
+  "point": "단백질과 질환"
+ },
+ {
+  "stem": "Tau가 축적되는 질환이 아닌 것은?",
+  "choices": [
+   "Multiple system atrophy",
+   "Corticobasal degeneration",
+   "Pick disease",
+   "Progressive supranuclear palsy",
+   "Alzheimer disease"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "MSA는 oligodendrocyte에 α-synuclein이 쌓인다.",
+  "point": "단백질과 질환"
+ },
+ {
+  "stem": "Neurodegenerative disease와 inclusion의 위치가 바르게 짝지어진 것은?",
+  "choices": [
+   "ALS - vessel wall의 inclusion",
+   "Pick disease - oligodendrocyte의 세포질",
+   "Huntington disease - intranuclear inclusion",
+   "Multiple system atrophy - astrocyte의 핵",
+   "Parkinson disease - extracellular inclusion"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Lewy body와 Pick body는 neuron의 세포질, MSA는 oligodendrocyte의 세포질에 생긴다.",
+  "point": "inclusion의 위치"
+ },
+ {
+  "stem": "58세 남자가 2년간 성격이 거칠어지고 말수가 줄었으나 최근 일은 잘 기억하였다. Frontal lobe와 temporal lobe가 심하게 위축되어 있고 silver stain에서 neuron 속 둥근 inclusion이 보였다. 이 inclusion에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "PAS에 양성인 Bunina body이다.",
+   "Congo red에 녹색 복굴절을 보인다.",
+   "α-synuclein이 주성분이다.",
+   "Pale halo로 둘러싸여 있다.",
+   "Tau immunostain에 양성이다."
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Pick disease의 Pick body이다. 둥글고 균질하며 silver와 tau에 양성이다. Pale halo와 α-synuclein은 Lewy body이다.",
+  "point": "Pick body"
+ },
+ {
+  "stem": "Pick disease의 육안 소견으로 옳은 것은?",
+  "choices": [
+   "양측 hemisphere가 고르게 위축된다.",
+   "Occipital lobe가 가장 먼저 얇아진다.",
+   "Superior temporal gyrus의 후방 2/3는 보존된다.",
+   "Caudate nucleus의 tail이 가장 심하게 위축된다.",
+   "Basis pontis와 cerebellum이 위축된다."
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Frontal, temporal lobe의 비대칭 위축과 knife-edge gyrus가 특징이고 parietal, occipital lobe 침범은 드물다.",
+  "point": "Pick disease의 육안"
+ },
+ {
+  "stem": "Frontotemporal lobar degeneration을 Alzheimer disease와 구별하는 점으로 옳지 않은 것은?",
+  "choices": [
+   "Aβ 침착이 관찰되지 않는다.",
+   "Neuritic plaque가 frontal lobe에 밀집한다.",
+   "인격과 행동의 변화가 기억장애보다 앞선다.",
+   "Inclusion이 tau 또는 TDP-43이다.",
+   "언어장애가 초기에 나타날 수 있다."
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "FTLD에는 Aβ 침착이 없으므로 neuritic plaque가 보이지 않는다.",
+  "point": "FTLD와 AD의 감별"
+ },
+ {
+  "stem": "FTLD-TDP를 진단할 때 inclusion과 함께 확인해야 하는 소견은?",
+  "choices": [
+   "정상 cytoplasmic tau 염색의 증가",
+   "정상 nuclear TDP-43 염색의 소실",
+   "세포외 TDP-43 core의 형성",
+   "Vessel wall의 TDP-43 침착",
+   "핵 속 α-synuclein 염색의 증가"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "TDP-43은 정상적으로 핵에 있다. 핵 염색이 사라지고 cytoplasmic inclusion이 생긴다.",
+  "point": "FTLD-TDP"
+ },
+ {
+  "stem": "Familial FTLD와 ALS를 모두 일으킬 수 있는 유전자 이상은?",
+  "choices": [
+   "HTT CAG repeat expansion",
+   "GRN loss-of-function mutation",
+   "SNCA gene amplification",
+   "PSEN1 missense mutation",
+   "C9orf72 repeat expansion"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "C9orf72는 familial FTLD의 가장 흔한 원인이고 ALS도 일으킨다. GRN mutation은 ALS와의 관련이 보고되지 않았다.",
+  "point": "C9orf72"
+ },
+ {
+  "stem": "68세 남자가 휴식 시 떨림과 경직, 느린 동작으로 지내다 사망하였다. Pigmented neuron의 세포질에 진한 중심과 창백한 테를 가진 둥근 eosinophilic inclusion이 있었다. 함께 관찰될 육안 소견은?",
+  "choices": [
+   "Anterior root의 위축",
+   "Hippocampus의 경화",
+   "Locus ceruleus의 창백",
+   "Mammillary body의 출혈",
+   "Caudate nucleus의 위축"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Lewy body가 있는 Parkinson disease이다. Substantia nigra와 locus ceruleus의 pigmented neuron이 소실되어 창백해진다.",
+  "point": "Lewy body와 Parkinson disease"
+ },
+ {
+  "stem": "72세 남자의 인지기능이 날마다 크게 변하고 방에 아이들이 보인다고 하였다. 경직도 있다. 부검에서 예상되는 소견은?",
+  "choices": [
+   "Cortex의 α-synuclein 양성 inclusion",
+   "Cortex의 tau 양성 astrocytic plaque",
+   "Pons의 α-synuclein 양성 glial inclusion",
+   "Striatum의 huntingtin 양성 inclusion",
+   "Dentate gyrus의 TDP-43 양성 inclusion"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Fluctuating course와 visual hallucination은 dementia with Lewy bodies이다. Cortical Lewy body는 덜 뚜렷해 α-synuclein 염색으로 확인한다.",
+  "point": "DLB"
+ },
+ {
+  "stem": "60세 남자가 parkinsonism, ataxia, 기립 시 실신을 보였다. L-DOPA에 거의 반응하지 않았다. 부검에서 예상되는 소견은?",
+  "choices": [
+   "Oligodendrocyte의 cytoplasmic inclusion",
+   "Pyramidal neuron의 flame shape tangle",
+   "Pigmented neuron의 intranuclear inclusion",
+   "Astrocyte의 tau 양성 plaque",
+   "Motor neuron의 PAS 양성 inclusion"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Multiple system atrophy이다. α-synuclein으로 된 glial cytoplasmic inclusion이 특징이다.",
+  "point": "MSA"
+ },
+ {
+  "stem": "Huntington disease에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "GABA를 분비하는 medium spiny neuron이 소실된다.",
+   "Striatum에 fibrillary gliosis가 현저하다.",
+   "Caudate nucleus와 putamen이 위축된다.",
+   "Autosomal dominant로 유전된다.",
+   "CAG repeat이 길수록 발병 연령이 늦어진다."
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Repeat이 길수록 일찍 발병한다. 정상은 6~35회이다.",
+  "point": "Huntington disease"
+ },
+ {
+  "stem": "55세 남자가 1년간 양손 근위축, fasciculation과 하지 spasticity가 진행하였다. 부검에서 예상되는 소견으로 옳지 않은 것은?",
+  "choices": [
+   "Corticospinal tract의 변성",
+   "Anterior root의 위축",
+   "TDP-43 양성 cytoplasmic inclusion",
+   "Anterior horn neuron의 감소",
+   "Posterior column의 심한 변성"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "ALS는 upper와 lower motor neuron을 침범한다. Posterior column은 보존되어 좋은 대조가 된다.",
+  "point": "ALS"
+ }
+]

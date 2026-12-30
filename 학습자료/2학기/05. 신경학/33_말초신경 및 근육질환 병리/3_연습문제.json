@@ -1,0 +1,752 @@
+[
+ {
+  "stem": "62세 남자가 1년간 진행한 양손 근위축과 하지 위약으로 근육 생검을 받았다. ATPase stain에서 진한 섬유와 연한 섬유가 각각 큰 무리를 이루고 있었다. 이 소견을 만드는 직접적인 과정은?",
+  "choices": [
+   "Macrophage가 괴사한 섬유를 탐식한다.",
+   "Complement가 모세혈관에 침착한다.",
+   "살아남은 axon의 가지가 이웃 섬유를 지배한다.",
+   "Calcium이 찢어진 sarcolemma로 들어온다.",
+   "Satellite cell이 융합해 새 섬유를 만든다."
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Fiber type grouping은 reinnervation의 증거이다. 재지배된 섬유는 새 motor neuron의 유형을 따른다.",
+  "point": "fiber type grouping"
+ },
+ {
+  "stem": "근육 생검에서 fascicle 한 곳의 섬유가 모두 작게 위축되어 있고 바로 옆 fascicle은 정상 크기였다. 이 소견이 뜻하는 것은?",
+  "choices": [
+   "비정상 mitochondria가 sarcolemma 아래에 쌓였다.",
+   "Dystrophin이 없어 sarcolemma가 찢어졌다.",
+   "커진 motor unit의 axon이 다시 손상되었다.",
+   "장기간의 steroid로 type II fiber가 줄었다.",
+   "모세혈관이 소실되어 fascicle 가장자리가 위축되었다."
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Group atrophy이다. 재지배로 커진 motor unit이 다시 탈신경되면 같은 유형의 섬유가 무리 지어 위축된다.",
+  "point": "group atrophy"
+ },
+ {
+  "stem": "Fiber type grouping과 group atrophy에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "Fiber type grouping은 재지배의 결과이다.",
+   "Fiber type은 ATPase stain으로 확인한다.",
+   "둘 다 neurogenic change를 시사한다.",
+   "Checkerboard 양상이 유지된다.",
+   "Amyotrophic lateral sclerosis에서 관찰된다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "Checkerboard 양상의 소실이 fiber type grouping의 핵심이다.",
+  "point": "fiber type grouping과 group atrophy"
+ },
+ {
+  "stem": "Group atrophy가 관찰될 수 있는 질환으로 가장 적절한 것은?",
+  "choices": [
+   "Amyotrophic lateral sclerosis",
+   "Duchenne muscular dystrophy",
+   "Central core disease",
+   "Dermatomyositis",
+   "Lambert-Eaton syndrome"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Motor neuron이나 axon이 손상되는 질환에서 보인다. ALS, radiculopathy, 말초신경병증이 원인이다.",
+  "point": "group atrophy의 원인"
+ },
+ {
+  "stem": "신경이 손상된 뒤 근육에서 일어나는 변화의 순서로 옳은 것은?",
+  "choices": [
+   "Angulated fiber → fiber type grouping → group atrophy",
+   "Group atrophy → fiber type grouping → angulated fiber",
+   "Fiber type grouping → angulated fiber → group atrophy",
+   "Angulated fiber → group atrophy → fiber type grouping",
+   "Group atrophy → angulated fiber → fiber type grouping"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Denervation으로 각진 위축 섬유가 생기고, reinnervation으로 같은 유형이 모이며, 다시 denervation되면 무리 지어 위축된다.",
+  "point": "denervation과 reinnervation"
+ },
+ {
+  "stem": "근육 생검에서 정상 섬유 사이에 납작하고 각진 작은 섬유가 끼어 있고, 일부는 핵만 뭉쳐 남아 있었다. 이 소견에 해당하는 병변은?",
+  "choices": [
+   "Perifascicular atrophy",
+   "Nemaline myopathy",
+   "Segmental necrosis",
+   "Type II fiber atrophy",
+   "Neurogenic atrophy"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Angulated fiber와 nuclear bag이다. 탈신경 위축의 모양이다.",
+  "point": "angulated fiber"
+ },
+ {
+  "stem": "Target fiber에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "산화효소 염색에서 중심부가 창백하다.",
+   "Congo red에서 중심부가 붉게 염색된다.",
+   "주로 type II fiber에서 관찰된다.",
+   "Gömöri trichrome에서 가장자리가 붉다.",
+   "Fascicle 가장자리에만 분포한다."
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "NADH-TR에서 중심부의 산화효소 활성이 없다. 탈신경과 재지배를 시사하고 주로 type I fiber에서 보인다. 가장자리가 붉은 것은 ragged red fiber이다.",
+  "point": "target fiber"
+ },
+ {
+  "stem": "골격근 섬유의 type을 결정하는 것은?",
+  "choices": [
+   "지배하는 motor neuron",
+   "Dystrophin의 양",
+   "근섬유의 길이",
+   "모세혈관의 밀도",
+   "Satellite cell의 수"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "그래서 재지배되면 새 motor neuron의 유형으로 바뀐다.",
+  "point": "fiber type의 결정"
+ },
+ {
+  "stem": "ATPase stain (pH 9.4)에서 연하게 염색되는 근섬유의 특징으로 옳은 것은?",
+  "choices": [
+   "지질이 적고 무산소 대사를 한다.",
+   "pH 4.3에서도 연하게 염색된다.",
+   "해당 대사가 우세하고 담적색이다.",
+   "지질이 많고 지속적으로 수축한다.",
+   "Glycogen이 많고 빠르게 수축한다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "pH 9.4에서 연한 것은 type I fiber이다. Type I은 산화성 대사, mitochondria와 지질 풍부, 적색이며 pH 4.3에서 진하다.",
+  "point": "fiber type"
+ },
+ {
+  "stem": "Type I과 type II fiber를 비교한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "Type I은 지속 수축, type II는 빠른 수축을 한다.",
+   "Type I은 적색이고 type II는 담적색이다.",
+   "Type I은 pH 4.3에서, type II는 pH 9.4에서 진하다.",
+   "Type I은 산화성이고 type II는 해당성이다.",
+   "Type I은 glycogen이 많고 type II는 지질이 많다."
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "반대이다. Type I은 지질이 많고 type II는 glycogen이 많다.",
+  "point": "fiber type"
+ },
+ {
+  "stem": "정상 골격근의 횡단면 소견으로 옳은 것은?",
+  "choices": [
+   "둥근 섬유의 핵이 섬유의 정중앙에 있다.",
+   "같은 type의 섬유끼리 큰 무리를 이룬다.",
+   "Fascicle 가장자리의 섬유가 중심부보다 작다.",
+   "다각형 섬유의 핵이 변연부에 있다.",
+   "섬유 크기가 다양하고 사이에 collagen이 많다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "정상 근섬유는 크기가 균일하고 밀착된 다각형이며 type I과 type II가 checkerboard로 섞여 있다.",
+  "point": "정상 골격근"
+ },
+ {
+  "stem": "52세 여자가 두 달 전부터 계단 오르기가 힘들고 눈꺼풀에 보라색 발진이 생겼다. 손가락 관절 위에 붉은 구진이 있다. 근육 생검에서 가장 특징적인 소견은?",
+  "choices": [
+   "Endomysial CD8+ T cell의 침윤",
+   "Fascicle 전체의 group atrophy",
+   "Type II fiber의 선택적 위축",
+   "Fascicle 변연부 섬유의 위축",
+   "Sarcolemma 아래의 적색 과립"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "Heliotrope rash와 Gottron papule이 있는 dermatomyositis이다. Perifascicular atrophy가 특징이다.",
+  "point": "dermatomyositis"
+ },
+ {
+  "stem": "Dermatomyositis의 병리 소견으로 옳지 않은 것은?",
+  "choices": [
+   "모세혈관의 소실",
+   "MxA의 발현",
+   "Perimysium의 혈관 주위 염증",
+   "Complement C5b-9의 침착",
+   "섬유 속의 rimmed vacuole"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Rimmed vacuole은 sporadic inclusion body myositis의 단서이다.",
+  "point": "dermatomyositis"
+ },
+ {
+  "stem": "Dermatomyositis에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "Perifascicular atrophy가 없어도 배제할 수 없다.",
+   "SRP antibody가 가장 특징적인 자가항체이다.",
+   "ATPase stain에서 fiber type grouping이 보인다.",
+   "Dystrophin gene의 mutation으로 생긴다.",
+   "원위부 근육이 근위부보다 먼저 약해진다."
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Perifascicular atrophy는 특징적이지만 약 50%에서만 관찰된다. SRP antibody는 immune-mediated necrotizing myopathy와 관련된다.",
+  "point": "dermatomyositis"
+ },
+ {
+  "stem": "44세 여자가 얼굴 부종과 피부색 변화, 진행하는 양팔 근력저하로 내원하였다. 근육 생검에서 perifascicular atrophy가 보였다. 추가로 확인해야 할 동반 질환은?",
+  "choices": [
+   "백내장",
+   "악성 종양",
+   "관절 구축",
+   "Thymic hyperplasia",
+   "심장 전도장애"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "성인 dermatomyositis는 종양을 동반할 수 있다. 기출에서는 난소 종양이 함께 나왔다.",
+  "point": "dermatomyositis와 종양"
+ },
+ {
+  "stem": "근육 생검에서 괴사 섬유와 재생 섬유가 많았으나 lymphocyte 침윤은 미약하였다. HMG-CoA reductase antibody가 양성이다. 진단은?",
+  "choices": [
+   "Antisynthetase syndrome",
+   "Sporadic inclusion body myositis",
+   "Dermatomyositis",
+   "Limb-girdle muscular dystrophy",
+   "Immune-mediated necrotizing myopathy"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "IMNM은 SRP 또는 HMG-CoA reductase 항체와 관련되고 괴사에 비해 염증이 적다.",
+  "point": "inflammatory myopathy의 분류"
+ },
+ {
+  "stem": "68세 남자가 서서히 진행하는 근력저하로 내원하였다. 생검에서 CD8+ T cell이 괴사하지 않은 섬유를 침범하고 rimmed vacuole이 관찰되었다. 관련된 자가항체는?",
+  "choices": [
+   "SRP",
+   "cN1A",
+   "Mi-2",
+   "Jo-1",
+   "MuSK"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Sporadic inclusion body myositis이다. Mi-2는 dermatomyositis, Jo-1은 antisynthetase syndrome, SRP는 IMNM이다.",
+  "point": "inclusion body myositis"
+ },
+ {
+  "stem": "자가항체와 질환의 짝으로 옳은 것은?",
+  "choices": [
+   "SRP - dermatomyositis",
+   "Jo-1 - antisynthetase syndrome",
+   "TIF1-γ - inclusion body myositis",
+   "cN1A - overlap myositis",
+   "MDA5 - necrotizing myopathy"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Jo-1은 aminoacyl tRNA synthetase에 대한 항체이고 perifascicular necrosis와 관련된다. TIF1-γ와 MDA5는 dermatomyositis이다.",
+  "point": "자가항체"
+ },
+ {
+  "stem": "위축 섬유의 분포와 원인을 바르게 짝지은 것은?",
+  "choices": [
+   "무작위로 흩어진 위축 - peripheral neuropathy",
+   "Type I fiber의 선택적 위축 - disuse",
+   "무리 지은 섬유의 위축 - dermatomyositis",
+   "Type II fiber의 선택적 위축 - 장기간 steroid 사용",
+   "Fascicle 변연부의 위축 - radiculopathy"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "Perifascicular는 dermatomyositis, grouped는 neurogenic, 무작위 분포는 myopathic이다. Steroid와 disuse는 type II fiber를 위축시킨다.",
+  "point": "근위축의 분포"
+ },
+ {
+  "stem": "근육 생검에서 위축을 판독할 때 원인을 추정하는 데 가장 중요한 것은?",
+  "choices": [
+   "위축 섬유의 분포 양상",
+   "Fascicle의 전체 개수",
+   "위축 섬유의 절대 길이",
+   "위축 섬유의 존재 여부",
+   "Perimysium의 두께"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "위축은 비특이적이므로 있느냐보다 어떻게 분포하느냐를 본다.",
+  "point": "근위축의 분포"
+ },
+ {
+  "stem": "Neurogenic change와 비교할 때 myopathic change를 시사하는 소견은?",
+  "choices": [
+   "정상 섬유 사이에 무리 지은 각진 섬유",
+   "핵만 뭉쳐 남은 심한 위축 섬유",
+   "무작위로 섞인 둥근 위축 섬유와 비대 섬유",
+   "같은 유형끼리 모인 ATPase 염색 양상",
+   "중심부 산화효소 활성이 사라진 섬유"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Myopathic change는 크기 부동, 둥근 섬유, internal nuclei, endomysial fibrosis이다. 나머지는 neurogenic 소견이다.",
+  "point": "neurogenic과 myopathic"
+ },
+ {
+  "stem": "근육 생검의 세 가지 양상을 비교한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "Neurogenic은 괴사와 재생이 가장 현저하다.",
+   "Inflammatory는 염증세포 침윤이 있다.",
+   "Myopathic은 염증이 대개 없다.",
+   "Myopathic은 두 fiber type이 섞여 있다.",
+   "Neurogenic은 위축이 군집성이다."
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "괴사와 재생은 myopathic과 inflammatory에서 현저하고 neurogenic에서는 드물다.",
+  "point": "세 양상의 비교"
+ },
+ {
+  "stem": "진행성 근력저하 환자의 근육 생검에서 섬유 크기가 제각각이고 둥글며 endomysial fibrosis가 있었다. ATPase stain에서 예상되는 소견은?",
+  "choices": [
+   "Type II만으로 된 큰 무리",
+   "두 유형의 고른 혼재",
+   "Fascicle마다 다른 유형",
+   "두 유형의 염색성 소실",
+   "Type I만으로 된 큰 무리"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "근육 자체의 질환에서는 두 유형이 섞인 양상이 유지된다. 한 유형끼리 모이면 neurogenic이다.",
+  "point": "세 양상의 비교"
+ },
+ {
+  "stem": "4세 남아가 자주 넘어지고 앉았다 일어설 때 손으로 허벅지를 짚는다. Serum CK가 크게 상승하였다. 외삼촌이 20세 전에 근육질환으로 사망하였다. 근육 생검에서 관찰되지 않을 소견은?",
+  "choices": [
+   "크기가 커진 비대 섬유",
+   "Endomysium의 섬유화",
+   "호염기성 재생 섬유",
+   "탐식되고 있는 괴사 섬유",
+   "Fascicle 변연부에 국한된 위축"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Duchenne muscular dystrophy이다. Perifascicular atrophy는 dermatomyositis의 소견이다.",
+  "point": "Duchenne muscular dystrophy"
+ },
+ {
+  "stem": "Duchenne muscular dystrophy 환자의 dystrophin 면역염색 소견은?",
+  "choices": [
+   "대부분의 섬유에서 sarcolemma 염색이 소실된다.",
+   "Fascicle 변연부의 섬유만 진하게 염색된다.",
+   "Type I fiber의 cytoplasm만 염색된다.",
+   "모든 섬유의 sarcolemma가 연속적으로 염색된다.",
+   "핵막을 따라 고리 모양으로 염색된다."
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "정상은 sarcolemma를 따라 연속적으로, Becker는 약하거나 불연속적으로 염색된다.",
+  "point": "dystrophin 면역염색"
+ },
+ {
+  "stem": "Becker muscular dystrophy가 Duchenne보다 경과가 완만한 이유는?",
+  "choices": [
+   "Dystrophin 대신 emerin이 막을 안정시킨다.",
+   "Mutation이 chloride channel에만 영향을 준다.",
+   "Calcium 유입이 satellite cell을 활성화한다.",
+   "Motor neuron이 재지배를 반복한다.",
+   "짧아진 dystrophin이 일부 기능을 유지한다."
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Duchenne은 frameshift로 dystrophin이 완전히 소실되고 Becker는 짧지만 기능이 남는다.",
+  "point": "Duchenne과 Becker"
+ },
+ {
+  "stem": "Dystrophin이 없을 때 근섬유가 괴사하는 기전으로 옳은 것은?",
+  "choices": [
+   "Glycogen이 분해되지 않아 vacuole이 생긴다.",
+   "Mitochondrial DNA가 결손되어 ATP가 고갈된다.",
+   "수축할 때 막이 찢어져 calcium이 유입된다.",
+   "Motor neuron이 소실되어 영양 공급이 끊긴다.",
+   "Complement가 모세혈관을 막아 허혈이 온다."
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Dystrophin은 actin과 laminin을 연결해 sarcolemma를 안정시킨다.",
+  "point": "dystrophin의 기능"
+ },
+ {
+  "stem": "Duchenne muscular dystrophy의 진행에 따른 변화로 옳은 것은?",
+  "choices": [
+   "초기에는 type II 위축이, 후기에는 type I 위축이 주이다.",
+   "초기에는 괴사와 재생이, 후기에는 섬유화와 지방 대체가 주이다.",
+   "초기에는 lymphocyte 침윤이, 후기에는 rimmed vacuole이 주이다.",
+   "초기에는 지방 대체가, 후기에는 재생 섬유의 군집이 주이다.",
+   "초기에는 group atrophy가, 후기에는 angulated fiber가 주이다."
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "재생 능력이 손상을 따라가지 못해 endomysial fibrosis와 지방 대체로 진행한다.",
+  "point": "DMD의 단계별 소견"
+ },
+ {
+  "stem": "근섬유의 분절성 괴사와 재생에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "Cytoplasm 효소가 유리되어 CK가 상승한다.",
+   "괴사 섬유를 macrophage가 탐식한다.",
+   "Satellite cell이 융합하여 재생에 참여한다.",
+   "재생 섬유는 핵이 작고 cytoplasm이 창백하다.",
+   "재생 섬유는 RNA가 많아 호염기성을 띤다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "재생 섬유는 핵소체가 뚜렷한 큰 핵과 호염기성 cytoplasm을 가진다. 창백한 cytoplasm은 괴사 섬유이다.",
+  "point": "괴사와 재생"
+ },
+ {
+  "stem": "만성 myopathic change에 해당하지 않는 것은?",
+  "choices": [
+   "Endomysial fibrosis",
+   "Fiber type grouping",
+   "지방 조직에 의한 대체",
+   "Internal nuclei의 증가",
+   "Fiber splitting"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Fiber type grouping은 neurogenic change이다.",
+  "point": "만성 myopathic change"
+ },
+ {
+  "stem": "다음 중 발병 원인이 나머지와 다른 근육질환은?",
+  "choices": [
+   "Nemaline myopathy",
+   "Duchenne muscular dystrophy",
+   "Myotonic dystrophy",
+   "Central core disease",
+   "Dermatomyositis"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Dermatomyositis는 후천성 면역 질환이고 나머지는 유전성이다. 같은 틀의 사진 문제가 네 번 나왔다.",
+  "point": "원인이 다른 근질환"
+ },
+ {
+  "stem": "영아의 근육 생검에서 둥근 위축 섬유가 넓은 영역을 채우고 그 사이에 비대 섬유가 흩어져 있었다. 이 질환에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "Peroneal nerve의 압박으로 생긴다.",
+   "SMN1 gene의 기능 소실로 생긴다.",
+   "Perimysium의 혈관염으로 생긴다.",
+   "AChR에 대한 항체로 생긴다.",
+   "Dystrophin gene의 deletion으로 생긴다."
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Spinal muscular atrophy이다. Autosomal recessive이고 anterior horn motor neuron이 소실된다.",
+  "point": "spinal muscular atrophy"
+ },
+ {
+  "stem": "Spinal muscular atrophy의 근육 생검이 ALS의 근육 생검과 다른 점은?",
+  "choices": [
+   "위축 섬유가 fascicle 변연부에만 있다.",
+   "위축 섬유 둘레에 염증세포가 많다.",
+   "위축 섬유 속에 적색 rod가 있다.",
+   "위축 섬유가 각지지 않고 둥글다.",
+   "위축 섬유가 모두 type II이다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "SMA는 둥근 위축 섬유의 넓은 영역에 비대 섬유가 산재한다.",
+  "point": "spinal muscular atrophy"
+ },
+ {
+  "stem": "말초신경의 투과전자현미경 사진에서 얇은 myelin을 가진 axon을 세포 돌기가 동심원으로 겹겹이 둘러싸고 있었다. 이 돌기를 이루는 세포는?",
+  "choices": [
+   "Macrophage",
+   "Mast cell",
+   "Fibroblast",
+   "Perineurial cell",
+   "Schwann cell"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Onion bulb이다. Demyelination과 remyelination이 반복되며 Schwann cell이 증식한 결과이다.",
+  "point": "onion bulb"
+ },
+ {
+  "stem": "Onion bulb에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "중심부에 얇은 myelin의 axon이 있다.",
+   "급성 단상성 질환에 특징적이다.",
+   "반복된 탈수초와 재수초화의 흔적이다.",
+   "심하면 신경이 만져질 정도로 두꺼워진다.",
+   "특정 질환에 특이적인 소견이 아니다."
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Onion bulb는 만성 경과를 뜻하므로 급성 단상성 질환인 GBS와 감별하는 단서가 된다.",
+  "point": "onion bulb"
+ },
+ {
+  "stem": "Onion bulb가 관찰되기 쉬운 질환은?",
+  "choices": [
+   "Traumatic nerve transection",
+   "Platinum에 의한 neuronopathy",
+   "Demyelinating Charcot-Marie-Tooth disease",
+   "Acute motor axonal neuropathy",
+   "Axonal type diabetic neuropathy"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "CIDP와 demyelinating CMT에서 관찰된다. 나머지는 cell body 또는 axon이 표적이다.",
+  "point": "onion bulb"
+ },
+ {
+  "stem": "신경이 절단된 다음 날, 절단부보다 원위부에서 관찰되는 소견은?",
+  "choices": [
+   "근위부로 자라는 growth cone",
+   "얇은 myelin의 짧은 internode",
+   "동심원으로 배열한 Schwann cell",
+   "조각난 axon과 myelin ovoid",
+   "정상 axon과 분절성 탈수초"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "Wallerian degeneration이다. 1일 이내에 axon이 단편화되고 myelin이 풀려 ovoid가 된다.",
+  "point": "Wallerian degeneration"
+ },
+ {
+  "stem": "Wallerian degeneration 뒤의 재생에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "재생된 internode는 원래보다 길고 두껍다.",
+   "절단된 양단이 가까이 유지되어야 한다.",
+   "하루 약 1~2 mm의 속도로 자란다.",
+   "표적에 닿지 못하면 traumatic neuroma가 생긴다.",
+   "Schwann cell이 재생 axon을 유도한다."
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "재생된 internode는 원래보다 짧고 얇다.",
+  "point": "Wallerian degeneration"
+ },
+ {
+  "stem": "신경전도검사에서 amplitude는 뚜렷이 감소하고 전도속도는 비교적 보존되었다. 신경 생검에서 예상되는 소견은?",
+  "choices": [
+   "다수의 onion bulb 형성",
+   "Myelin 층판 사이로 들어간 macrophage",
+   "무작위로 분포한 분절성 탈수초",
+   "얇은 myelin을 가진 axon의 증가",
+   "줄지어 배열한 myelin ovoid"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Axonal neuropathy이다. Demyelinating neuropathy에서는 전도속도가 떨어진다.",
+  "point": "axonal과 demyelinating"
+ },
+ {
+  "stem": "말초신경 손상의 유형에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "Neuronopathy의 일차 표적은 Schwann cell이다.",
+   "Demyelinating neuropathy의 주원인은 대사와 독성이다.",
+   "Neuronopathy는 원위부와 근위부를 고르게 침범한다.",
+   "Demyelinating neuropathy는 amplitude가 먼저 감소한다.",
+   "Axonal neuropathy는 짧은 axon부터 손상된다."
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Neuronopathy는 cell body가 파괴되어 길이와 상관없이 침범한다. Axonal은 긴 axon부터 dying-back 양상을 보인다.",
+  "point": "말초신경 손상의 유형"
+ },
+ {
+  "stem": "말초신경의 결합조직 중 fascicle을 구획하는 것은?",
+  "choices": [
+   "Perimysium",
+   "Perineurium",
+   "Epineurium",
+   "Endoneurium",
+   "Endomysium"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Epineurium은 신경 전체, endoneurium은 개별 신경섬유를 둘러싼다. Perimysium과 endomysium은 근육의 결합조직이다.",
+  "point": "말초신경의 정상 구조"
+ },
+ {
+  "stem": "말초신경의 Schwann cell에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "유수신경에서 internode 하나를 만든다.",
+   "탈수초가 반복되면 수가 줄어든다.",
+   "유수신경에서 여러 axon을 동시에 감싼다.",
+   "무수신경에서는 axon과 접촉하지 않는다.",
+   "CNS의 white matter에도 분포한다."
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "유수신경에서는 Schwann cell 하나가 internode 하나를, 무수신경에서는 하나가 여러 axon을 감싼다.",
+  "point": "Schwann cell"
+ },
+ {
+  "stem": "30세 남자가 설사를 앓고 2주 뒤 다리부터 위로 올라오는 마비와 심부건반사 소실을 보였다. 신경 병리 소견으로 옳은 것은?",
+  "choices": [
+   "혈관벽의 fibrinoid necrosis",
+   "Macrophage에 의한 myelin 박리",
+   "Fascicle을 채운 spindle cell",
+   "Arteriole 벽의 hyalinization",
+   "Endoneurium의 amyloid 침착"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Guillain-Barré syndrome이다. Endoneurium에 lymphocyte와 macrophage가 침윤하고 macrophage 돌기가 myelin 층판 사이로 들어간다.",
+  "point": "Guillain-Barré syndrome"
+ },
+ {
+  "stem": "Guillain-Barré syndrome에 대한 설명으로 옳지 않은 것은?",
+  "choices": [
+   "약 2/3에서 급성 감염이 선행한다.",
+   "T cell 매개 면역반응이 관여한다.",
+   "가장 흔한 형태는 AIDP이다.",
+   "병원체가 신경을 직접 감염시켜 생긴다.",
+   "신경근에 가까운 근위부의 침범이 뚜렷하다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "환자의 신경에서 병원체가 검출되지 않는다. 감염 후의 자가면역 반응이다.",
+  "point": "Guillain-Barré syndrome"
+ },
+ {
+  "stem": "근육 생검의 modified Gömöri trichrome 염색에서 섬유 가장자리에 불규칙한 적색 과립이 보였다. 이 환자의 질환에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "SMN1 결손으로 motor neuron이 줄어든다.",
+   "Fascicle 변연부의 섬유가 위축된다.",
+   "Emerin 결핍으로 관절 구축이 온다.",
+   "Z-band의 α-actinin이 뭉쳐 rod를 만든다.",
+   "COX 활성이 소실된 섬유가 관찰된다."
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "Ragged red fiber를 보이는 mitochondrial myopathy이다. mtDNA mutation은 모계 유전되고 외안근 침범이 흔하다.",
+  "point": "mitochondrial myopathy"
+ },
+ {
+  "stem": "근육 생검의 염색과 확인하는 소견의 짝으로 옳은 것은?",
+  "choices": [
+   "PAS - nemaline rod",
+   "Congo red - ragged red fiber",
+   "ATPase - fiber type grouping",
+   "Oil red O - central core",
+   "Dystrophin IHC - target fiber"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Ragged red fiber와 nemaline rod는 Gömöri trichrome, central core와 target fiber는 NADH-TR이다.",
+  "point": "근육 생검의 염색"
+ },
+ {
+  "stem": "신경에 붙어 자라는 피막이 있는 종양에서 세포가 빽빽한 부위와 성긴 부위가 번갈아 나타나고 핵이 울타리처럼 배열하였다. 이 종양에 대한 설명으로 옳은 것은?",
+  "choices": [
+   "Shredded carrot 모양의 collagen이 특징이다.",
+   "Plexiform 형은 악성 변화의 위험이 높다.",
+   "양측 vestibular nerve에 생기면 NF2를 시사한다.",
+   "Mast cell과 fibroblast가 함께 증식한다.",
+   "신경을 침윤하여 신경과 분리하기 어렵다."
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Antoni A, Antoni B, Verocay body를 보이는 schwannoma이다. 나머지는 neurofibroma의 설명이다.",
+  "point": "schwannoma"
+ },
+ {
+  "stem": "Neurofibroma의 특징으로 옳은 것은?",
+  "choices": [
+   "Antoni A와 Antoni B 영역으로 나뉜다.",
+   "뚜렷한 피막이 있어 신경을 침윤하지 않는다.",
+   "핵이 배열한 Verocay body가 흔하다.",
+   "Schwann cell, mast cell, fibroblast가 섞여 있다.",
+   "Schwann cell 한 종류로만 이루어진다."
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "여러 세포가 섞이고 shredded carrot 모양의 collagen이 있다. Plexiform 형은 NF1과 연관된다.",
+  "point": "neurofibroma"
+ },
+ {
+  "stem": "근육 생검 소견과 질환의 짝으로 옳지 않은 것은?",
+  "choices": [
+   "Endomysial fibrosis - muscular dystrophy",
+   "Ragged red fiber - mitochondrial myopathy",
+   "Perifascicular atrophy - spinal muscular atrophy",
+   "Group atrophy - amyotrophic lateral sclerosis",
+   "Rimmed vacuole - inclusion body myositis"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "Perifascicular atrophy는 dermatomyositis의 소견이다.",
+  "point": "주요 근질환의 특징"
+ },
+ {
+  "stem": "57세 남자가 척추 질환으로 오래된 radiculopathy가 있다. 침범된 근육의 생검에서 예상되는 소견은?",
+  "choices": [
+   "변연부 섬유의 선택적 위축",
+   "Dystrophin 염색의 불연속",
+   "각진 위축 섬유의 군집",
+   "Sarcolemma 아래의 mitochondria 축적",
+   "근섬유 사이의 lymphocyte 군집"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "신경근 손상도 neurogenic change를 일으킨다. Grouped atrophy와 angulated fiber를 본다.",
+  "point": "neurogenic change"
+ }
+]
