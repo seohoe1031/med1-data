@@ -1,6 +1,6 @@
 {
-"v": "2612301359",
-"h": "c3777ce8726c",
+"v": "2612301401",
+"h": "31302e112923",
 "exams": [
 {
 "x": "200529",
@@ -55234,6 +55234,2856 @@
 2
 ],
 "pt": "무통성 당뇨병신경병"
+},
+{
+"id": "x33-01",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "62세 남자가 1년간 진행한 양손 근위축과 하지 위약으로 근육 생검을 받았다. ATPase stain에서 진한 섬유와 연한 섬유가 각각 큰 무리를 이루고 있었다. 이 소견을 만드는 직접적인 과정은?",
+"e": "Fiber type grouping은 reinnervation의 증거이다. 재지배된 섬유는 새 motor neuron의 유형을 따른다.",
+"o": [
+"Macrophage가 괴사한 섬유를 탐식한다.",
+"Complement가 모세혈관에 침착한다.",
+"살아남은 axon의 가지가 이웃 섬유를 지배한다.",
+"Calcium이 찢어진 sarcolemma로 들어온다.",
+"Satellite cell이 융합해 새 섬유를 만든다."
+],
+"a": [
+3
+],
+"pt": "fiber type grouping"
+},
+{
+"id": "x33-02",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "근육 생검에서 fascicle 한 곳의 섬유가 모두 작게 위축되어 있고 바로 옆 fascicle은 정상 크기였다. 이 소견이 뜻하는 것은?",
+"e": "Group atrophy이다. 재지배로 커진 motor unit이 다시 탈신경되면 같은 유형의 섬유가 무리 지어 위축된다.",
+"o": [
+"비정상 mitochondria가 sarcolemma 아래에 쌓였다.",
+"Dystrophin이 없어 sarcolemma가 찢어졌다.",
+"커진 motor unit의 axon이 다시 손상되었다.",
+"장기간의 steroid로 type II fiber가 줄었다.",
+"모세혈관이 소실되어 fascicle 가장자리가 위축되었다."
+],
+"a": [
+3
+],
+"pt": "group atrophy"
+},
+{
+"id": "x33-03",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Fiber type grouping과 group atrophy에 대한 설명으로 옳지 않은 것은?",
+"e": "Checkerboard 양상의 소실이 fiber type grouping의 핵심이다.",
+"o": [
+"Fiber type grouping은 재지배의 결과이다.",
+"Fiber type은 ATPase stain으로 확인한다.",
+"둘 다 neurogenic change를 시사한다.",
+"Checkerboard 양상이 유지된다.",
+"Amyotrophic lateral sclerosis에서 관찰된다."
+],
+"a": [
+4
+],
+"pt": "fiber type grouping과 group atrophy"
+},
+{
+"id": "x33-04",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Group atrophy가 관찰될 수 있는 질환으로 가장 적절한 것은?",
+"e": "Motor neuron이나 axon이 손상되는 질환에서 보인다. ALS, radiculopathy, 말초신경병증이 원인이다.",
+"o": [
+"Amyotrophic lateral sclerosis",
+"Duchenne muscular dystrophy",
+"Central core disease",
+"Dermatomyositis",
+"Lambert-Eaton syndrome"
+],
+"a": [
+1
+],
+"pt": "group atrophy의 원인"
+},
+{
+"id": "x33-05",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "신경이 손상된 뒤 근육에서 일어나는 변화의 순서로 옳은 것은?",
+"e": "Denervation으로 각진 위축 섬유가 생기고, reinnervation으로 같은 유형이 모이며, 다시 denervation되면 무리 지어 위축된다.",
+"o": [
+"Angulated fiber → fiber type grouping → group atrophy",
+"Group atrophy → fiber type grouping → angulated fiber",
+"Fiber type grouping → angulated fiber → group atrophy",
+"Angulated fiber → group atrophy → fiber type grouping",
+"Group atrophy → angulated fiber → fiber type grouping"
+],
+"a": [
+1
+],
+"pt": "denervation과 reinnervation"
+},
+{
+"id": "x33-06",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "근육 생검에서 정상 섬유 사이에 납작하고 각진 작은 섬유가 끼어 있고, 일부는 핵만 뭉쳐 남아 있었다. 이 소견에 해당하는 병변은?",
+"e": "Angulated fiber와 nuclear bag이다. 탈신경 위축의 모양이다.",
+"o": [
+"Perifascicular atrophy",
+"Nemaline myopathy",
+"Segmental necrosis",
+"Type II fiber atrophy",
+"Neurogenic atrophy"
+],
+"a": [
+5
+],
+"pt": "angulated fiber"
+},
+{
+"id": "x33-07",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Target fiber에 대한 설명으로 옳은 것은?",
+"e": "NADH-TR에서 중심부의 산화효소 활성이 없다. 탈신경과 재지배를 시사하고 주로 type I fiber에서 보인다. 가장자리가 붉은 것은 ragged red fiber이다.",
+"o": [
+"산화효소 염색에서 중심부가 창백하다.",
+"Congo red에서 중심부가 붉게 염색된다.",
+"주로 type II fiber에서 관찰된다.",
+"Gömöri trichrome에서 가장자리가 붉다.",
+"Fascicle 가장자리에만 분포한다."
+],
+"a": [
+1
+],
+"pt": "target fiber"
+},
+{
+"id": "x33-08",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "골격근 섬유의 type을 결정하는 것은?",
+"e": "그래서 재지배되면 새 motor neuron의 유형으로 바뀐다.",
+"o": [
+"지배하는 motor neuron",
+"Dystrophin의 양",
+"근섬유의 길이",
+"모세혈관의 밀도",
+"Satellite cell의 수"
+],
+"a": [
+1
+],
+"pt": "fiber type의 결정"
+},
+{
+"id": "x33-09",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "ATPase stain (pH 9.4)에서 연하게 염색되는 근섬유의 특징으로 옳은 것은?",
+"e": "pH 9.4에서 연한 것은 type I fiber이다. Type I은 산화성 대사, mitochondria와 지질 풍부, 적색이며 pH 4.3에서 진하다.",
+"o": [
+"지질이 적고 무산소 대사를 한다.",
+"pH 4.3에서도 연하게 염색된다.",
+"해당 대사가 우세하고 담적색이다.",
+"지질이 많고 지속적으로 수축한다.",
+"Glycogen이 많고 빠르게 수축한다."
+],
+"a": [
+4
+],
+"pt": "fiber type"
+},
+{
+"id": "x33-10",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Type I과 type II fiber를 비교한 설명으로 옳지 않은 것은?",
+"e": "반대이다. Type I은 지질이 많고 type II는 glycogen이 많다.",
+"o": [
+"Type I은 지속 수축, type II는 빠른 수축을 한다.",
+"Type I은 적색이고 type II는 담적색이다.",
+"Type I은 pH 4.3에서, type II는 pH 9.4에서 진하다.",
+"Type I은 산화성이고 type II는 해당성이다.",
+"Type I은 glycogen이 많고 type II는 지질이 많다."
+],
+"a": [
+5
+],
+"pt": "fiber type"
+},
+{
+"id": "x33-11",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "정상 골격근의 횡단면 소견으로 옳은 것은?",
+"e": "정상 근섬유는 크기가 균일하고 밀착된 다각형이며 type I과 type II가 checkerboard로 섞여 있다.",
+"o": [
+"둥근 섬유의 핵이 섬유의 정중앙에 있다.",
+"같은 type의 섬유끼리 큰 무리를 이룬다.",
+"Fascicle 가장자리의 섬유가 중심부보다 작다.",
+"다각형 섬유의 핵이 변연부에 있다.",
+"섬유 크기가 다양하고 사이에 collagen이 많다."
+],
+"a": [
+4
+],
+"pt": "정상 골격근"
+},
+{
+"id": "x33-12",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "52세 여자가 두 달 전부터 계단 오르기가 힘들고 눈꺼풀에 보라색 발진이 생겼다. 손가락 관절 위에 붉은 구진이 있다. 근육 생검에서 가장 특징적인 소견은?",
+"e": "Heliotrope rash와 Gottron papule이 있는 dermatomyositis이다. Perifascicular atrophy가 특징이다.",
+"o": [
+"Endomysial CD8+ T cell의 침윤",
+"Fascicle 전체의 group atrophy",
+"Type II fiber의 선택적 위축",
+"Fascicle 변연부 섬유의 위축",
+"Sarcolemma 아래의 적색 과립"
+],
+"a": [
+4
+],
+"pt": "dermatomyositis"
+},
+{
+"id": "x33-13",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Dermatomyositis의 병리 소견으로 옳지 않은 것은?",
+"e": "Rimmed vacuole은 sporadic inclusion body myositis의 단서이다.",
+"o": [
+"모세혈관의 소실",
+"MxA의 발현",
+"Perimysium의 혈관 주위 염증",
+"Complement C5b-9의 침착",
+"섬유 속의 rimmed vacuole"
+],
+"a": [
+5
+],
+"pt": "dermatomyositis"
+},
+{
+"id": "x33-14",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Dermatomyositis에 대한 설명으로 옳은 것은?",
+"e": "Perifascicular atrophy는 특징적이지만 약 50%에서만 관찰된다. SRP antibody는 immune-mediated necrotizing myopathy와 관련된다.",
+"o": [
+"Perifascicular atrophy가 없어도 배제할 수 없다.",
+"SRP antibody가 가장 특징적인 자가항체이다.",
+"ATPase stain에서 fiber type grouping이 보인다.",
+"Dystrophin gene의 mutation으로 생긴다.",
+"원위부 근육이 근위부보다 먼저 약해진다."
+],
+"a": [
+1
+],
+"pt": "dermatomyositis"
+},
+{
+"id": "x33-15",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "44세 여자가 얼굴 부종과 피부색 변화, 진행하는 양팔 근력저하로 내원하였다. 근육 생검에서 perifascicular atrophy가 보였다. 추가로 확인해야 할 동반 질환은?",
+"e": "성인 dermatomyositis는 종양을 동반할 수 있다. 기출에서는 난소 종양이 함께 나왔다.",
+"o": [
+"백내장",
+"악성 종양",
+"관절 구축",
+"Thymic hyperplasia",
+"심장 전도장애"
+],
+"a": [
+2
+],
+"pt": "dermatomyositis와 종양"
+},
+{
+"id": "x33-16",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "근육 생검에서 괴사 섬유와 재생 섬유가 많았으나 lymphocyte 침윤은 미약하였다. HMG-CoA reductase antibody가 양성이다. 진단은?",
+"e": "IMNM은 SRP 또는 HMG-CoA reductase 항체와 관련되고 괴사에 비해 염증이 적다.",
+"o": [
+"Antisynthetase syndrome",
+"Sporadic inclusion body myositis",
+"Dermatomyositis",
+"Limb-girdle muscular dystrophy",
+"Immune-mediated necrotizing myopathy"
+],
+"a": [
+5
+],
+"pt": "inflammatory myopathy의 분류"
+},
+{
+"id": "x33-17",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "68세 남자가 서서히 진행하는 근력저하로 내원하였다. 생검에서 CD8+ T cell이 괴사하지 않은 섬유를 침범하고 rimmed vacuole이 관찰되었다. 관련된 자가항체는?",
+"e": "Sporadic inclusion body myositis이다. Mi-2는 dermatomyositis, Jo-1은 antisynthetase syndrome, SRP는 IMNM이다.",
+"o": [
+"SRP",
+"cN1A",
+"Mi-2",
+"Jo-1",
+"MuSK"
+],
+"a": [
+2
+],
+"pt": "inclusion body myositis"
+},
+{
+"id": "x33-18",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "자가항체와 질환의 짝으로 옳은 것은?",
+"e": "Jo-1은 aminoacyl tRNA synthetase에 대한 항체이고 perifascicular necrosis와 관련된다. TIF1-γ와 MDA5는 dermatomyositis이다.",
+"o": [
+"SRP - dermatomyositis",
+"Jo-1 - antisynthetase syndrome",
+"TIF1-γ - inclusion body myositis",
+"cN1A - overlap myositis",
+"MDA5 - necrotizing myopathy"
+],
+"a": [
+2
+],
+"pt": "자가항체"
+},
+{
+"id": "x33-19",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "위축 섬유의 분포와 원인을 바르게 짝지은 것은?",
+"e": "Perifascicular는 dermatomyositis, grouped는 neurogenic, 무작위 분포는 myopathic이다. Steroid와 disuse는 type II fiber를 위축시킨다.",
+"o": [
+"무작위로 흩어진 위축 - peripheral neuropathy",
+"Type I fiber의 선택적 위축 - disuse",
+"무리 지은 섬유의 위축 - dermatomyositis",
+"Type II fiber의 선택적 위축 - 장기간 steroid 사용",
+"Fascicle 변연부의 위축 - radiculopathy"
+],
+"a": [
+4
+],
+"pt": "근위축의 분포"
+},
+{
+"id": "x33-20",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "근육 생검에서 위축을 판독할 때 원인을 추정하는 데 가장 중요한 것은?",
+"e": "위축은 비특이적이므로 있느냐보다 어떻게 분포하느냐를 본다.",
+"o": [
+"위축 섬유의 분포 양상",
+"Fascicle의 전체 개수",
+"위축 섬유의 절대 길이",
+"위축 섬유의 존재 여부",
+"Perimysium의 두께"
+],
+"a": [
+1
+],
+"pt": "근위축의 분포"
+},
+{
+"id": "x33-21",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Neurogenic change와 비교할 때 myopathic change를 시사하는 소견은?",
+"e": "Myopathic change는 크기 부동, 둥근 섬유, internal nuclei, endomysial fibrosis이다. 나머지는 neurogenic 소견이다.",
+"o": [
+"정상 섬유 사이에 무리 지은 각진 섬유",
+"핵만 뭉쳐 남은 심한 위축 섬유",
+"무작위로 섞인 둥근 위축 섬유와 비대 섬유",
+"같은 유형끼리 모인 ATPase 염색 양상",
+"중심부 산화효소 활성이 사라진 섬유"
+],
+"a": [
+3
+],
+"pt": "neurogenic과 myopathic"
+},
+{
+"id": "x33-22",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "근육 생검의 세 가지 양상을 비교한 설명으로 옳지 않은 것은?",
+"e": "괴사와 재생은 myopathic과 inflammatory에서 현저하고 neurogenic에서는 드물다.",
+"o": [
+"Neurogenic은 괴사와 재생이 가장 현저하다.",
+"Inflammatory는 염증세포 침윤이 있다.",
+"Myopathic은 염증이 대개 없다.",
+"Myopathic은 두 fiber type이 섞여 있다.",
+"Neurogenic은 위축이 군집성이다."
+],
+"a": [
+1
+],
+"pt": "세 양상의 비교"
+},
+{
+"id": "x33-23",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "진행성 근력저하 환자의 근육 생검에서 섬유 크기가 제각각이고 둥글며 endomysial fibrosis가 있었다. ATPase stain에서 예상되는 소견은?",
+"e": "근육 자체의 질환에서는 두 유형이 섞인 양상이 유지된다. 한 유형끼리 모이면 neurogenic이다.",
+"o": [
+"Type II만으로 된 큰 무리",
+"두 유형의 고른 혼재",
+"Fascicle마다 다른 유형",
+"두 유형의 염색성 소실",
+"Type I만으로 된 큰 무리"
+],
+"a": [
+2
+],
+"pt": "세 양상의 비교"
+},
+{
+"id": "x33-24",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "4세 남아가 자주 넘어지고 앉았다 일어설 때 손으로 허벅지를 짚는다. Serum CK가 크게 상승하였다. 외삼촌이 20세 전에 근육질환으로 사망하였다. 근육 생검에서 관찰되지 않을 소견은?",
+"e": "Duchenne muscular dystrophy이다. Perifascicular atrophy는 dermatomyositis의 소견이다.",
+"o": [
+"크기가 커진 비대 섬유",
+"Endomysium의 섬유화",
+"호염기성 재생 섬유",
+"탐식되고 있는 괴사 섬유",
+"Fascicle 변연부에 국한된 위축"
+],
+"a": [
+5
+],
+"pt": "Duchenne muscular dystrophy"
+},
+{
+"id": "x33-25",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Duchenne muscular dystrophy 환자의 dystrophin 면역염색 소견은?",
+"e": "정상은 sarcolemma를 따라 연속적으로, Becker는 약하거나 불연속적으로 염색된다.",
+"o": [
+"대부분의 섬유에서 sarcolemma 염색이 소실된다.",
+"Fascicle 변연부의 섬유만 진하게 염색된다.",
+"Type I fiber의 cytoplasm만 염색된다.",
+"모든 섬유의 sarcolemma가 연속적으로 염색된다.",
+"핵막을 따라 고리 모양으로 염색된다."
+],
+"a": [
+1
+],
+"pt": "dystrophin 면역염색"
+},
+{
+"id": "x33-26",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Becker muscular dystrophy가 Duchenne보다 경과가 완만한 이유는?",
+"e": "Duchenne은 frameshift로 dystrophin이 완전히 소실되고 Becker는 짧지만 기능이 남는다.",
+"o": [
+"Dystrophin 대신 emerin이 막을 안정시킨다.",
+"Mutation이 chloride channel에만 영향을 준다.",
+"Calcium 유입이 satellite cell을 활성화한다.",
+"Motor neuron이 재지배를 반복한다.",
+"짧아진 dystrophin이 일부 기능을 유지한다."
+],
+"a": [
+5
+],
+"pt": "Duchenne과 Becker"
+},
+{
+"id": "x33-27",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Dystrophin이 없을 때 근섬유가 괴사하는 기전으로 옳은 것은?",
+"e": "Dystrophin은 actin과 laminin을 연결해 sarcolemma를 안정시킨다.",
+"o": [
+"Glycogen이 분해되지 않아 vacuole이 생긴다.",
+"Mitochondrial DNA가 결손되어 ATP가 고갈된다.",
+"수축할 때 막이 찢어져 calcium이 유입된다.",
+"Motor neuron이 소실되어 영양 공급이 끊긴다.",
+"Complement가 모세혈관을 막아 허혈이 온다."
+],
+"a": [
+3
+],
+"pt": "dystrophin의 기능"
+},
+{
+"id": "x33-28",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Duchenne muscular dystrophy의 진행에 따른 변화로 옳은 것은?",
+"e": "재생 능력이 손상을 따라가지 못해 endomysial fibrosis와 지방 대체로 진행한다.",
+"o": [
+"초기에는 type II 위축이, 후기에는 type I 위축이 주이다.",
+"초기에는 괴사와 재생이, 후기에는 섬유화와 지방 대체가 주이다.",
+"초기에는 lymphocyte 침윤이, 후기에는 rimmed vacuole이 주이다.",
+"초기에는 지방 대체가, 후기에는 재생 섬유의 군집이 주이다.",
+"초기에는 group atrophy가, 후기에는 angulated fiber가 주이다."
+],
+"a": [
+2
+],
+"pt": "DMD의 단계별 소견"
+},
+{
+"id": "x33-29",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "근섬유의 분절성 괴사와 재생에 대한 설명으로 옳지 않은 것은?",
+"e": "재생 섬유는 핵소체가 뚜렷한 큰 핵과 호염기성 cytoplasm을 가진다. 창백한 cytoplasm은 괴사 섬유이다.",
+"o": [
+"Cytoplasm 효소가 유리되어 CK가 상승한다.",
+"괴사 섬유를 macrophage가 탐식한다.",
+"Satellite cell이 융합하여 재생에 참여한다.",
+"재생 섬유는 핵이 작고 cytoplasm이 창백하다.",
+"재생 섬유는 RNA가 많아 호염기성을 띤다."
+],
+"a": [
+4
+],
+"pt": "괴사와 재생"
+},
+{
+"id": "x33-30",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "만성 myopathic change에 해당하지 않는 것은?",
+"e": "Fiber type grouping은 neurogenic change이다.",
+"o": [
+"Endomysial fibrosis",
+"Fiber type grouping",
+"지방 조직에 의한 대체",
+"Internal nuclei의 증가",
+"Fiber splitting"
+],
+"a": [
+2
+],
+"pt": "만성 myopathic change"
+},
+{
+"id": "x33-31",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "다음 중 발병 원인이 나머지와 다른 근육질환은?",
+"e": "Dermatomyositis는 후천성 면역 질환이고 나머지는 유전성이다. 같은 틀의 사진 문제가 네 번 나왔다.",
+"o": [
+"Nemaline myopathy",
+"Duchenne muscular dystrophy",
+"Myotonic dystrophy",
+"Central core disease",
+"Dermatomyositis"
+],
+"a": [
+5
+],
+"pt": "원인이 다른 근질환"
+},
+{
+"id": "x33-32",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "영아의 근육 생검에서 둥근 위축 섬유가 넓은 영역을 채우고 그 사이에 비대 섬유가 흩어져 있었다. 이 질환에 대한 설명으로 옳은 것은?",
+"e": "Spinal muscular atrophy이다. Autosomal recessive이고 anterior horn motor neuron이 소실된다.",
+"o": [
+"Peroneal nerve의 압박으로 생긴다.",
+"SMN1 gene의 기능 소실로 생긴다.",
+"Perimysium의 혈관염으로 생긴다.",
+"AChR에 대한 항체로 생긴다.",
+"Dystrophin gene의 deletion으로 생긴다."
+],
+"a": [
+2
+],
+"pt": "spinal muscular atrophy"
+},
+{
+"id": "x33-33",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Spinal muscular atrophy의 근육 생검이 ALS의 근육 생검과 다른 점은?",
+"e": "SMA는 둥근 위축 섬유의 넓은 영역에 비대 섬유가 산재한다.",
+"o": [
+"위축 섬유가 fascicle 변연부에만 있다.",
+"위축 섬유 둘레에 염증세포가 많다.",
+"위축 섬유 속에 적색 rod가 있다.",
+"위축 섬유가 각지지 않고 둥글다.",
+"위축 섬유가 모두 type II이다."
+],
+"a": [
+4
+],
+"pt": "spinal muscular atrophy"
+},
+{
+"id": "x33-34",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "말초신경의 투과전자현미경 사진에서 얇은 myelin을 가진 axon을 세포 돌기가 동심원으로 겹겹이 둘러싸고 있었다. 이 돌기를 이루는 세포는?",
+"e": "Onion bulb이다. Demyelination과 remyelination이 반복되며 Schwann cell이 증식한 결과이다.",
+"o": [
+"Macrophage",
+"Mast cell",
+"Fibroblast",
+"Perineurial cell",
+"Schwann cell"
+],
+"a": [
+5
+],
+"pt": "onion bulb"
+},
+{
+"id": "x33-35",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Onion bulb에 대한 설명으로 옳지 않은 것은?",
+"e": "Onion bulb는 만성 경과를 뜻하므로 급성 단상성 질환인 GBS와 감별하는 단서가 된다.",
+"o": [
+"중심부에 얇은 myelin의 axon이 있다.",
+"급성 단상성 질환에 특징적이다.",
+"반복된 탈수초와 재수초화의 흔적이다.",
+"심하면 신경이 만져질 정도로 두꺼워진다.",
+"특정 질환에 특이적인 소견이 아니다."
+],
+"a": [
+2
+],
+"pt": "onion bulb"
+},
+{
+"id": "x33-36",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Onion bulb가 관찰되기 쉬운 질환은?",
+"e": "CIDP와 demyelinating CMT에서 관찰된다. 나머지는 cell body 또는 axon이 표적이다.",
+"o": [
+"Traumatic nerve transection",
+"Platinum에 의한 neuronopathy",
+"Demyelinating Charcot-Marie-Tooth disease",
+"Acute motor axonal neuropathy",
+"Axonal type diabetic neuropathy"
+],
+"a": [
+3
+],
+"pt": "onion bulb"
+},
+{
+"id": "x33-37",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "신경이 절단된 다음 날, 절단부보다 원위부에서 관찰되는 소견은?",
+"e": "Wallerian degeneration이다. 1일 이내에 axon이 단편화되고 myelin이 풀려 ovoid가 된다.",
+"o": [
+"근위부로 자라는 growth cone",
+"얇은 myelin의 짧은 internode",
+"동심원으로 배열한 Schwann cell",
+"조각난 axon과 myelin ovoid",
+"정상 axon과 분절성 탈수초"
+],
+"a": [
+4
+],
+"pt": "Wallerian degeneration"
+},
+{
+"id": "x33-38",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Wallerian degeneration 뒤의 재생에 대한 설명으로 옳지 않은 것은?",
+"e": "재생된 internode는 원래보다 짧고 얇다.",
+"o": [
+"재생된 internode는 원래보다 길고 두껍다.",
+"절단된 양단이 가까이 유지되어야 한다.",
+"하루 약 1~2 mm의 속도로 자란다.",
+"표적에 닿지 못하면 traumatic neuroma가 생긴다.",
+"Schwann cell이 재생 axon을 유도한다."
+],
+"a": [
+1
+],
+"pt": "Wallerian degeneration"
+},
+{
+"id": "x33-39",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "신경전도검사에서 amplitude는 뚜렷이 감소하고 전도속도는 비교적 보존되었다. 신경 생검에서 예상되는 소견은?",
+"e": "Axonal neuropathy이다. Demyelinating neuropathy에서는 전도속도가 떨어진다.",
+"o": [
+"다수의 onion bulb 형성",
+"Myelin 층판 사이로 들어간 macrophage",
+"무작위로 분포한 분절성 탈수초",
+"얇은 myelin을 가진 axon의 증가",
+"줄지어 배열한 myelin ovoid"
+],
+"a": [
+5
+],
+"pt": "axonal과 demyelinating"
+},
+{
+"id": "x33-40",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "말초신경 손상의 유형에 대한 설명으로 옳은 것은?",
+"e": "Neuronopathy는 cell body가 파괴되어 길이와 상관없이 침범한다. Axonal은 긴 axon부터 dying-back 양상을 보인다.",
+"o": [
+"Neuronopathy의 일차 표적은 Schwann cell이다.",
+"Demyelinating neuropathy의 주원인은 대사와 독성이다.",
+"Neuronopathy는 원위부와 근위부를 고르게 침범한다.",
+"Demyelinating neuropathy는 amplitude가 먼저 감소한다.",
+"Axonal neuropathy는 짧은 axon부터 손상된다."
+],
+"a": [
+3
+],
+"pt": "말초신경 손상의 유형"
+},
+{
+"id": "x33-41",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "말초신경의 결합조직 중 fascicle을 구획하는 것은?",
+"e": "Epineurium은 신경 전체, endoneurium은 개별 신경섬유를 둘러싼다. Perimysium과 endomysium은 근육의 결합조직이다.",
+"o": [
+"Perimysium",
+"Perineurium",
+"Epineurium",
+"Endoneurium",
+"Endomysium"
+],
+"a": [
+2
+],
+"pt": "말초신경의 정상 구조"
+},
+{
+"id": "x33-42",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "말초신경의 Schwann cell에 대한 설명으로 옳은 것은?",
+"e": "유수신경에서는 Schwann cell 하나가 internode 하나를, 무수신경에서는 하나가 여러 axon을 감싼다.",
+"o": [
+"유수신경에서 internode 하나를 만든다.",
+"탈수초가 반복되면 수가 줄어든다.",
+"유수신경에서 여러 axon을 동시에 감싼다.",
+"무수신경에서는 axon과 접촉하지 않는다.",
+"CNS의 white matter에도 분포한다."
+],
+"a": [
+1
+],
+"pt": "Schwann cell"
+},
+{
+"id": "x33-43",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "30세 남자가 설사를 앓고 2주 뒤 다리부터 위로 올라오는 마비와 심부건반사 소실을 보였다. 신경 병리 소견으로 옳은 것은?",
+"e": "Guillain-Barré syndrome이다. Endoneurium에 lymphocyte와 macrophage가 침윤하고 macrophage 돌기가 myelin 층판 사이로 들어간다.",
+"o": [
+"혈관벽의 fibrinoid necrosis",
+"Macrophage에 의한 myelin 박리",
+"Fascicle을 채운 spindle cell",
+"Arteriole 벽의 hyalinization",
+"Endoneurium의 amyloid 침착"
+],
+"a": [
+2
+],
+"pt": "Guillain-Barré syndrome"
+},
+{
+"id": "x33-44",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Guillain-Barré syndrome에 대한 설명으로 옳지 않은 것은?",
+"e": "환자의 신경에서 병원체가 검출되지 않는다. 감염 후의 자가면역 반응이다.",
+"o": [
+"약 2/3에서 급성 감염이 선행한다.",
+"T cell 매개 면역반응이 관여한다.",
+"가장 흔한 형태는 AIDP이다.",
+"병원체가 신경을 직접 감염시켜 생긴다.",
+"신경근에 가까운 근위부의 침범이 뚜렷하다."
+],
+"a": [
+4
+],
+"pt": "Guillain-Barré syndrome"
+},
+{
+"id": "x33-45",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "근육 생검의 modified Gömöri trichrome 염색에서 섬유 가장자리에 불규칙한 적색 과립이 보였다. 이 환자의 질환에 대한 설명으로 옳은 것은?",
+"e": "Ragged red fiber를 보이는 mitochondrial myopathy이다. mtDNA mutation은 모계 유전되고 외안근 침범이 흔하다.",
+"o": [
+"SMN1 결손으로 motor neuron이 줄어든다.",
+"Fascicle 변연부의 섬유가 위축된다.",
+"Emerin 결핍으로 관절 구축이 온다.",
+"Z-band의 α-actinin이 뭉쳐 rod를 만든다.",
+"COX 활성이 소실된 섬유가 관찰된다."
+],
+"a": [
+5
+],
+"pt": "mitochondrial myopathy"
+},
+{
+"id": "x33-46",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "근육 생검의 염색과 확인하는 소견의 짝으로 옳은 것은?",
+"e": "Ragged red fiber와 nemaline rod는 Gömöri trichrome, central core와 target fiber는 NADH-TR이다.",
+"o": [
+"PAS - nemaline rod",
+"Congo red - ragged red fiber",
+"ATPase - fiber type grouping",
+"Oil red O - central core",
+"Dystrophin IHC - target fiber"
+],
+"a": [
+3
+],
+"pt": "근육 생검의 염색"
+},
+{
+"id": "x33-47",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "신경에 붙어 자라는 피막이 있는 종양에서 세포가 빽빽한 부위와 성긴 부위가 번갈아 나타나고 핵이 울타리처럼 배열하였다. 이 종양에 대한 설명으로 옳은 것은?",
+"e": "Antoni A, Antoni B, Verocay body를 보이는 schwannoma이다. 나머지는 neurofibroma의 설명이다.",
+"o": [
+"Shredded carrot 모양의 collagen이 특징이다.",
+"Plexiform 형은 악성 변화의 위험이 높다.",
+"양측 vestibular nerve에 생기면 NF2를 시사한다.",
+"Mast cell과 fibroblast가 함께 증식한다.",
+"신경을 침윤하여 신경과 분리하기 어렵다."
+],
+"a": [
+3
+],
+"pt": "schwannoma"
+},
+{
+"id": "x33-48",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "Neurofibroma의 특징으로 옳은 것은?",
+"e": "여러 세포가 섞이고 shredded carrot 모양의 collagen이 있다. Plexiform 형은 NF1과 연관된다.",
+"o": [
+"Antoni A와 Antoni B 영역으로 나뉜다.",
+"뚜렷한 피막이 있어 신경을 침윤하지 않는다.",
+"핵이 배열한 Verocay body가 흔하다.",
+"Schwann cell, mast cell, fibroblast가 섞여 있다.",
+"Schwann cell 한 종류로만 이루어진다."
+],
+"a": [
+4
+],
+"pt": "neurofibroma"
+},
+{
+"id": "x33-49",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "근육 생검 소견과 질환의 짝으로 옳지 않은 것은?",
+"e": "Perifascicular atrophy는 dermatomyositis의 소견이다.",
+"o": [
+"Endomysial fibrosis - muscular dystrophy",
+"Ragged red fiber - mitochondrial myopathy",
+"Perifascicular atrophy - spinal muscular atrophy",
+"Group atrophy - amyotrophic lateral sclerosis",
+"Rimmed vacuole - inclusion body myositis"
+],
+"a": [
+3
+],
+"pt": "주요 근질환의 특징"
+},
+{
+"id": "x33-50",
+"k": "v",
+"px": 1,
+"l": "33",
+"q": "57세 남자가 척추 질환으로 오래된 radiculopathy가 있다. 침범된 근육의 생검에서 예상되는 소견은?",
+"e": "신경근 손상도 neurogenic change를 일으킨다. Grouped atrophy와 angulated fiber를 본다.",
+"o": [
+"변연부 섬유의 선택적 위축",
+"Dystrophin 염색의 불연속",
+"각진 위축 섬유의 군집",
+"Sarcolemma 아래의 mitochondria 축적",
+"근섬유 사이의 lymphocyte 군집"
+],
+"a": [
+3
+],
+"pt": "neurogenic change"
+},
+{
+"id": "x34-01",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "22세 남자가 감기 증상 일주일 뒤 두통과 의식저하로 내원해 이틀 만에 사망하였다. 뇌 단면에 점상 출혈이 흩어져 있었다. 현미경에서 관찰될 소견으로 옳은 것은?",
+"e": "상기도 감염 뒤 전격적으로 진행한 acute necrotizing hemorrhagic encephalomyelitis(ANHE)이다. 작은 혈관이 부서지며 ring hemorrhage가 생긴다. Large vessel이 아니라 small vessel이다.",
+"o": [
+"Small vessel을 둘러싼 ring hemorrhage",
+"Neuron 세포질의 round inclusion",
+"Large vessel의 fibrinoid necrosis",
+"경계가 뚜렷한 shadow plaque",
+"Subpial cortex의 B cell 침윤"
+],
+"a": [
+1
+],
+"pt": "ANHE의 현미경"
+},
+{
+"id": "x34-02",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Acute necrotizing hemorrhagic encephalomyelitis의 현미경 소견으로 옳지 않은 것은?",
+"e": "Macrophage 없이 gliosis가 두드러지는 것은 MS의 inactive plaque이다. ANHE는 출혈, 괴사, neutrophil이 특징인 급성 병변이다.",
+"o": [
+"Macrophage가 없는 gliosis 위주의 병변",
+"Neutrophil의 다수 침윤",
+"White matter와 gray matter의 파종성 necrosis",
+"Small vessel 파괴와 fibrin 침착",
+"Vein 주위의 demyelination"
+],
+"a": [
+1
+],
+"pt": "ANHE의 현미경"
+},
+{
+"id": "x34-03",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "ADEM과 acute necrotizing hemorrhagic encephalomyelitis에 공통되는 소견은?",
+"e": "두 질환 모두 vein 주위 demyelination을 보이고 모든 병변이 같은 단계에 있다. Necrosis, 뚜렷한 hemorrhage, neutrophil은 ANHE 쪽이다.",
+"o": [
+"혈관 둘레의 ring hemorrhage",
+"Astrocyte의 AQP4 소실",
+"Neutrophil 위주의 침윤",
+"Vein 주위의 demyelination",
+"White matter의 광범위한 necrosis"
+],
+"a": [
+4
+],
+"pt": "ADEM과 ANHE의 비교"
+},
+{
+"id": "x34-04",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "8세 여아가 홍역을 앓고 10일 뒤 두통, 기면, 사지마비를 보였다가 몇 주 뒤 완전히 회복하였다. 이 질환에 대한 설명으로 옳은 것은?",
+"e": "감염 1~2주 뒤 생긴 ADEM이다. Monophasic 경과이므로 병변의 단계가 같다. 병변이 섞이는 것은 MS, 첫 발작부터 회복 불량은 NMO, 심한 후유증은 ANHE이다.",
+"o": [
+"Astrocyte가 일차 표적이다.",
+"Active plaque와 inactive plaque가 섞여 있다.",
+"첫 발작부터 회복이 불량하다.",
+"모든 병변이 비슷한 단계에 있다.",
+"생존자 대부분에 심한 결손이 남는다."
+],
+"a": [
+4
+],
+"pt": "ADEM"
+},
+{
+"id": "x34-05",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "ADEM의 조직 소견을 MS와 비교한 설명으로 옳은 것은?",
+"e": "경과가 monophasic이면 병변의 나이가 같고, relapsing-remitting이면 새 병변과 오래된 병변이 섞인다.",
+"o": [
+"ADEM은 axon이 먼저 소실되고 MS는 myelin이 먼저 소실된다.",
+"ADEM은 모든 병변이 유사하고 MS는 여러 단계가 섞인다.",
+"ADEM은 재발을 반복하고 MS는 monophasic 경과를 보인다.",
+"ADEM은 large plaque가 주이고 MS는 small vein 주위에 국한된다.",
+"ADEM은 neuron이 표적이고 MS는 astrocyte가 표적이다."
+],
+"a": [
+2
+],
+"pt": "ADEM과 MS의 비교"
+},
+{
+"id": "x34-06",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Demyelinating disease의 정의로 옳은 것은?",
+"e": "교수님이 정의를 알아야 한다고 한 곳이다. 합성·교체·유지 유전자 이상은 leukodystrophy이다.",
+"o": [
+"Axon이 먼저 끊어진 뒤 myelin이 조각나는 외상성 질환",
+"Neuron의 세포질에 misfolded protein이 쌓이는 진행성 질환",
+"정상적으로 형성된 myelin이 이차적으로 파괴되는 후천성 질환",
+"Myelin을 만드는 세포가 선천적으로 부족한 대칭성 질환",
+"Myelin의 합성에 관여하는 유전자 이상으로 생기는 소아기 질환"
+],
+"a": [
+3
+],
+"pt": "demyelinating disease의 정의"
+},
+{
+"id": "x34-07",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Leukodystrophy에 대한 설명으로 옳지 않은 것은?",
+"e": "시간적, 공간적 분리는 multiple sclerosis의 특징이다.",
+"o": [
+"Demyelinating disease와 별도의 질환군이다.",
+"병변이 시간적, 공간적으로 분리되어 나타난다.",
+"대개 소아기에 발병하여 서서히 진행한다.",
+"White matter 병변이 미만성이고 대칭성이다.",
+"Myelin의 합성과 유지에 관여하는 유전자 이상이다."
+],
+"a": [
+2
+],
+"pt": "leukodystrophy"
+},
+{
+"id": "x34-08",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "31세 여자가 우측 시력저하로 내원하였다. 2년 전 양측 하지 저림이 있다가 저절로 좋아졌다. MRI에서 lateral ventricle 주위에 다발성 병변이 있다. Luxol fast blue 염색에서 파란색이 빠진 부위의 세포가 매우 많았다. 이 세포는?",
+"e": "MS의 active plaque이다. Foamy(lipid-laden) macrophage가 밀집해 myelin이 파괴되는 중임을 보여 준다.",
+"o": [
+"핵 속에 inclusion이 있는 oligodendrocyte",
+"Neuromelanin을 가진 neuron",
+"AQP4를 발현하는 astrocyte",
+"증식한 oligodendrocyte 전구세포",
+"Myelin 조각을 포식한 macrophage"
+],
+"a": [
+5
+],
+"pt": "active plaque"
+},
+{
+"id": "x34-09",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "MS의 active plaque에 대한 설명으로 옳지 않은 것은?",
+"e": "Active plaque에서는 axon이 비교적 보존된다. Axon이 뚜렷이 줄어드는 것은 inactive plaque이다.",
+"o": [
+"Small vein을 중심으로 병변이 생긴다.",
+"Luxol fast blue 염색성이 소실된다.",
+"Foamy macrophage가 병변 안에 밀집한다.",
+"혈관 주위에 lymphocyte cuff가 있다.",
+"Neurofilament 염색에서 axon이 대부분 소실되어 있다."
+],
+"a": [
+5
+],
+"pt": "active plaque"
+},
+{
+"id": "x34-10",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "MS plaque의 조직에서 macrophage 침윤은 없고 oligodendrocyte와 axon이 줄어 있으며 reactive gliosis가 현저하였다. 이 plaque의 유형은?",
+"e": "염증세포가 사라지고 gliosis가 남은 단계이다. Diffuse plaque는 Alzheimer disease에서 dystrophic neurite 없이 Aβ만 있는 plaque이다.",
+"o": [
+"Chronic smoldering plaque",
+"Shadow plaque",
+"Active plaque",
+"Inactive plaque",
+"Diffuse plaque"
+],
+"a": [
+4
+],
+"pt": "MS plaque의 유형"
+},
+{
+"id": "x34-11",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "세포가 적은 중심부를 activated microglia와 macrophage의 rim이 둘러싼 MS plaque에 대한 설명으로 옳은 것은?",
+"e": "Chronic smoldering plaque이다. 불완전한 remyelination의 근거는 shadow plaque이다.",
+"o": [
+"Progressive MS에서만 관찰된다.",
+"Neutrophil이 rim을 이룬다.",
+"Remyelination이 완성된 상태이다.",
+"ADEM에서 가장 흔한 병변이다.",
+"발병 직후의 병변에서 관찰된다."
+],
+"a": [
+1
+],
+"pt": "MS plaque의 유형"
+},
+{
+"id": "x34-12",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "MS의 shadow plaque가 의미하는 것은?",
+"e": "얇아진 myelin sheath가 보이고 white matter가 약간만 창백하다. 부분적인 remyelination의 흔적이다.",
+"o": [
+"진행 중인 myelin breakdown",
+"혈관 폐쇄에 의한 infarction",
+"감염된 oligodendrocyte의 용해",
+"Astrocyte의 일차적 괴사",
+"불완전한 remyelination"
+],
+"a": [
+5
+],
+"pt": "MS plaque의 유형"
+},
+{
+"id": "x34-13",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Multiple sclerosis의 병태생리에 대한 설명으로 옳은 것은?",
+"e": "차례로 PML, NMO, central pontine myelinolysis, leukodystrophy의 설명이다.",
+"o": [
+"Myelin 항원에 대한 autoimmune response가 T cell을 활성화한다.",
+"Myelin 유지 유전자의 결핍이 대칭성 white matter 병변을 만든다.",
+"AQP4에 대한 항체가 astrocyte를 일차적으로 파괴한다.",
+"Osmolality의 급격한 상승이 pons의 myelin을 손상시킨다.",
+"Oligodendrocyte에 대한 JC virus의 직접 감염이 병변을 만든다."
+],
+"a": [
+1
+],
+"pt": "MS의 pathogenesis"
+},
+{
+"id": "x34-14",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Multiple sclerosis의 발병 요인에 대한 설명으로 옳지 않은 것은?",
+"e": "EBV 감염은 필요조건이지만 충분조건은 아니다.",
+"o": [
+"적도에서 멀수록 유병률이 높다.",
+"MHC의 DR haplotype과 관련이 있다.",
+"Monozygotic twin에서 발병 위험이 크게 높다.",
+"EBV 감염만으로 발병에 충분하다.",
+"청소년기의 늦은 EBV 감염은 위험을 높인다."
+],
+"a": [
+4
+],
+"pt": "MS의 위험 요인"
+},
+{
+"id": "x34-15",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Multiple sclerosis에서 myelin sheath를 직접 파괴하는 데 주로 관여하는 세포는?",
+"e": "CD4+ Th1·Th17 cell이 cytokine으로 macrophage를 활성화하고, macrophage가 myelin sheath를 파괴한다.",
+"o": [
+"침윤한 neutrophil",
+"활성화된 eosinophil",
+"활성화된 macrophage",
+"부종이 생긴 ependymal cell",
+"증식한 astrocyte"
+],
+"a": [
+3
+],
+"pt": "MS의 pathogenesis"
+},
+{
+"id": "x34-16",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Multiple sclerosis의 육안 소견으로 옳은 것은?",
+"e": "차례로 ANHE, Alzheimer disease, Pick disease, central pontine myelinolysis이다.",
+"o": [
+"Frontal lobe의 knife-edge gyrus와 비대칭 위축",
+"Basis pontis 중앙에만 생기는 대칭성 탈수초 병변",
+"White matter 전체에 흩어진 다수의 petechial hemorrhage",
+"Hippocampus의 위축과 lateral ventricle의 compensatory enlargement",
+"Lateral ventricle에 인접한 경계가 뚜렷한 gray-tan plaque"
+],
+"a": [
+5
+],
+"pt": "MS의 육안 소견"
+},
+{
+"id": "x34-17",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "MS plaque가 주위 white matter와 구별되는 육안적 특징으로 옳은 것은?",
+"e": "Gliosis 때문에 단단하다(sclerosis). Well circumscribed, glassy, gray-tan plaque이다.",
+"o": [
+"속이 비어 있고 벽에 석회화가 있다.",
+"주위보다 단단하고 약간 함몰되어 있다.",
+"경계가 흐리고 짙은 붉은색을 띤다.",
+"주위보다 물렁하고 부풀어 올라 있다.",
+"섬유 피막에 싸여 있고 속에 고름이 있다."
+],
+"a": [
+2
+],
+"pt": "MS의 육안 소견"
+},
+{
+"id": "x34-18",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "29세 여자의 편측 시력저하가 수 주 뒤 호전되었다가 2년 뒤 하지 근력저하와 배뇨장애가 생겼다. 첫 증상이 호전될 수 있었던 이유로 가장 적절한 것은?",
+"e": "증례 A 해설이다. Myelin이 없어져도 axon이 남아 회복할 수 있고, secondary axon loss가 쌓이면 회복이 불완전해진다.",
+"o": [
+"Schwann cell이 병변으로 이동했기 때문이다.",
+"손상된 neuron이 재생되었기 때문이다.",
+"Astrocyte가 myelin을 새로 만들었기 때문이다.",
+"Axon이 비교적 보존되었기 때문이다.",
+"Reactive gliosis가 전도를 대신했기 때문이다."
+],
+"a": [
+4
+],
+"pt": "증례 A"
+},
+{
+"id": "x34-19",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Demyelination의 병태생리에 대한 설명으로 옳지 않은 것은?",
+"e": "후기의 누적 장애는 비가역적인 axon 소실 때문이다.",
+"o": [
+"초기 증상은 활동전위의 전도 장애 때문이다.",
+"CNS의 remyelination은 제한적이다.",
+"후기의 누적 장애는 가역적인 전도 장애 때문이다.",
+"Oligodendrocyte 하나가 여러 axon을 감싼다.",
+"진행하면 secondary axon loss가 생긴다."
+],
+"a": [
+3
+],
+"pt": "demyelination의 병태생리"
+},
+{
+"id": "x34-20",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "35세 여자에게 양측 optic neuritis와 thoracic cord 병변이 거의 동시에 생겼다. Aquaporin-4 antibody가 양성이다. 병변 조직에서 예상되는 소견은?",
+"e": "Neuromyelitis optica이다. MS보다 조직 파괴가 심하고 granulocyte가 침윤하며 vascular immunoglobulin과 complement가 침착한다.",
+"o": [
+"Neuropil의 spongiform vacuole",
+"Vein 주위에 국한된 소량의 lymphocyte",
+"Oligodendrocyte 핵 속의 viral inclusion",
+"Axon이 보존된 foamy macrophage 병변",
+"Necrosis와 neutrophil, eosinophil 침윤"
+],
+"a": [
+5
+],
+"pt": "NMO"
+},
+{
+"id": "x34-21",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Neuromyelitis optica에 대한 설명으로 옳지 않은 것은?",
+"e": "반대이다. Primary inflammatory astrocytopathy이며 demyelination은 이차적이다.",
+"o": [
+"병변에서 AQP4 발현이 소실된다.",
+"Myelin이 일차 표적이고 astrocyte는 이차적으로 손상된다.",
+"여성에게 많고 첫 발작 뒤 회복이 불량하다.",
+"Optic nerve와 spinal cord를 함께 침범한다.",
+"혈관 주위에 complement가 침착한다."
+],
+"a": [
+2
+],
+"pt": "NMO"
+},
+{
+"id": "x34-22",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "AQP4 antibody는 음성이고 myelin oligodendrocyte glycoprotein antibody가 양성인 환자에서 가장 흔한 임상 양상은?",
+"e": "MOG antibody-associated disease(MOGAD)의 가장 흔한 임상 양상은 ADEM이다.",
+"o": [
+"PML",
+"ADEM",
+"ANHE",
+"MS",
+"CPM"
+],
+"a": [
+2
+],
+"pt": "MOGAD"
+},
+{
+"id": "x34-23",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "58세 알코올 의존 환자의 혈청 나트륨을 하루 만에 급히 교정하였다. 4일 뒤 의식은 있으나 사지마비가 되고 말을 하지 못하였다. 병변의 위치는?",
+"e": "Central pontine myelinolysis이다. Hyponatremia의 급속 교정 2~6일 뒤 quadriplegia와 locked-in syndrome이 온다.",
+"o": [
+"Dorsal midbrain",
+"Caudate nucleus",
+"Optic chiasm",
+"Base of the pons",
+"Corpus callosum"
+],
+"a": [
+4
+],
+"pt": "central pontine myelinolysis"
+},
+{
+"id": "x34-24",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "병변의 위치와 증상을 바르게 짝지은 것은?",
+"e": "Hippocampus는 기억, caudate nucleus는 chorea, substantia nigra는 hypokinetic movement disorder, spinal cord는 운동·감각·배뇨장애이다.",
+"o": [
+"Substantia nigra - loss of bladder control",
+"Brainstem - internuclear ophthalmoplegia",
+"Spinal cord - memory disturbance",
+"Caudate nucleus - optic neuritis",
+"Hippocampus - hyperkinetic movement"
+],
+"a": [
+2
+],
+"pt": "병변 부위와 증상"
+},
+{
+"id": "x34-25",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "76세 여자가 5년간 진행한 기억장애로 지내다 사망하였다. Hippocampus의 pyramidal neuron 세포질에 불꽃 모양의 섬유 다발이 있고 silver stain에서 검게 염색되었다. 이 구조의 주성분은?",
+"e": "Neurofibrillary tangle이다. 전자현미경에서 paired helical filament가 보인다.",
+"o": [
+"Aggregated α-synuclein",
+"Amyloid beta peptide",
+"Phosphorylated TDP-43",
+"Expanded polyglutamine",
+"Hyperphosphorylated tau"
+],
+"a": [
+5
+],
+"pt": "neurofibrillary tangle"
+},
+{
+"id": "x34-26",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Neurofibrillary tangle에 대한 설명으로 옳지 않은 것은?",
+"e": "매뉴얼은 tangle이 AD에 특이적이지 않다고 했다. PSP 등 다른 tauopathy에서도 보인다.",
+"o": [
+"Alzheimer disease에서만 관찰되는 특이적 소견이다.",
+"Entorhinal cortex에서 neocortex로 퍼진다.",
+"둥근 neuron에서는 globose한 모양을 보인다.",
+"Neuron이 죽은 뒤에도 ghost tangle로 남을 수 있다.",
+"전자현미경에서 paired helical filament로 보인다."
+],
+"a": [
+1
+],
+"pt": "neurofibrillary tangle"
+},
+{
+"id": "x34-27",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Neurofibrillary tangle의 윤곽을 결정하는 것은?",
+"e": "Pyramidal neuron에서는 flame shape, 둥근 neuron에서는 globose tangle이 된다.",
+"o": [
+"환자의 발병 연령",
+"침범된 neuron의 형태",
+"침착된 Aβ의 길이",
+"주위 microglia의 수",
+"염색에 쓰인 금속의 종류"
+],
+"a": [
+2
+],
+"pt": "neurofibrillary tangle"
+},
+{
+"id": "x34-28",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Neuritic plaque의 구조로 옳은 것은?",
+"e": "차례로 neurofibrillary tangle, Lewy body, glial cytoplasmic inclusion, granulovacuolar degeneration이다.",
+"o": [
+"Oligodendrocyte 세포질을 채운 α-synuclein inclusion",
+"Tau filament가 nucleus를 밀어내는 세포질 내 병변",
+"Amyloid core를 dystrophic neurite가 둘러싼 세포외 병변",
+"공포 가운데에 작은 과립이 있는 세포질 내 병변",
+"Dense core와 pale halo를 가진 세포질 내 inclusion"
+],
+"a": [
+3
+],
+"pt": "neuritic plaque"
+},
+{
+"id": "x34-29",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Senile plaque에 대한 설명으로 옳은 것은?",
+"e": "수업에서 꼭 알아야 한다고 한 내용이다. 나이가 들면 생길 수 있고 AD에서는 그 수가 훨씬 많다.",
+"o": [
+"Pyramidal neuron의 세포질 안에 생긴다.",
+"Primary motor cortex에 가장 먼저 생긴다.",
+"치매가 없는 노인의 뇌에서도 관찰된다.",
+"Core의 주성분은 hyperphosphorylated tau이다.",
+"Alzheimer disease에 pathognomonic하다."
+],
+"a": [
+3
+],
+"pt": "senile plaque의 비특이성"
+},
+{
+"id": "x34-30",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Diffuse plaque가 neuritic plaque와 다른 점은?",
+"e": "Diffuse plaque는 dystrophic neurite 없이 Aβ만 침착한 것이다.",
+"o": [
+"Neuron의 핵 안에 생긴다.",
+"Aβ가 침착되지 않는다.",
+"Congo red에 핵이 염색된다.",
+"Dystrophic neurite가 없다.",
+"Lewy body를 동반한다."
+],
+"a": [
+4
+],
+"pt": "diffuse plaque"
+},
+{
+"id": "x34-31",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Cortex의 세포외 병변을 Congo red로 염색해 편광현미경으로 보니 녹색 복굴절이 나타났다. 이 물질이 vessel wall에 침착할 때 생기는 결과로 가장 적절한 것은?",
+"e": "Amyloid이다. Cerebral amyloid angiopathy는 혈관벽을 약하게 해 lobar hemorrhage를, 속을 좁혀 infarction을 일으킨다.",
+"o": [
+"Lobar hemorrhage",
+"Cerebellar tonsil 탈출",
+"Neutrophilic meningitis",
+"Bridging vein 파열",
+"Obstructive hydrocephalus"
+],
+"a": [
+1
+],
+"pt": "cerebral amyloid angiopathy"
+},
+{
+"id": "x34-32",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Cerebral amyloid angiopathy에 대한 설명으로 옳지 않은 것은?",
+"e": "CAA에는 Aβ40이, plaque에는 Aβ42가 우세하다.",
+"o": [
+"혈관벽에는 plaque보다 Aβ42가 더 우세하게 쌓인다.",
+"Alzheimer disease가 없는 뇌에서도 관찰된다.",
+"Alzheimer disease에 거의 항상 동반된다.",
+"혈관벽이 두꺼워지고 신축성이 떨어진다.",
+"혈관 속이 좁아져 infarction이 생길 수 있다."
+],
+"a": [
+1
+],
+"pt": "cerebral amyloid angiopathy"
+},
+{
+"id": "x34-33",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Alzheimer disease의 pathogenesis에 대한 설명으로 옳은 것은?",
+"e": "Aβ 생성이 개시 사건이고 tangle의 수가 dementia 정도와 더 높은 상관을 보인다. α-secretase는 nonamyloidogenic pathway이다.",
+"o": [
+"PSEN1 mutation은 Aβ42의 생산을 크게 줄인다.",
+"Tau의 과인산화가 Aβ 생성보다 먼저 일어나는 개시 사건이다.",
+"α-secretase의 절단이 amyloidogenic pathway의 첫 단계이다.",
+"Tangle의 수가 plaque보다 dementia의 정도와 더 잘 맞는다.",
+"ApoE ε4는 발병 연령을 늦추는 방어 인자이다."
+],
+"a": [
+4
+],
+"pt": "AD의 pathogenesis"
+},
+{
+"id": "x34-34",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Down syndrome 환자에서 Alzheimer disease가 일찍 생기는 이유는?",
+"e": "Chromosome 21이 셋이면 APP가 늘어 Aβ 생성이 많아진다.",
+"o": [
+"MAPT gene이 세 개로 늘어나기 때문이다.",
+"APP gene이 chromosome 21에 있기 때문이다.",
+"γ-secretase가 만들어지지 않기 때문이다.",
+"PSEN2 gene이 chromosome 21에 있기 때문이다.",
+"ApoE ε4 allele을 항상 가지기 때문이다."
+],
+"a": [
+2
+],
+"pt": "AD의 유전"
+},
+{
+"id": "x34-35",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Alzheimer disease 환자의 뇌에서 관찰되는 육안 소견으로 옳지 않은 것은?",
+"e": "뇌 용적 감소에 따른 hydrocephalus ex vacuo이므로 압력은 오르지 않는다.",
+"o": [
+"Frontal, temporal, parietal lobe의 위축",
+"Hippocampus와 entorhinal cortex의 용적 감소",
+"CSF 압력 상승을 동반한 ventricle의 확장",
+"Primary motor cortex의 상대적 보존",
+"Gyrus가 좁아지고 sulcus가 넓어짐"
+],
+"a": [
+3
+],
+"pt": "AD의 육안 소견"
+},
+{
+"id": "x34-36",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Alzheimer disease에서 기억장애가 초기 증상으로 나타나는 병리학적 근거는?",
+"e": "Hippocampus, entorhinal cortex, amygdala가 조기에 침범된다.",
+"o": [
+"Anterior horn neuron이 먼저 줄어든다.",
+"Caudate nucleus가 먼저 위축된다.",
+"Primary sensory cortex가 먼저 소실된다.",
+"Medial temporal lobe가 먼저 침범된다.",
+"Substantia nigra가 먼저 창백해진다."
+],
+"a": [
+4
+],
+"pt": "AD의 침범 부위"
+},
+{
+"id": "x34-37",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Alzheimer disease 환자의 hippocampus에서 막대 모양의 eosinophilic 구조가 관찰되었다. 이 구조는?",
+"e": "Hirano body와 granulovacuolar degeneration은 hippocampus에 잘 생기는 비특이적 동반 소견이다.",
+"o": [
+"Lewy body",
+"Negri body",
+"Bunina body",
+"Hirano body",
+"Pick body"
+],
+"a": [
+4
+],
+"pt": "AD의 동반 소견"
+},
+{
+"id": "x34-38",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "축적 단백질과 질환을 바르게 짝지은 것은?",
+"e": "MSA는 α-synuclein, Pick disease·CBD·PSP는 tau이다.",
+"o": [
+"Tau - multiple system atrophy",
+"α-synuclein - Pick disease",
+"TDP-43 - 대부분의 sporadic ALS",
+"Polyglutamine - corticobasal degeneration",
+"Aβ - progressive supranuclear palsy"
+],
+"a": [
+3
+],
+"pt": "단백질과 질환"
+},
+{
+"id": "x34-39",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Tau가 축적되는 질환이 아닌 것은?",
+"e": "MSA는 oligodendrocyte에 α-synuclein이 쌓인다.",
+"o": [
+"Multiple system atrophy",
+"Corticobasal degeneration",
+"Pick disease",
+"Progressive supranuclear palsy",
+"Alzheimer disease"
+],
+"a": [
+1
+],
+"pt": "단백질과 질환"
+},
+{
+"id": "x34-40",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Neurodegenerative disease와 inclusion의 위치가 바르게 짝지어진 것은?",
+"e": "Lewy body와 Pick body는 neuron의 세포질, MSA는 oligodendrocyte의 세포질에 생긴다.",
+"o": [
+"ALS - vessel wall의 inclusion",
+"Pick disease - oligodendrocyte의 세포질",
+"Huntington disease - intranuclear inclusion",
+"Multiple system atrophy - astrocyte의 핵",
+"Parkinson disease - extracellular inclusion"
+],
+"a": [
+3
+],
+"pt": "inclusion의 위치"
+},
+{
+"id": "x34-41",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "58세 남자가 2년간 성격이 거칠어지고 말수가 줄었으나 최근 일은 잘 기억하였다. Frontal lobe와 temporal lobe가 심하게 위축되어 있고 silver stain에서 neuron 속 둥근 inclusion이 보였다. 이 inclusion에 대한 설명으로 옳은 것은?",
+"e": "Pick disease의 Pick body이다. 둥글고 균질하며 silver와 tau에 양성이다. Pale halo와 α-synuclein은 Lewy body이다.",
+"o": [
+"PAS에 양성인 Bunina body이다.",
+"Congo red에 녹색 복굴절을 보인다.",
+"α-synuclein이 주성분이다.",
+"Pale halo로 둘러싸여 있다.",
+"Tau immunostain에 양성이다."
+],
+"a": [
+5
+],
+"pt": "Pick body"
+},
+{
+"id": "x34-42",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Pick disease의 육안 소견으로 옳은 것은?",
+"e": "Frontal, temporal lobe의 비대칭 위축과 knife-edge gyrus가 특징이고 parietal, occipital lobe 침범은 드물다.",
+"o": [
+"양측 hemisphere가 고르게 위축된다.",
+"Occipital lobe가 가장 먼저 얇아진다.",
+"Superior temporal gyrus의 후방 2/3는 보존된다.",
+"Caudate nucleus의 tail이 가장 심하게 위축된다.",
+"Basis pontis와 cerebellum이 위축된다."
+],
+"a": [
+3
+],
+"pt": "Pick disease의 육안"
+},
+{
+"id": "x34-43",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Frontotemporal lobar degeneration을 Alzheimer disease와 구별하는 점으로 옳지 않은 것은?",
+"e": "FTLD에는 Aβ 침착이 없으므로 neuritic plaque가 보이지 않는다.",
+"o": [
+"Aβ 침착이 관찰되지 않는다.",
+"Neuritic plaque가 frontal lobe에 밀집한다.",
+"인격과 행동의 변화가 기억장애보다 앞선다.",
+"Inclusion이 tau 또는 TDP-43이다.",
+"언어장애가 초기에 나타날 수 있다."
+],
+"a": [
+2
+],
+"pt": "FTLD와 AD의 감별"
+},
+{
+"id": "x34-44",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "FTLD-TDP를 진단할 때 inclusion과 함께 확인해야 하는 소견은?",
+"e": "TDP-43은 정상적으로 핵에 있다. 핵 염색이 사라지고 cytoplasmic inclusion이 생긴다.",
+"o": [
+"정상 cytoplasmic tau 염색의 증가",
+"정상 nuclear TDP-43 염색의 소실",
+"세포외 TDP-43 core의 형성",
+"Vessel wall의 TDP-43 침착",
+"핵 속 α-synuclein 염색의 증가"
+],
+"a": [
+2
+],
+"pt": "FTLD-TDP"
+},
+{
+"id": "x34-45",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Familial FTLD와 ALS를 모두 일으킬 수 있는 유전자 이상은?",
+"e": "C9orf72는 familial FTLD의 가장 흔한 원인이고 ALS도 일으킨다. GRN mutation은 ALS와의 관련이 보고되지 않았다.",
+"o": [
+"HTT CAG repeat expansion",
+"GRN loss-of-function mutation",
+"SNCA gene amplification",
+"PSEN1 missense mutation",
+"C9orf72 repeat expansion"
+],
+"a": [
+5
+],
+"pt": "C9orf72"
+},
+{
+"id": "x34-46",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "68세 남자가 휴식 시 떨림과 경직, 느린 동작으로 지내다 사망하였다. Pigmented neuron의 세포질에 진한 중심과 창백한 테를 가진 둥근 eosinophilic inclusion이 있었다. 함께 관찰될 육안 소견은?",
+"e": "Lewy body가 있는 Parkinson disease이다. Substantia nigra와 locus ceruleus의 pigmented neuron이 소실되어 창백해진다.",
+"o": [
+"Anterior root의 위축",
+"Hippocampus의 경화",
+"Locus ceruleus의 창백",
+"Mammillary body의 출혈",
+"Caudate nucleus의 위축"
+],
+"a": [
+3
+],
+"pt": "Lewy body와 Parkinson disease"
+},
+{
+"id": "x34-47",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "72세 남자의 인지기능이 날마다 크게 변하고 방에 아이들이 보인다고 하였다. 경직도 있다. 부검에서 예상되는 소견은?",
+"e": "Fluctuating course와 visual hallucination은 dementia with Lewy bodies이다. Cortical Lewy body는 덜 뚜렷해 α-synuclein 염색으로 확인한다.",
+"o": [
+"Cortex의 α-synuclein 양성 inclusion",
+"Cortex의 tau 양성 astrocytic plaque",
+"Pons의 α-synuclein 양성 glial inclusion",
+"Striatum의 huntingtin 양성 inclusion",
+"Dentate gyrus의 TDP-43 양성 inclusion"
+],
+"a": [
+1
+],
+"pt": "DLB"
+},
+{
+"id": "x34-48",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "60세 남자가 parkinsonism, ataxia, 기립 시 실신을 보였다. L-DOPA에 거의 반응하지 않았다. 부검에서 예상되는 소견은?",
+"e": "Multiple system atrophy이다. α-synuclein으로 된 glial cytoplasmic inclusion이 특징이다.",
+"o": [
+"Oligodendrocyte의 cytoplasmic inclusion",
+"Pyramidal neuron의 flame shape tangle",
+"Pigmented neuron의 intranuclear inclusion",
+"Astrocyte의 tau 양성 plaque",
+"Motor neuron의 PAS 양성 inclusion"
+],
+"a": [
+1
+],
+"pt": "MSA"
+},
+{
+"id": "x34-49",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "Huntington disease에 대한 설명으로 옳지 않은 것은?",
+"e": "Repeat이 길수록 일찍 발병한다. 정상은 6~35회이다.",
+"o": [
+"GABA를 분비하는 medium spiny neuron이 소실된다.",
+"Striatum에 fibrillary gliosis가 현저하다.",
+"Caudate nucleus와 putamen이 위축된다.",
+"Autosomal dominant로 유전된다.",
+"CAG repeat이 길수록 발병 연령이 늦어진다."
+],
+"a": [
+5
+],
+"pt": "Huntington disease"
+},
+{
+"id": "x34-50",
+"k": "v",
+"px": 1,
+"l": "34",
+"q": "55세 남자가 1년간 양손 근위축, fasciculation과 하지 spasticity가 진행하였다. 부검에서 예상되는 소견으로 옳지 않은 것은?",
+"e": "ALS는 upper와 lower motor neuron을 침범한다. Posterior column은 보존되어 좋은 대조가 된다.",
+"o": [
+"Corticospinal tract의 변성",
+"Anterior root의 위축",
+"TDP-43 양성 cytoplasmic inclusion",
+"Anterior horn neuron의 감소",
+"Posterior column의 심한 변성"
+],
+"a": [
+5
+],
+"pt": "ALS"
+},
+{
+"id": "x35-01",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "45세 남자가 교통사고로 왼쪽 측두엽 뇌좌상을 입고 입원하였다. 다음 날 의식이 급격히 떨어지고 왼쪽 동공이 6 mm로 커져 빛에 반응하지 않았으며 오른쪽 팔다리가 마비되었다. 기도와 환기를 확보한 뒤 가장 먼저 할 검사는?",
+"e": "왼쪽 갈고리이랑탈출(uncal herniation)이 의심된다. 출혈 확대, 중심선 이동, 기저수조 압박을 바로 확인하고 감압으로 이어 가야 한다.",
+"o": [
+"시신경집초음파",
+"경두개도플러초음파",
+"확산강조 뇌 MRI",
+"비조영 뇌 CT",
+"지속뇌파검사"
+],
+"a": [
+4
+],
+"pt": "갈고리이랑탈출의 첫 검사"
+},
+{
+"id": "x35-02",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "갈고리이랑탈출에서 병변과 같은 쪽 동공이 커지는 이유는?",
+"e": "같은 쪽 동안신경(CN III)과 대뇌다리가 눌려 동측 동공 확대와 반대쪽 편마비가 생긴다.",
+"o": [
+"동안신경이 눌리기 때문이다.",
+"뒤대뇌동맥이 막히기 때문이다.",
+"시신경이 눌리기 때문이다.",
+"교감신경 섬유가 끊어지기 때문이다.",
+"외전신경이 눌리기 때문이다."
+],
+"a": [
+1
+],
+"pt": "갈고리이랑탈출"
+},
+{
+"id": "x35-03",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "61세 여자의 오른쪽 기저핵에 큰 뇌내출혈이 있고 중심선이 왼쪽으로 이동하였다. 뇌탈출이 진행할 때 나타날 수 있는 소견이 아닌 것은?",
+"e": "오른쪽 뒤대뇌동맥이 눌리면 반맹은 반대쪽인 왼쪽 시야에 생긴다.",
+"o": [
+"왼쪽 편마비의 악화",
+"오른쪽 시야의 동측반맹",
+"오른쪽 동공의 산대",
+"양쪽 팔다리의 폄 자세",
+"의식수준의 저하"
+],
+"a": [
+2
+],
+"pt": "갈고리이랑탈출"
+},
+{
+"id": "x35-04",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "뇌탈출의 종류와 눌리는 구조물의 짝으로 옳은 것은?",
+"e": "대상회(subfalcine)탈출은 앞대뇌동맥을 눌러 반대쪽 다리 마비를 일으킨다. 소뇌편도탈출은 연수, 중심탈출은 양쪽 중간뇌, 갈고리이랑탈출은 동안신경과 대뇌다리이다.",
+"o": [
+"대상회탈출 - 대뇌다리",
+"중심탈출 - 앞대뇌동맥",
+"갈고리이랑탈출 - 연수",
+"대상회탈출 - 앞대뇌동맥",
+"소뇌편도탈출 - 동안신경"
+],
+"a": [
+4
+],
+"pt": "뇌탈출의 종류"
+},
+{
+"id": "x35-05",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "소뇌출혈로 입원한 환자가 목이 뻣뻣해지고 구토한 뒤 갑자기 숨을 쉬지 않았다. 가장 의심되는 것은?",
+"e": "소뇌편도(tonsillar)탈출은 연수와 뇌척수액 통로를 눌러 목 경직, 구토, 갑작스러운 호흡정지를 일으킨다.",
+"o": [
+"혈관연축",
+"비경련발작",
+"갈고리이랑탈출",
+"대상회탈출",
+"소뇌편도탈출"
+],
+"a": [
+5
+],
+"pt": "뇌탈출의 종류"
+},
+{
+"id": "x35-06",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "뇌내출혈 환자의 혈압이 갑자기 210/100 mmHg로 오르고 맥박은 42회/분, 호흡은 불규칙하였다. 혈압약을 늘려도 떨어지지 않는다. 우선 해야 할 판단은?",
+"e": "Cushing 반사이다. 뇌관류를 유지하려는 보상반응이므로 혈압만 낮추지 말고 두개내압부터 확인한다.",
+"o": [
+"혈압약의 내성을 확인한다.",
+"심근경색을 확인한다.",
+"두개내압 상승을 확인한다.",
+"갈색세포종을 확인한다.",
+"통증과 불안을 조절한다."
+],
+"a": [
+3
+],
+"pt": "Cushing 반사"
+},
+{
+"id": "x35-07",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "Cushing 반사에서 혈압이 오르는 기전으로 옳은 것은?",
+"e": "두개내압 상승, 뇌관류압 감소, 뇌줄기 허혈, 교감신경 활성화의 순서로 혈압이 오르고 압력수용체 반사로 맥박이 느려진다.",
+"o": [
+"시상하부 손상으로 항이뇨호르몬이 준다.",
+"동안신경 압박으로 부교감신경이 억제된다.",
+"뇌혈액량이 줄어 두개내압이 떨어진다.",
+"뇌줄기 허혈로 교감신경이 활성화된다.",
+"압력수용체 자극으로 심박수가 빨라진다."
+],
+"a": [
+4
+],
+"pt": "Cushing 반사"
+},
+{
+"id": "x35-08",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "혈압이 120/60 mmHg이고 두개내압이 30 mmHg인 외상성 뇌손상 환자의 뇌관류압은?",
+"e": "평균동맥압은 60+(120-60)/3=80 mmHg, 뇌관류압은 80-30=50 mmHg이다. 목표 60~70 mmHg보다 낮다.",
+"o": [
+"90 mmHg",
+"30 mmHg",
+"80 mmHg",
+"50 mmHg",
+"60 mmHg"
+],
+"a": [
+4
+],
+"pt": "뇌관류압 계산"
+},
+{
+"id": "x35-09",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "혈압 135/75 mmHg, 두개내압 32 mmHg인 환자에 대한 해석으로 옳은 것은?",
+"e": "평균동맥압은 95 mmHg, 뇌관류압은 63 mmHg이다. 두개내압이 22 mmHg를 넘었으므로 치료한다.",
+"o": [
+"두개내압을 낮추는 치료가 필요하다.",
+"뇌관류압이 75 mmHg로 충분하다.",
+"뇌관류압이 목표보다 높다.",
+"두개내압이 정상 범위에 있다.",
+"평균동맥압이 105 mmHg이다."
+],
+"a": [
+1
+],
+"pt": "뇌관류압과 두개내압"
+},
+{
+"id": "x35-10",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "두개내압과 뇌관류압에 대한 설명으로 옳지 않은 것은?",
+"e": "뇌관류압 = 평균동맥압 - 두개내압이므로 두개내압이 오르면 감소한다.",
+"o": [
+"뇌관류압은 혈압이 떨어지면 감소한다.",
+"뇌관류압의 목표는 60~70 mmHg이다.",
+"정상 두개내압은 7~15 mmHg이다.",
+"뇌관류압은 두개내압이 오르면 함께 증가한다.",
+"두개내압이 22 mmHg를 넘으면 치료한다."
+],
+"a": [
+4
+],
+"pt": "뇌관류압"
+},
+{
+"id": "x35-11",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "뇌 자동조절이 손상된 환자의 혈압이 떨어질 때 나타나는 변화는?",
+"e": "자동조절이 손상되면 뇌혈류량이 평균동맥압에 비례해 수동적으로 변한다.",
+"o": [
+"뇌혈관이 수축해 두개내압이 떨어진다.",
+"뇌혈관이 확장되어 혈류량이 유지된다.",
+"뇌혈류량이 일시적으로 늘어난다.",
+"뇌혈류량의 변화가 나타나지 않는다.",
+"뇌혈류량이 혈압을 따라 줄어든다."
+],
+"a": [
+5
+],
+"pt": "뇌 자동조절"
+},
+{
+"id": "x35-12",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "뇌 자동조절에 대한 설명으로 옳지 않은 것은?",
+"e": "만성 고혈압 환자의 곡선은 높은 압력 쪽인 오른쪽으로 이동한다.",
+"o": [
+"정상 범위에서는 혈압이 변해도 혈류량이 일정하다.",
+"만성 고혈압에서는 곡선이 왼쪽으로 이동한다.",
+"상한보다 혈압이 높으면 혈류량이 증가한다.",
+"하한보다 혈압이 낮으면 혈류량이 감소한다.",
+"동맥혈 이산화탄소가 오르면 혈류량이 증가한다."
+],
+"a": [
+2
+],
+"pt": "뇌 자동조절"
+},
+{
+"id": "x35-13",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "인공호흡기 치료 중인 뇌부종 환자의 PaCO₂가 55 mmHg로 올랐다. 예상되는 변화는?",
+"e": "PaCO₂가 오르면 뇌혈관이 확장되고 뇌혈액량이 늘어 두개내압이 상승한다.",
+"o": [
+"뇌혈관 수축으로 두개내압이 떨어진다.",
+"뇌혈관 확장으로 두개내압이 오른다.",
+"뇌혈액량 감소로 뇌관류압이 오른다.",
+"뇌혈관 수축으로 뇌허혈이 생긴다.",
+"뇌 대사율 감소로 혈류량이 준다."
+],
+"a": [
+2
+],
+"pt": "PaCO₂와 뇌혈류"
+},
+{
+"id": "x35-14",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "과호흡이 두개내압을 낮추는 기전은?",
+"e": "PaCO₂ 감소로 뇌혈관이 수축한다. 효과는 빠르지만 짧고 뇌허혈의 위험이 있다.",
+"o": [
+"뇌척수액의 흡수가 빨라진다.",
+"세포독성 부종의 물이 빠져나간다.",
+"뇌정맥이 확장되어 배출이 는다.",
+"뇌혈관이 수축해 뇌혈액량이 준다.",
+"혈장 삼투압이 올라 물이 이동한다."
+],
+"a": [
+4
+],
+"pt": "과호흡"
+},
+{
+"id": "x35-15",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "두개내압이 상승한 환자에게 과호흡을 적용하는 방법으로 옳은 것은?",
+"e": "지속시간이 짧고 허혈 위험이 있어 시간을 버는 용도로만 쓴다. 예방적으로 하지 않는다.",
+"o": [
+"중증 외상 환자에게 예방적으로 쓴다.",
+"두개내압이 정상이 되어도 며칠 유지한다.",
+"뇌탈출 때 감압 전까지 짧게 쓴다.",
+"기본 단계에서 가장 먼저 시작한다.",
+"뇌허혈이 있는 환자에게 우선 쓴다."
+],
+"a": [
+3
+],
+"pt": "과호흡"
+},
+{
+"id": "x35-16",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "두개내압 상승의 치료에서 기본 단계에 해당하는 것은?",
+"e": "기본은 머리 30~45도, 진통과 진정, 발열과 저나트륨혈증 교정이다. 고장성 식염수는 1단계, 신경근차단제는 2단계, 나머지는 3단계이다.",
+"o": [
+"감압두개골절제술을 시행한다.",
+"Barbiturate 혼수를 유도한다.",
+"고장성 식염수를 정맥 주사한다.",
+"신경근차단제를 지속 주입한다.",
+"침상 머리를 올리고 목을 중립으로 둔다."
+],
+"a": [
+5
+],
+"pt": "두개내압 상승의 단계 치료"
+},
+{
+"id": "x35-17",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "두개내압 상승 환자에게 기본 치료를 하였으나 두개내압이 28 mmHg로 유지되었다. 다음 단계의 치료로 가장 적절한 것은?",
+"e": "1단계는 만니톨 또는 고장성 식염수, 뇌척수액 배액이다. 저체온, barbiturate, 감압술은 3단계이다.",
+"o": [
+"만니톨 정맥 주사",
+"예방적 항경련제",
+"경도 저체온 유도",
+"감압두개골절제술",
+"Barbiturate 혼수"
+],
+"a": [
+1
+],
+"pt": "두개내압 상승의 단계 치료"
+},
+{
+"id": "x35-18",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "외상성 뇌손상 환자의 두개내압이 30 mmHg이고 혈압은 92/54 mmHg, 크레아티닌은 2.8 mg/dL이다. 심기능은 정상이다. 삼투압 치료제로 더 적절한 것과 그 이유는?",
+"e": "만니톨은 이뇨로 저혈압을 일으킬 수 있고 콩팥기능에 주의해야 한다. 고장성 식염수는 혈액량을 늘린다.",
+"o": [
+"고장성 식염수 - 고나트륨혈증이 없다.",
+"고장성 식염수 - 혈압을 유지할 수 있다.",
+"고장성 식염수 - 이뇨로 부종을 줄인다.",
+"만니톨 - 콩팥에 부담을 주지 않는다.",
+"만니톨 - 혈액량을 늘려 혈압을 올린다."
+],
+"a": [
+2
+],
+"pt": "삼투압 치료"
+},
+{
+"id": "x35-19",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "만니톨을 투여할 때 확인해야 할 것으로 옳은 것은?",
+"e": "만니톨의 주의점은 콩팥기능과 osmolar gap, 고장성 식염수는 심부전과 고나트륨혈증이다.",
+"o": [
+"간기능과 혈중 암모니아",
+"갑상샘기능과 코르티솔",
+"혈소판 수와 응고시간",
+"심박출량과 폐동맥압",
+"콩팥기능과 osmolar gap"
+],
+"a": [
+5
+],
+"pt": "삼투압 치료"
+},
+{
+"id": "x35-20",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "고장성 식염수에 대한 설명으로 옳지 않은 것은?",
+"e": "혈액량이 늘기 때문에 심부전에서는 주의해야 한다. 7.5% 이상은 중심정맥으로 준다.",
+"o": [
+"고농도는 중심정맥으로 투여한다.",
+"심부전 환자에게 안전하다.",
+"혈액량이 늘어 혈압이 유지된다.",
+"뇌내출혈에서 우선 제안된다.",
+"나트륨 농도를 감시해야 한다."
+],
+"a": [
+2
+],
+"pt": "삼투압 치료"
+},
+{
+"id": "x35-21",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "67세 남자가 왼쪽 중대뇌동맥 영역의 뇌경색으로 입원하였다. 발병 시각을 몰라 재관류치료를 하지 못했다. 혈압은 190/100 mmHg이다. 혈압 관리로 옳은 것은?",
+"e": "재관류치료를 하지 않는 뇌경색은 220/120 mmHg를 넘을 때만 조심스럽게 낮춘다. 허혈 부위의 혈류를 유지하기 위해서이다.",
+"o": [
+"혈압약 없이 경과를 관찰한다.",
+"수축기 140 mmHg 이하로 낮춘다.",
+"수축기 220 mmHg 이상으로 올린다.",
+"180/105 mmHg 이하로 유지한다.",
+"185/110 mmHg 미만으로 낮춘다."
+],
+"a": [
+1
+],
+"pt": "질환별 혈압 목표"
+},
+{
+"id": "x35-22",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "질환별 혈압 목표로 옳은 것은?",
+"e": "용해술 전 185/110 미만, 후 24시간 180/105 이하, 외상성 뇌손상은 수축기 100~110 이상, 거미막밑출혈은 심한 고혈압·저혈압·변동을 피한다.",
+"o": [
+"뇌내출혈 - 수축기 130~140 mmHg",
+"정맥내 용해술 후 - 140/90 mmHg 이하",
+"거미막밑출혈 - 수축기 180 mmHg 이상",
+"외상성 뇌손상 - 수축기 90 mmHg 미만",
+"정맥내 용해술 전 - 220/120 mmHg 미만"
+],
+"a": [
+1
+],
+"pt": "질환별 혈압 목표"
+},
+{
+"id": "x35-23",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "뇌내출혈 환자의 수축기혈압을 130~140 mmHg로 낮추는 주된 이유는?",
+"e": "뇌내출혈의 초기 합병증인 혈종 확대를 예방한다.",
+"o": [
+"발작을 막기 위해",
+"혈관연축을 막기 위해",
+"허혈 반음영을 살리기 위해",
+"혈종이 커지는 것을 막기 위해",
+"수두증을 막기 위해"
+],
+"a": [
+4
+],
+"pt": "질환별 혈압 목표"
+},
+{
+"id": "x35-24",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "64세 여자가 쓰러진 채 발견되었다. CT에서 왼쪽 중대뇌동맥 영역 전체에 뚜렷한 저음영과 부종이 보였다. 치료로 옳지 않은 것은?",
+"e": "뇌경색 초기의 부종은 세포독성 부종이라 스테로이드가 듣지 않는다.",
+"o": [
+"저나트륨혈증이 생기지 않게 한다.",
+"혈당을 140~180 mg/dL로 유지한다.",
+"뇌부종을 줄이려고 스테로이드를 투여한다.",
+"열이 나면 원인을 찾아 치료한다.",
+"SpO₂가 94% 미만이면 산소를 투여한다."
+],
+"a": [
+3
+],
+"pt": "뇌경색의 집중치료"
+},
+{
+"id": "x35-25",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "스테로이드가 뇌부종을 줄이는 데 효과적인 환자는?",
+"e": "뇌종양과 뇌농양의 혈관성 부종에는 스테로이드 효과가 있다. 뇌경색, 뇌내출혈, 외상성 뇌손상에는 쓰지 않는다.",
+"o": [
+"외상성 뇌손상 환자",
+"급성 뇌경색 환자",
+"전이성 뇌종양 환자",
+"폐쇄성 수두증 환자",
+"뇌내출혈 환자"
+],
+"a": [
+3
+],
+"pt": "뇌부종의 종류"
+},
+{
+"id": "x35-26",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "뇌경색 발병 직후에 생기는 뇌부종의 기전은?",
+"e": "세포독성 부종이다. 회백질과 백질을 모두 침범하고 확산강조영상에서 밝고 ADC에서 어둡다.",
+"o": [
+"뇌척수액이 뇌실 밖으로 스며든다.",
+"혈액뇌장벽이 손상되어 혈장이 샌다.",
+"혈장 삼투압이 올라 물이 빠져나간다.",
+"세포 안으로 Na와 물이 이동한다.",
+"정맥압이 올라 백질에 물이 고인다."
+],
+"a": [
+4
+],
+"pt": "뇌부종의 종류"
+},
+{
+"id": "x35-27",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "수두증 환자의 뇌실 주위 백질에 부종이 보인다. 이 부종의 치료로 옳은 것은?",
+"e": "뇌척수액이 뇌실 밖으로 스며든 간질성 부종이다.",
+"o": [
+"스테로이드 투여",
+"혈전제거술",
+"혈압 상승 유도",
+"항경련제 투여",
+"뇌척수액 배액"
+],
+"a": [
+5
+],
+"pt": "뇌부종의 종류"
+},
+{
+"id": "x35-28",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "두개골 속 부피와 압력의 관계에 대한 설명으로 옳은 것은?",
+"e": "Monro-Kellie 원리이다. 처음에는 뇌척수액과 혈액이 줄어 보상하지만 한계를 넘으면 압력이 급격히 오른다.",
+"o": [
+"뇌척수액이 두개골 속 부피의 대부분을 차지한다.",
+"혈액량이 늘면 뇌척수액이 늘어 압력을 완충한다.",
+"보상 한계를 넘으면 작은 부피 증가에도 압력이 급등한다.",
+"덩이가 생기면 처음부터 부피에 비례해 압력이 오른다.",
+"뇌실질이 가장 먼저 줄어들어 압력 상승을 보상한다."
+],
+"a": [
+3
+],
+"pt": "Monro-Kellie 원리"
+},
+{
+"id": "x35-29",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "의식장애 환자의 진찰에서 두개내압이 높고 뇌에 덩이효과가 있을 때 금지되는 것은?",
+"e": "압력 차이로 뇌탈출을 일으킬 수 있다.",
+"o": [
+"조영 뇌 CT",
+"지속뇌파검사",
+"요추천자",
+"기관내삽관",
+"중심정맥관 삽입"
+],
+"a": [
+3
+],
+"pt": "두개내압 상승"
+},
+{
+"id": "x35-30",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "거미막밑출혈 7일째 환자의 의식이 흐려졌다. TCD에서 MCA 평균속도가 210 cm/s, Lindegaard ratio가 4였다. 해석으로 옳은 것은?",
+"e": "MCA 평균속도 120 cm/s 이상이면 의심, 200 cm/s 이상이면 심한 연축이다. Lindegaard ratio 3 이상은 과혈류가 아닌 연축을 뜻한다.",
+"o": [
+"단순한 과혈류",
+"심한 혈관연축",
+"두개내압 저하",
+"정상 혈류",
+"뇌순환 정지"
+],
+"a": [
+2
+],
+"pt": "TCD와 혈관연축"
+},
+{
+"id": "x35-31",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "두개내압이 이완기혈압보다 높고 수축기혈압보다 낮은 환자의 TCD에서 예상되는 파형은?",
+"e": "왕복 혈류(oscillating flow)이다. 수축기에는 들어가고 이완기에는 밀려 나온다.",
+"o": [
+"수축기에 정방향, 이완기에 역방향인 파형",
+"수축기와 이완기 모두 정방향인 파형",
+"이완기에만 정방향 혈류가 있는 파형",
+"높은 이완기 혈류가 이어지는 파형",
+"수축기와 이완기 모두 역방향인 파형"
+],
+"a": [
+1
+],
+"pt": "TCD와 두개내압"
+},
+{
+"id": "x35-32",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "두개내압이 점점 오를 때 TCD 파형이 변하는 순서로 옳은 것은?",
+"e": "두개내압이 수축기혈압에 이르면 혈류가 없어진다. 왕복 혈류부터는 뇌순환 정지에 해당한다.",
+"o": [
+"왕복 혈류 → 수축기 스파이크 → 이완기 감소 → 혈류 없음",
+"수축기 스파이크 → 왕복 혈류 → 이완기 감소 → 혈류 없음",
+"이완기 감소 → 수축기 스파이크 → 왕복 혈류 → 혈류 없음",
+"왕복 혈류 → 이완기 감소 → 혈류 없음 → 수축기 스파이크",
+"이완기 감소 → 왕복 혈류 → 수축기 스파이크 → 혈류 없음"
+],
+"a": [
+5
+],
+"pt": "TCD와 두개내압"
+},
+{
+"id": "x35-33",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "두개내압이 상승하기 시작할 때 TCD에서 먼저 보이는 변화는?",
+"e": "두개내압이 오르면 이완기 혈류가 먼저 줄어 박동지수가 커진다.",
+"o": [
+"평균 속도 증가와 박동지수 감소",
+"이완기 속도 증가와 박동지수 감소",
+"이완기 속도 감소와 박동지수 증가",
+"수축기 역류와 박동지수 감소",
+"수축기 속도 증가와 박동지수 감소"
+],
+"a": [
+3
+],
+"pt": "TCD와 두개내압"
+},
+{
+"id": "x35-34",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "두개내압을 측정하면서 뇌척수액 배액으로 치료도 할 수 있는 방법은?",
+"e": "뇌실외배액관(EVD)은 가장 정확하고 배액이 가능하지만 감염, 출혈, 막힘이 단점이다. 뇌실질 센서로는 배액할 수 없다.",
+"o": [
+"경두개도플러",
+"뇌실외배액관",
+"뇌실질 센서",
+"시신경집초음파",
+"자동동공측정기"
+],
+"a": [
+2
+],
+"pt": "두개내압 감시"
+},
+{
+"id": "x35-35",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "두개내압 파형에서 두개내압 상승을 시사하는 소견은?",
+"e": "정상은 P1이 가장 높고 P2, P3로 갈수록 낮아진다.",
+"o": [
+"P2가 P1보다 높다.",
+"P1이 P3보다 높다.",
+"P1이 P2보다 높다.",
+"P3가 보이지 않는다.",
+"P2가 P3보다 높다."
+],
+"a": [
+1
+],
+"pt": "두개내압 파형"
+},
+{
+"id": "x35-36",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "시신경집초음파에 대한 설명으로 옳은 것은?",
+"e": "비침습적이고 침상 옆에서 반복할 수 있다. 두개내압이 오르면 시신경집이 넓어지고, 검사자에 따른 차이가 단점이다.",
+"o": [
+"안구 뒤 3 mm에서 시신경집의 폭을 잰다.",
+"검사자에 따른 차이가 거의 없다.",
+"두개내압을 mmHg 단위로 직접 잰다.",
+"침습적이어서 출혈 위험이 있다.",
+"두개내압이 오르면 시신경집이 좁아진다."
+],
+"a": [
+1
+],
+"pt": "시신경집초음파"
+},
+{
+"id": "x35-37",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "신경계 중환자실에서 가장 중요한 감시 방법은?",
+"e": "뇌는 손상을 알려 주는 간단한 혈액 지표가 없다. 요약에서 교수님이 제일 중요하다고 한 것이다.",
+"o": [
+"하루 한 번 시행하는 뇌 MRI",
+"정해진 간격으로 반복하는 신경학적 진찰",
+"입원할 때 한 번 시행하는 뇌파검사",
+"모든 환자에게 삽입하는 두개내압 센서",
+"매일 측정하는 혈중 젖산 농도"
+],
+"a": [
+2
+],
+"pt": "신경계 감시"
+},
+{
+"id": "x35-38",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "이차 뇌손상에 해당하는 것은?",
+"e": "일차 손상은 사건이 일어난 순간, 이차 손상은 몇 시간에서 며칠에 걸쳐 생기며 예방할 수 있다.",
+"o": [
+"혈관 파열에 의한 뇌출혈",
+"발병 순간의 뇌경색",
+"충돌 순간의 축삭 손상",
+"사고 순간의 뇌타박상",
+"입원 뒤에 생긴 뇌부종"
+],
+"a": [
+5
+],
+"pt": "일차와 이차 뇌손상"
+},
+{
+"id": "x35-39",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "즉시 보고하고 평가해야 하는 신경학적 악화에 해당하지 않는 것은?",
+"e": "운동점수 1점 이상 감소, 새로 생긴 빛반사 저하, 동공 좌우 차이, 국소 마비, 뇌탈출이나 Cushing 반응이 기준이다.",
+"o": [
+"동공의 좌우 차이가 새로 생김",
+"두통이 전날과 같은 정도로 지속됨",
+"GCS 운동점수가 5점에서 4점으로 감소함",
+"한쪽 팔의 마비가 새로 생김",
+"한쪽 빛반사가 새로 느려짐"
+],
+"a": [
+2
+],
+"pt": "신경학적 악화"
+},
+{
+"id": "x35-40",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "통증을 주어도 눈을 뜨지 않고 신음만 내며, 자극한 부위를 손으로 짚는 환자의 GCS는?",
+"e": "E1V2M5로 8점이다. 신음은 V2, 통증 부위를 짚으면 M5이다. 3~8점은 중증이다.",
+"o": [
+"7점",
+"6점",
+"8점",
+"10점",
+"9점"
+],
+"a": [
+3
+],
+"pt": "Glasgow Coma Scale"
+},
+{
+"id": "x35-41",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "통증을 주면 눈을 뜨고, 알아들을 수 있지만 상황에 맞지 않는 단어를 말하며, 팔을 비정상적으로 굽히는 환자의 GCS는?",
+"e": "통증에 눈을 뜨면 E2, 부적절한 단어는 V3, 비정상 굽힘(겉질제거자세)은 M3이다. 폄 반응은 M2이다.",
+"o": [
+"E3V3M4",
+"E2V3M2",
+"E3V2M2",
+"E2V2M3",
+"E2V3M3"
+],
+"a": [
+5
+],
+"pt": "Glasgow Coma Scale"
+},
+{
+"id": "x35-42",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "심정지 후 한 달이 지난 환자가 스스로 눈을 뜨고 감지만, 시선으로 따라보거나 명령에 반응하는 일이 한 번도 없었다. 의식 상태는?",
+"e": "각성은 있으나 인식이 없는 상태이다. 따라보기가 일정하지 않더라도 분명히 있으면 최소의식상태이다.",
+"o": [
+"최소의식상태",
+"식물상태",
+"감금증후군",
+"혼수",
+"혼미"
+],
+"a": [
+2
+],
+"pt": "의식장애 용어"
+},
+{
+"id": "x35-43",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "다리뇌 경색 환자가 팔다리를 움직이지 못하고 말도 하지 못하지만, 질문에 눈을 위아래로 움직여 정확히 답하였다. 이 상태에 대한 설명으로 옳은 것은?",
+"e": "감금증후군(locked-in syndrome)이다. 수직 눈운동과 눈 깜박임으로 소통한다.",
+"o": [
+"각성과 인식이 모두 유지된다.",
+"강한 자극에만 잠시 깬다.",
+"각성과 인식이 모두 없다.",
+"인식이 일정하지 않게 나타난다.",
+"각성은 있으나 인식이 없다."
+],
+"a": [
+1
+],
+"pt": "의식장애 용어"
+},
+{
+"id": "x35-44",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "뇌줄기반사와 구심성, 원심성 신경의 짝으로 옳은 것은?",
+"e": "대광반사는 II와 III, 각막반사는 V1과 VII, 눈머리반사와 온도안진은 VIII에서 III·VI, 구역반사는 IX와 X이다.",
+"o": [
+"각막반사 - 삼차신경, 얼굴신경",
+"구역반사 - 미주신경, 혀밑신경",
+"눈머리반사 - 시신경, 외전신경",
+"대광반사 - 시신경, 도르래신경",
+"온도안진 - 삼차신경, 동안신경"
+],
+"a": [
+1
+],
+"pt": "뇌줄기반사"
+},
+{
+"id": "x35-45",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "다발성 외상으로 의식이 없는 환자에게 경추 손상이 의심된다. 시행하지 말아야 할 검사는?",
+"e": "머리를 돌려야 하므로 경추 손상이 의심되면 하지 않는다. 고막 천공이 의심되면 냉수 온도안진검사를 하지 않는다.",
+"o": [
+"기침반사",
+"구역반사",
+"각막반사",
+"눈머리반사",
+"대광반사"
+],
+"a": [
+4
+],
+"pt": "뇌줄기반사의 금기"
+},
+{
+"id": "x35-46",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "뇌줄기 기능이 보존된 혼수 환자의 오른쪽 귀에 냉수를 넣었을 때 예상되는 반응은?",
+"e": "느린 편위는 자극한 쪽으로 일어난다. 혼수에서는 각성이 필요한 빠른 복귀가 사라져 그대로 머문다.",
+"o": [
+"두 눈이 왼쪽으로 치우쳐 머문다.",
+"오른쪽으로 빠르게 뛰는 눈떨림이 생긴다.",
+"왼쪽으로 빠르게 뛰는 눈떨림이 생긴다.",
+"두 눈이 오른쪽으로 치우쳐 머문다.",
+"두 눈이 가운데에서 움직이지 않는다."
+],
+"a": [
+4
+],
+"pt": "온도안진검사"
+},
+{
+"id": "x35-47",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "의식이 떨어진 환자의 양쪽 동공이 1 mm로 작다. 감별해야 할 원인으로 짝지은 것은?",
+"e": "바늘구멍 동공이다. 중간뇌 손상은 중간 크기로 고정, 항콜린제 중독과 심한 저산소성 뇌손상은 산대된다.",
+"o": [
+"저산소성 뇌손상, 저나트륨혈증",
+"중간뇌 손상, 항콜린제 중독",
+"다리뇌 출혈, 아편유사제 중독",
+"갈고리이랑탈출, 저혈당",
+"뒤교통동맥 동맥류, 간성뇌병증"
+],
+"a": [
+3
+],
+"pt": "동공 소견"
+},
+{
+"id": "x35-48",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "뇌경색 환자가 숨을 깊이 들이마신 뒤 몇 초간 멈추었다가 내쉬는 호흡을 반복한다. 동공은 작고 눈머리반사가 소실되었다. 병변의 위치는?",
+"e": "지속흡식(apneustic) 호흡은 다리뇌 병변이다. Cheyne-Stokes 호흡은 양쪽 대뇌반구와 사이뇌, 중추신경성 과호흡은 중간뇌와 위쪽 다리뇌이다.",
+"o": [
+"소뇌 반구",
+"양쪽 대뇌반구",
+"시상",
+"중간뇌",
+"다리뇌"
+],
+"a": [
+5
+],
+"pt": "호흡 양상"
+},
+{
+"id": "x35-49",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "외상으로 혼수가 된 환자의 뇌사 판정 소견으로 옳지 않은 것은?",
+"e": "바빈스키 징후 같은 척수반사는 뇌사에서도 남을 수 있어 판정 기준이 아니다.",
+"o": [
+"PaCO₂ 50 mmHg 이상에도 호흡이 없어야 한다.",
+"뇌파가 30분 이상 평탄해야 한다.",
+"바빈스키 징후가 양성이면 뇌사가 아니다.",
+"저체온과 약물 효과를 배제해야 한다.",
+"각막반사가 완전히 소실되어야 한다."
+],
+"a": [
+3
+],
+"pt": "뇌사 판정"
+},
+{
+"id": "x35-50",
+"k": "v",
+"px": 1,
+"l": "35",
+"q": "경련이 15분째 멈추지 않는 환자에게 lorazepam을 정맥 주사하였으나 25분이 지나도 발작이 계속되었다. 다음 치료로 옳은 것은?",
+"e": "20~40분은 2차 약물 단계로 levetiracetam, valproate, fosphenytoin 중 하나를 준다. 마취제 지속주입은 40분 이후이다.",
+"o": [
+"Thiamine 정맥 주사",
+"만니톨 정맥 주사",
+"Propofol 지속주입",
+"Dexamethasone 정맥 주사",
+"Levetiracetam 정맥 주사"
+],
+"a": [
+5
+],
+"pt": "뇌전증지속상태"
 }
 ]
 }
