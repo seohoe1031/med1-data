@@ -39,10 +39,13 @@ for sh in SHARES:
             if i['k'] == 'p' and (i.get('x') or i.get('y')) in cards and not a <= i['l'] <= b:
                 extra[i['id']] = dict(i, xo=1, lt=names.get(i['l'], ''))
         E |= set(cards)
+    ver = bank.get('v')          # 문제 내용 버전(quiz_ver.py) — 화면 「ver.」
     bank = {'exams': [e for e in bank.get('exams', []) if e['x'] in E],
             'lectures': [l for l in bank['lectures'] if l['id'] in L], 'items': items + list(extra.values())}
     if cards is not None:
         bank['cards'] = cards
+    if ver:
+        bank['v'] = ver
     items = bank['items']
     json.dump(bank, open(os.path.join(out, subj, 'bank.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     idx = [s for s in json.load(open(os.path.join(Q, 'index.json'), encoding='utf-8')) if s['key'] == subj]

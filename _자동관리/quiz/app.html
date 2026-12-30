@@ -276,8 +276,10 @@ function fmtStem(q){
   return q;
 }
 const NUM='①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
-const VER='122109';   /* 고칠 때마다 반영 시각(한국 시간, 월일시 MMDDHH)으로 바꾼다 — 화면 오른쪽 위 「ver. 121110」 */
-$('qver').textContent='ver. '+VER;
+const VER='26123010';   /* 이 파일을 고칠 때마다 반영 시각(한국 시간, 연월일시 YYMMDDHH)으로 바꾼다 */
+/* 화면 오른쪽 위 「ver. 월일시분」 = 화면 버전과 지금 보는 과목의 문제 내용 버전(bank.json 의 v, tools/quiz_ver.py 가 찍음) 중 늦은 것 */
+function showVer(v){const a=VER.padEnd(10,'0'),b=String(v||'');$('qver').textContent='ver. '+(b>a?b:a).slice(2)}
+showVer();
 /* 색상 고르기: 헤더 「색상」 → 강조 색 5가지·화면(기기 설정/밝게/어둡게). 이 기기에만 저장, 모든 과목·화면에 같이 */
 function colUI(){const v=QCOL.get();
   $('csw').innerHTML=QCOL.list.map(c=>`<button data-c="${c[0]}" style="--c:light-dark(${c[2]},${c[3]})" aria-pressed="${v.c===c[0]}"><i></i>${c[1]}</button>`).join('');
@@ -348,6 +350,7 @@ const done=id=>{const p=prog[id];return !!p&&(p.c===0||p.c===1)};
 function stat(list){let ok=0,bad=0;for(const it of list){if(done(it.id)){prog[it.id].c?ok++:bad++}}return{ok,bad,n:list.length}}
 
 function renderHome(){
+  showVer(bank.v);
   const noV=QF&&!ART_URL;   /* 공유용(AI 없음): 변형 탭은 변형문제가 있는 수업만, 없으면 안내 */
   for(const m of['p','v','w','s'])$('m-'+m).setAttribute('aria-pressed',opt.mode===m);
   const TT=SUBJ&&SUBJ.terms||[];const ts=$('terms');ts.hidden=!TT.length;

@@ -19,6 +19,8 @@ on:
       - '_자동관리/tools/make_app_index.py'
       - '_자동관리/tools/term_nav.py'
       - '_자동관리/quiz/index.json'
+      - '_자동관리/quiz/*/bank.json'
+      - '_자동관리/tools/quiz_ver.py'
       - '_자동관리/tools/study_names.py'
       - '_자동관리/tools/quiz_practice.py'
       - '_자동관리/tools/quiz_sync_lectures.py'
@@ -69,6 +71,8 @@ jobs:
           python3 _자동관리/tools/quiz_sync_lectures.py
           # 수업 후 정리본의 3부 연습문제 → 기출 풀이 앱 변형 탭(「연습문제」 표시)
           python3 _자동관리/tools/quiz_practice.py
+          # 문제 내용이 바뀐 과목은 앱 화면의 「ver.」도 바뀌게 (맨 마지막에)
+          python3 _자동관리/tools/quiz_ver.py
       - name: 바뀌었으면 저장
         if: steps.gate.outputs.go == '1'
         run: |
