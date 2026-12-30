@@ -10,6 +10,8 @@
   --dry 로 돌리면 모든 과목의 차이를 보여 주기만 한다.
 - 과목정보에서 "exam": false 인 강의·CP 수업(실습 제외)은 앱 번호로 바꿔 index.json 의 "noexam" 에 적는다
   → 앱 수업 목록에 「미출제」 표시(문항은 그대로 풀 수 있음). 과목정보 memo 가 noexam_memo 로 따라간다.
+- quiz/<과목키>/lecture_fix.json 이 있으면 거기 적힌 문항은 분류보다 그 수업(l)을 따른다
+  (문제지·해설지는 그대로 두고 앱에서만 옮길 때. 「퀴즈 앱에만 반영해줘」).
 - 문항 내용·정답·해설·변형문제는 건드리지 않는다. 바뀐 게 없으면 파일을 다시 쓰지 않는다.
 앱 현황 갱신 워크플로(app-index.yml)가 main 에 올라올 때마다 돌린다.
 
@@ -91,6 +93,8 @@ def main():
         for d, p in files.items():
             by_year.setdefault(d[:2], []).append(p)
 
+        fp = os.path.join(A, 'quiz', key, 'lecture_fix.json')
+        fix = load(fp).get('items', {}) if os.path.exists(fp) else {}
         cache, changes, skipped = {}, [], []
         for it in bank.get('items', []):
             if it.get('k') != 'p':
@@ -113,6 +117,7 @@ def main():
             lec = q['lecture']
             lec = merged.get(lec, lec)
             lec = alias.get(lec, lec)
+            lec = fix.get(it['id'], {}).get('l', lec)
             if lec not in have:
                 skipped.append('%s(앱에 없는 수업 %s)' % (it['id'], lec))
                 continue
